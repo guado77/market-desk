@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T18:31:19Z",
+ "generated_at": "2026-11-28T21:18:30Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1079,7 +1079,7 @@
      "date": "2026-11-28T13:08:13Z",
      "url": null,
      "credit": "Bloomberg",
-     "private": null,
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Argentina_Fails_With_Bid_to_Halt_UK_Oil_Project_Off_Falklands_-_Bloomberg.pdf",
      "search": "https://www.bloomberg.com/search?query=Argentina%20Fails%20With%20Bid%20to%20Halt%20UK%20Oil%20Project%20Off%20Falklands"
     },
     {
@@ -1087,7 +1087,7 @@
      "date": "2026-11-28T13:08:13Z",
      "url": null,
      "credit": "Bloomberg",
-     "private": null,
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/France_Outlook_Cut_to_Negative_by_S_P_in_Pre-Election_Warning_-_Bloomberg.pdf",
      "search": "https://www.bloomberg.com/search?query=France%20Outlook%20Cut%20to%20Negative%20by%20S%26P%20in%20Pre-Election%20Warning"
     },
     {
@@ -1095,7 +1095,7 @@
      "date": "2026-11-28T13:08:13Z",
      "url": null,
      "credit": "Bloomberg",
-     "private": null,
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Jailed_Brazil_Beach_Soccer_Star_Drawn_Into_Russia-US_Spy_Dispute_-_Bloomberg.pdf",
      "search": "https://www.bloomberg.com/search?query=Jailed%20Brazil%20Beach%20Soccer%20Star%20Drawn%20Into%20Russia-US%20Spy%20Dispute"
     },
     {
@@ -1103,7 +1103,7 @@
      "date": "2026-11-28T13:08:13Z",
      "url": null,
      "credit": "Bloomberg",
-     "private": null,
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Plunging_Fuel_Prices_Bring_Relief_for_Drivers_and_Central_Banks_-_Bloomberg.pdf",
      "search": "https://www.bloomberg.com/search?query=Plunging%20Fuel%20Prices%20Bring%20Relief%20for%20Drivers%20and%20Central%20Banks"
     },
     {
@@ -1111,7 +1111,7 @@
      "date": "2026-11-28T13:08:13Z",
      "url": null,
      "credit": "Bloomberg",
-     "private": null,
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Vujcic_and_Kocher_Hint_at_More_ECB_Rate_Hiking_Kurier_Reports_-_Bloomberg.pdf",
      "search": "https://www.bloomberg.com/search?query=Vujcic%20and%20Kocher%20Hint%20at%20More%20ECB%20Rate%20Hiking%2C%20Kurier%20Reports"
     },
     {
@@ -1119,7 +1119,7 @@
      "date": "2026-11-28T13:08:13Z",
      "url": null,
      "credit": "Bloomberg",
-     "private": null,
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/World_Economy_Latest_-_US_Consumers_Temper_Spending_After_Recent_Burst_-_Bloomberg.pdf",
      "search": "https://www.bloomberg.com/search?query=World%20Economy%20Latest%20-%20US%20Consumers%20Temper%20Spending%20After%20Recent%20Burst"
     },
     {
@@ -1789,6 +1789,28 @@
    "credit": null,
    "files": [
     {
+     "name": "serale-2026-11-27.pdf",
+     "name_orig": "serale-2026-11-27.pdf",
+     "path": "assets/zerohedge/serale-2026-11-27.pdf",
+     "type": "pdf",
+     "date": "2026-11-28T18:53:17Z",
+     "size": 306584,
+     "sha": "0138acb853dd34939d8a351fdd6241898521c3fc",
+     "source": "artifact:zh-wrap/serale/serale-2026-11-27.pdf",
+     "artifact": 15276612329
+    },
+    {
+     "name": "zerohedge-2026-11-28-pranzo.pdf",
+     "name_orig": "zerohedge-2026-11-28-pranzo.pdf",
+     "path": "assets/zerohedge/zerohedge-2026-11-28-pranzo.pdf",
+     "type": "pdf",
+     "date": "2026-11-28T18:53:17Z",
+     "size": 39908,
+     "sha": "ed73646ef2656512dce12af674e4e70e325d46d7",
+     "source": "artifact:zh-wrap/zerohedge-2026-11-28-pranzo.pdf",
+     "artifact": 15276612329
+    },
+    {
      "name": "zerohedge-2026-11-28-sera.pdf",
      "name_orig": "zerohedge-2026-11-28-sera.pdf",
      "path": "assets/zerohedge/zerohedge-2026-11-28-sera.pdf",
@@ -1798,35 +1820,13 @@
      "sha": "3b47d0931abb477e7f86be5dee2ee730ae952e1f",
      "source": "artifact:zh-wrap/zerohedge-2026-11-28-sera.pdf",
      "artifact": 15245976714
-    },
-    {
-     "name": "serale-2026-11-27.pdf",
-     "name_orig": "serale-2026-11-27.pdf",
-     "path": "assets/zerohedge/serale-2026-11-27.pdf",
-     "type": "pdf",
-     "date": "2026-11-28T03:14:50Z",
-     "size": 306584,
-     "sha": "0138acb853dd34939d8a351fdd6241898521c3fc",
-     "source": "artifact:zh-wrap/serale/serale-2026-11-27.pdf",
-     "artifact": 15245976714
-    },
-    {
-     "name": "serale-2026-11-26.pdf",
-     "name_orig": "serale-2026-11-26.pdf",
-     "path": "assets/zerohedge/serale-2026-11-26.pdf",
-     "type": "pdf",
-     "date": "2026-11-27T19:38:59Z",
-     "size": 300184,
-     "sha": "a38e740575cde316737e20e4e86d08d4b765f1da",
-     "source": "artifact:zh-wrap/serale/serale-2026-11-26.pdf",
-     "artifact": 15226229667
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-11-28T03:14:50Z"
+   "updated": "2026-11-28T18:53:17Z"
   },
   {
    "id": "fed",
@@ -2746,7 +2746,6 @@
  },
  "artifacts_seen": {
   "empty": [
-   12926340938,
    12995161662,
    13002267536,
    13172489837,
@@ -2770,7 +2769,6 @@
    13983183926,
    14062909279,
    14074553096,
-   14126313576,
    14135394790,
    14135527469,
    14136543272,
@@ -2986,6 +2984,7 @@
    15056019443,
    15057417829,
    15057609557,
+   15058046795,
    15060216292,
    15062975170,
    15070500713,
@@ -3011,7 +3010,7 @@
   ]
  },
  "monitor": {
-  "generato": "2026-11-28T16:20:42.613987+00:00",
+  "generato": "2026-11-28T19:35:19.380712+00:00",
   "workflow": {
    "market-wrap/market-wrap.yml": {
     "nomi": [
@@ -3075,12 +3074,12 @@
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": {
-     "quando": "2026-11-28T06:08:05+00:00",
-     "url": "https://github.com/guado77/gmail-wrap/actions/runs/46115168761",
+     "quando": "2026-11-28T16:21:20+00:00",
+     "url": "https://github.com/guado77/gmail-wrap/actions/runs/46164675075",
      "passo": "Genera e invia il digest"
     },
     "url": "https://github.com/guado77/gmail-wrap/actions/workflows/gmail-wrap.yml",
-    "rilanciato": "2026-11-28T16:20:42.613987+00:00"
+    "forzato": "2026-11-28T19:35:19.380712+00:00"
    },
    "chat-wrap/chat-wrap.yml": {
     "nomi": [
@@ -3090,8 +3089,8 @@
     "workflow": "chat-wrap.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-11-22T23:36:27+00:00",
-    "esito": "mancata",
-    "slot": "2026-11-28T08:00:00+01:00",
+    "esito": "attesa",
+    "slot": "2026-11-28T20:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3138,15 +3137,15 @@
     "repo": "tvol-wrap",
     "workflow": "tvol.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-11-28T15:53:34+00:00",
-    "esito": "ritardo",
-    "slot": "2026-11-28T10:00:00+01:00",
+    "ultima_uscita": "2026-11-28T16:29:24+00:00",
+    "esito": "attesa",
+    "slot": "2026-11-28T18:30:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": {
-     "quando": "2026-11-28T15:58:03+00:00",
-     "url": "https://github.com/guado77/tvol-wrap/actions/runs/46162194070",
+     "quando": "2026-11-28T16:36:47+00:00",
+     "url": "https://github.com/guado77/tvol-wrap/actions/runs/46165348454",
      "passo": "aggiorna lo storico"
     },
     "url": "https://github.com/guado77/tvol-wrap/actions/workflows/tvol.yml"
@@ -3169,7 +3168,8 @@
      "url": "https://github.com/guado77/oil-wrap/actions/runs/46115171025",
      "passo": "Genera e invia"
     },
-    "url": "https://github.com/guado77/oil-wrap/actions/workflows/oil-wrap.yml"
+    "url": "https://github.com/guado77/oil-wrap/actions/workflows/oil-wrap.yml",
+    "forzato": "2026-11-28T19:35:19.380712+00:00"
    },
    "pun-wrap/pun-wrap.yml": {
     "nomi": [
@@ -3218,8 +3218,8 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "zh.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-11-28T03:14:46+00:00",
-    "esito": "attesa",
+    "ultima_uscita": "2026-11-28T18:53:13+00:00",
+    "esito": "ritardo",
     "slot": "2026-11-28T13:00:00+01:00",
     "condizionale": false,
     "manuale": null,
@@ -3235,8 +3235,8 @@
     "workflow": "spg.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-11-27T19:38:12+00:00",
-    "esito": "ritardo",
-    "slot": "2026-11-27T15:35:00+01:00",
+    "esito": null,
+    "slot": null,
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
@@ -3471,17 +3471,18 @@
     "workflow": "fi-wrap.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-11-25T10:15:04+00:00",
-    "esito": "attesa",
+    "esito": "mancata",
     "slot": "2026-11-28T12:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": {
-     "quando": "2026-11-25T10:07:46+00:00",
-     "url": "https://github.com/guado77/fi-wrap/actions/runs/45591943486",
-     "passo": "Dipendenze di sistema (WeasyPrint + conversione PNG)"
+     "quando": "2026-11-28T18:35:43+00:00",
+     "url": "https://github.com/guado77/fi-wrap/actions/runs/46176656604",
+     "passo": "Genera e pubblica"
     },
-    "url": "https://github.com/guado77/fi-wrap/actions/workflows/fi-wrap.yml"
+    "url": "https://github.com/guado77/fi-wrap/actions/workflows/fi-wrap.yml",
+    "forzato": "2026-11-28T19:35:19.380712+00:00"
    },
    "macro-wrap-bot/macro_wrap_settimanale.yaml": {
     "nomi": [
@@ -3577,7 +3578,8 @@
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/cftc.yml"
+    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/cftc.yml",
+    "forzato": "2026-11-28T19:35:19.380712+00:00"
    },
    "imf-spglobal-wrap_/dts.yml": {
     "nomi": [
@@ -3593,7 +3595,8 @@
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/dts.yml"
+    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/dts.yml",
+    "forzato": "2026-11-28T19:35:19.380712+00:00"
    },
    "imf-spglobal-wrap_/cbo.yml": {
     "nomi": [
@@ -3679,8 +3682,8 @@
     "workflow": "headline-wrap.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-11-27T17:04:40+00:00",
-    "esito": "ok",
-    "slot": "2026-11-27T18:00:00+01:00",
+    "esito": null,
+    "slot": null,
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3697,13 +3700,19 @@
    "wrap": [],
    "dal": null
   },
-  "forzati": []
+  "forzati": [
+   "fi-wrap/fi-wrap.yml",
+   "gmail-wrap/gmail-wrap.yml",
+   "imf-spglobal-wrap_/cftc.yml",
+   "imf-spglobal-wrap_/dts.yml",
+   "oil-wrap/oil-wrap.yml"
+  ]
  },
  "edizione": {
   "nome": "sera",
-  "giorno": "2026-11-27",
-  "quando": "2026-11-27T21:09:36Z",
-  "aggiornati": 23,
+  "giorno": "2026-11-28",
+  "quando": "2026-11-28T21:18:30Z",
+  "aggiornati": 28,
   "mancanti": 0,
   "completa": false
  }
