@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T03:10:41Z",
+ "generated_at": "2026-11-30T13:41:00Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -11,6 +11,17 @@
    "desc": "Wrap cross-asset del mattino e della sera.",
    "credit": null,
    "files": [
+    {
+     "name": "wrap_morning_20261130_1031.png",
+     "name_orig": "wrap_morning_20261130_1031.png",
+     "path": "assets/market-wrap/wrap_morning_20261130_1031.png",
+     "type": "png",
+     "date": "2026-11-30T09:32:35Z",
+     "size": 246956,
+     "sha": "e5660d7596028609ed3b61c7c45bb47e839236c1",
+     "source": "artifact:market-wrap-morning/wrap_morning_20261130_1031.png",
+     "artifact": 15364625367
+    },
     {
      "name": "wrap_evening_20261128_0429.png",
      "name_orig": "wrap_evening_20261128_0429.png",
@@ -56,15 +67,15 @@
      "artifact": 15148898296
     },
     {
-     "name": "wrap_evening_20261126_0445.png",
-     "name_orig": "wrap_evening_20261126_0445.png",
-     "path": "assets/market-wrap/wrap_evening_20261126_0445.png",
-     "type": "png",
-     "date": "2026-11-26T03:47:06Z",
-     "size": 246105,
-     "sha": "cbb1007b90ff2fdc77c618a9491de3cbf218f99f",
-     "source": "artifact:market-wrap-evening/wrap_evening_20261126_0445.png",
-     "artifact": 15084439842
+     "name": "market-wrap-2026-11-30-1031.pdf",
+     "name_orig": "market-wrap-2026-11-30-1031.pdf",
+     "path": "assets/market-wrap/market-wrap-2026-11-30-1031.pdf",
+     "type": "pdf",
+     "date": "2026-11-30T09:32:35Z",
+     "size": 1024423,
+     "sha": "b400cd83377d3847eeafd36ef52b02919f548c58",
+     "source": "artifact:market-wrap-morning/market-wrap-2026-11-30-1031.pdf",
+     "artifact": 15364625367
     },
     {
      "name": "market-wrap-2026-11-28-0429.pdf",
@@ -109,24 +120,13 @@
      "sha": "70274ec3117e102a03fa6d3cdbb81e5540fba8ca",
      "source": "artifact:market-wrap-morning/market-wrap-2026-11-26-2034.pdf",
      "artifact": 15148898296
-    },
-    {
-     "name": "market-wrap-2026-11-26-0445.pdf",
-     "name_orig": "market-wrap-2026-11-26-0445.pdf",
-     "path": "assets/market-wrap/market-wrap-2026-11-26-0445.pdf",
-     "type": "pdf",
-     "date": "2026-11-26T03:47:06Z",
-     "size": 1026446,
-     "sha": "f2aa8afbd86dbf78ca45dc6567b9cf83bdf98a18",
-     "source": "artifact:market-wrap-evening/market-wrap-2026-11-26-0445.pdf",
-     "artifact": 15084439842
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
-   "hero": "assets/market-wrap/wrap_evening_20261128_0429.png",
-   "updated": "2026-11-28T03:31:07Z"
+   "hero": "assets/market-wrap/wrap_morning_20261130_1031.png",
+   "updated": "2026-11-30T09:32:35Z"
   },
   {
    "id": "headline-wrap",
@@ -1553,11 +1553,11 @@
      "name_orig": "serale-2026-11-29.pdf",
      "path": "assets/ecb/serale-2026-11-29.pdf",
      "type": "pdf",
-     "date": "2026-11-30T01:55:06Z",
+     "date": "2026-11-30T09:30:58Z",
      "size": 290798,
      "sha": "3040f0e313a953c4301de0e6c2f3c7e4a64fdfb7",
      "source": "artifact:ecb-wrap/serale/serale-2026-11-29.pdf",
-     "artifact": 15340831441
+     "artifact": 15362857182
     },
     {
      "name": "serale-2026-11-28.pdf",
@@ -1575,18 +1575,18 @@
      "name_orig": "serale-2026-11-27.pdf",
      "path": "assets/ecb/serale-2026-11-27.pdf",
      "type": "pdf",
-     "date": "2026-11-28T06:08:34Z",
+     "date": "2026-11-27T11:00:00Z",
      "size": 306584,
      "sha": "0138acb853dd34939d8a351fdd6241898521c3fc",
      "source": "artifact:ecb-wrap/serale/serale-2026-11-27.pdf",
-     "artifact": 15251765398
+     "artifact": 15362857182
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-11-30T01:55:06Z"
+   "updated": "2026-11-30T09:30:58Z"
   },
   {
    "id": "ep-think-tank",
@@ -1745,11 +1745,11 @@
      "name_orig": "serale-2026-11-29.pdf",
      "path": "assets/press-corner/serale-2026-11-29.pdf",
      "type": "pdf",
-     "date": "2026-11-30T01:32:33Z",
+     "date": "2026-11-30T09:30:54Z",
      "size": 290798,
      "sha": "3040f0e313a953c4301de0e6c2f3c7e4a64fdfb7",
      "source": "artifact:pc-wrap/serale/serale-2026-11-29.pdf",
-     "artifact": 15339907451
+     "artifact": 15364570088
     },
     {
      "name": "serale-2026-11-28.pdf",
@@ -1767,18 +1767,18 @@
      "name_orig": "serale-2026-11-27.pdf",
      "path": "assets/press-corner/serale-2026-11-27.pdf",
      "type": "pdf",
-     "date": "2026-11-28T06:08:34Z",
+     "date": "2026-11-27T11:00:00Z",
      "size": 306584,
      "sha": "0138acb853dd34939d8a351fdd6241898521c3fc",
      "source": "artifact:pc-wrap/serale/serale-2026-11-27.pdf",
-     "artifact": 15251575786
+     "artifact": 15364570088
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-11-30T01:32:33Z"
+   "updated": "2026-11-30T09:30:54Z"
   },
   {
    "id": "zerohedge",
@@ -2157,6 +2157,118 @@
    ],
    "papers": [
     {
+     "title": "The Bank of Japan's Semiannual Report on Currency and Monetary Control",
+     "path": "assets/bis/The_Bank_of_Japan_s_Semiannual_Report_on_Currency_and_Monetary_Control.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-11-30T09:10:11Z",
+     "size": 368716,
+     "sha": "e1b832f1173c739a51d14c3c2da2ad5c0976cff3",
+     "source": "dati/pdf/ingresso/The Bank of Japan's Semiannual Report on Currency and Monetary Control.pdf",
+     "name_orig": "The Bank of Japan's Semiannual Report on Currency and Monetary Control.pdf",
+     "credit": "BIS"
+    },
+    {
+     "title": "Europe and China   a changing relationship in a changing world",
+     "path": "assets/bis/Europe_and_China_-_a_changing_relationship_in_a_changing_world.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-11-30T09:10:00Z",
+     "size": 373446,
+     "sha": "c93dacd3808409ff85d0eadb9bf9c02044d94602",
+     "source": "dati/pdf/ingresso/Europe and China - a changing relationship in a changing world.pdf",
+     "name_orig": "Europe and China - a changing relationship in a changing world.pdf",
+     "credit": "BIS"
+    },
+    {
+     "title": "The carrot, the stick and the yardstick big techs' implications for open finance (14jxrsb5o5f)",
+     "path": "assets/bis/The_carrot_the_stick_and_the_yardstick_big_techs_implications_for_open_finance_14jxrsb5o5f.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-11-30T09:09:42Z",
+     "size": 571032,
+     "sha": "52c842d13120e4941f93462ebcd1f8c64bf0dda7",
+     "source": "dati/pdf/ingresso/The carrot, the stick and the yardstick big techs' implications for open finance (14jxrsb5o5f).pdf",
+     "name_orig": "The carrot, the stick and the yardstick big techs' implications for open finance (14jxrsb5o5f).pdf",
+     "credit": "BIS"
+    },
+    {
+     "title": "Guidelines on counterparty credit risk management – Executive Summary (e7wkocvp_ry)",
+     "path": "assets/bis/Guidelines_on_counterparty_credit_risk_management_Executive_Summary_e7wkocvp_ry.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-11-30T09:09:37Z",
+     "size": 215973,
+     "sha": "e836fa673afe1429f5fda11af7a22bb4705e3e5b",
+     "source": "dati/pdf/ingresso/Guidelines on counterparty credit risk management – Executive Summary (e7wkocvp_ry).pdf",
+     "name_orig": "Guidelines on counterparty credit risk management – Executive Summary (e7wkocvp_ry).pdf",
+     "credit": "BIS"
+    },
+    {
+     "title": "Inflation expectations in the context of climate change and the green transition (hrbwfltkj0h)",
+     "path": "assets/bis/Inflation_expectations_in_the_context_of_climate_change_and_the_green_transition_hrbwfltkj0h.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-11-30T09:09:33Z",
+     "size": 1106013,
+     "sha": "5827e33df78b352de5c08eda812e346342ba7a04",
+     "source": "dati/pdf/ingresso/Inflation expectations in the context of climate change and the green transition (hrbwfltkj0h).pdf",
+     "name_orig": "Inflation expectations in the context of climate change and the green transition (hrbwfltkj0h).pdf",
+     "credit": "BIS"
+    },
+    {
+     "title": "Banking across borders where to lend from differs by sector (6hy9sxs4l6m)",
+     "path": "assets/bis/Banking_across_borders_where_to_lend_from_differs_by_sector_6hy9sxs4l6m.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-11-30T09:09:26Z",
+     "size": 1327791,
+     "sha": "1463363c1f53e4a6ce93b4a8f01bf0caa32624ed",
+     "source": "dati/pdf/ingresso/Banking across borders where to lend from differs by sector (6hy9sxs4l6m).pdf",
+     "name_orig": "Banking across borders where to lend from differs by sector (6hy9sxs4l6m).pdf",
+     "credit": "BIS"
+    },
+    {
+     "title": "fsi insight 79 carrot stick yardstick open finance executive summary",
+     "path": "assets/bis/2026-11-26-fsi-insight-79-carrot-stick-yardstick-open-finance-executive-summary.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-11-26T11:00:00Z",
+     "size": 100873,
+     "sha": "ded6f28d9e800128b1127fc271e353d72a7ac35e",
+     "source": "dati/pdf/ingresso/2026-11-26-fsi-insight-79-carrot-stick-yardstick-open-finance-executive-summary.pdf",
+     "name_orig": "2026-11-26-fsi-insight-79-carrot-stick-yardstick-open-finance-executive-summary.pdf",
+     "credit": "BIS"
+    },
+    {
+     "title": "wp1398 when unthinkable happens perceptions monetary policy tail events",
+     "path": "assets/bis/2026-11-24-wp1398-when-unthinkable-happens-perceptions-monetary-policy-tail-events.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-11-24T11:00:00Z",
+     "size": 4664099,
+     "sha": "e6e21c3abdbb161ef4ae98e87e0946186f53a6e2",
+     "source": "dati/pdf/ingresso/2026-11-24-wp1398-when-unthinkable-happens-perceptions-monetary-policy-tail-events.pdf",
+     "name_orig": "2026-11-24-wp1398-when-unthinkable-happens-perceptions-monetary-policy-tail-events.pdf",
+     "credit": "BIS"
+    },
+    {
      "title": "Economic activity, prices, and monetary policy in Japan",
      "path": "assets/bis/2026-11-19-speech-boj-asada-economic-activity-prices-monetary-policy-japan.pdf",
      "url": "https://www.bis.org/speeches/20260916-economic-activity-prices-and-monetary-policy-japan",
@@ -2323,124 +2435,12 @@
      "source": "dati/pdf/elaborati/2026-10-19-speech-mas-chia-building-trusted-foundations-digital-finance.pdf",
      "name_orig": "2026-10-19-speech-mas-chia-building-trusted-foundations-digital-finance.pdf",
      "credit": "BIS"
-    },
-    {
-     "title": "Are stablecoins and bank deposits substitutes?",
-     "path": "assets/bis/2026-10-13-wp1382-stablecoins-bank-deposits-substitutes.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "Rashad Ahmed and Inaki Aldasoro",
-     "pubdate": "2026-10-19",
-     "date": "2026-10-19T10:00:00Z",
-     "size": 371187,
-     "sha": "740c4010a37f058d994d22ff8e27727c6c4fc91a",
-     "source": "dati/pdf/elaborati/2026-10-13-wp1382-stablecoins-bank-deposits-substitutes.pdf",
-     "name_orig": "2026-10-13-wp1382-stablecoins-bank-deposits-substitutes.pdf",
-     "credit": "BIS"
-    },
-    {
-     "title": "Money and the architecture of trust",
-     "path": "assets/bis/2026-10-14-paper-175-money-architecture-trust.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "I�aki Aldasoro",
-     "pubdate": "2026-10-19",
-     "date": "2026-10-19T10:00:00Z",
-     "size": 837337,
-     "sha": "c61a356402853edb0bea4052b0488ef422d67e6a",
-     "source": "dati/pdf/elaborati/2026-10-14-paper-175-money-architecture-trust.pdf",
-     "name_orig": "2026-10-14-paper-175-money-architecture-trust.pdf",
-     "credit": "BIS"
-    },
-    {
-     "title": "Offshore forwards and exchange rate transmission in emerging markets",
-     "path": "assets/bis/2026-10-16-wp1383-offshore-forwards-exchange-rate-transmission-emerging-markets.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "Gerardo Ferrara, Andreas Schrimpf, Ganesh Viswanath-Natraj and Zijie Wang",
-     "pubdate": "2026-10-19",
-     "date": "2026-10-19T10:00:00Z",
-     "size": 1114266,
-     "sha": "9fb005743be05ccd53fcbecb1642b60eabfaf790",
-     "source": "dati/pdf/elaborati/2026-10-16-wp1383-offshore-forwards-exchange-rate-transmission-emerging-markets.pdf",
-     "name_orig": "2026-10-16-wp1383-offshore-forwards-exchange-rate-transmission-emerging-markets.pdf",
-     "credit": "BIS"
-    },
-    {
-     "title": "Basel Committee finalises measures to address window-dressing in the G-SIB framework and consults on G-SIB methodology review | Bank for International Settlements",
-     "path": "assets/bis/Basel_Committee_finalises_measures_to_address_window-dressing_in_the_G-SIB_framework_and_consults_on_G-SIB_met_xafhp2iapff.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-19",
-     "date": "2026-10-19T10:00:00Z",
-     "size": 345510,
-     "sha": "40f7603f76d074a8b1d3f000951cd4f1da6567b4",
-     "source": "dati/pdf/elaborati/Basel Committee finalises measures to address window-dressing in the G-SIB framework and consults on G-SIB met (xafhp2iapff).pdf",
-     "name_orig": "Basel Committee finalises measures to address window-dressing in the G-SIB framework and consults on G-SIB met (xafhp2iapff).pdf",
-     "credit": "BIS"
-    },
-    {
-     "title": "Cross-border payments as a necessity for Africa's resilience and economic transformation | Bank for International Settlements",
-     "path": "assets/bis/Cross-border_payments_as_a_necessity_for_Africa_s_resilience_and_economic_transformation.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-19",
-     "date": "2026-10-19T10:00:00Z",
-     "size": 473128,
-     "sha": "fbe82fd07034593aa5251ae649c24716f45c553d",
-     "source": "dati/pdf/elaborati/Cross-border payments as a necessity for Africa's resilience and economic transformation.pdf",
-     "name_orig": "Cross-border payments as a necessity for Africa's resilience and economic transformation.pdf",
-     "credit": "BIS"
-    },
-    {
-     "title": "Global standard-setting bodies publish final report on guidance for FMIs on general business risks and general business losses | Bank for International Settlements",
-     "path": "assets/bis/Global_standard-setting_bodies_publish_final_report_on_guidance_for_FMIs_on_general_business_risks_and_general_business_losses.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-19",
-     "date": "2026-10-19T10:00:00Z",
-     "size": 365404,
-     "sha": "86b4703494c9726d9236a284a73089835e215d00",
-     "source": "dati/pdf/elaborati/Global standard-setting bodies publish final report on guidance for FMIs on general business risks and general business losses.pdf",
-     "name_orig": "Global standard-setting bodies publish final report on guidance for FMIs on general business risks and general business losses.pdf",
-     "credit": "BIS"
-    },
-    {
-     "title": "Intelligence-led financial crime prevention: the power of data, insights and collaboration | Bank for International Settlements",
-     "path": "assets/bis/Intelligence-led_financial_crime_prevention_the_power_of_data_insights_and_collaboration.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-19",
-     "date": "2026-10-19T10:00:00Z",
-     "size": 467240,
-     "sha": "49de30550ecfe73cb3cba8d357a0a0d4e4d60279",
-     "source": "dati/pdf/elaborati/Intelligence-led financial crime prevention the power of data, insights and collaboration.pdf",
-     "name_orig": "Intelligence-led financial crime prevention the power of data, insights and collaboration.pdf",
-     "credit": "BIS"
-    },
-    {
-     "title": "Leveraging the Mauritius IFC as a payment system hub | Bank for International Settlements",
-     "path": "assets/bis/Leveraging_the_Mauritius_IFC_as_a_payment_system_hub.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-19",
-     "date": "2026-10-19T10:00:00Z",
-     "size": 439364,
-     "sha": "bf917e1baf47ff0a38db993ebdffc7c2d62d95b1",
-     "source": "dati/pdf/elaborati/Leveraging the Mauritius IFC as a payment system hub.pdf",
-     "name_orig": "Leveraging the Mauritius IFC as a payment system hub.pdf",
-     "credit": "BIS"
     }
    ],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-11-25T10:37:51Z"
+   "updated": "2026-11-30T09:10:11Z"
   },
   {
    "id": "imf",
@@ -2767,7 +2767,6 @@
    13983183926,
    14062909279,
    14074553096,
-   14201592090,
    14231491652,
    14262962277,
    14264821807,
@@ -2999,6 +2998,8 @@
    15243455787,
    15244014785,
    15244693774,
+   15251575786,
+   15251765398,
    15267005843,
    15284671197,
    15314259021,
@@ -3006,7 +3007,7 @@
   ]
  },
  "monitor": {
-  "generato": "2026-11-30T02:55:29.552104+00:00",
+  "generato": "2026-11-30T09:28:49.290816+00:00",
   "workflow": {
    "market-wrap/market-wrap.yml": {
     "nomi": [
@@ -3016,13 +3017,14 @@
     "workflow": "market-wrap.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-11-28T03:31:04+00:00",
-    "esito": null,
-    "slot": null,
+    "esito": "mancata",
+    "slot": "2026-11-30T06:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/market-wrap/actions/workflows/market-wrap.yml"
+    "url": "https://github.com/guado77/market-wrap/actions/workflows/market-wrap.yml",
+    "forzato": "2026-11-30T09:28:49.290816+00:00"
    },
    "basis-trade-wrap/basis.yml": {
     "nomi": [
@@ -3048,8 +3050,8 @@
     "workflow": "imf.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-11-29T23:13:04+00:00",
-    "esito": "ritardo",
-    "slot": "2026-11-29T07:20:00+01:00",
+    "esito": "attesa",
+    "slot": "2026-11-30T07:20:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
@@ -3064,18 +3066,18 @@
     "workflow": "gmail-wrap.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-11-25T10:09:43+00:00",
-    "esito": "mancata",
-    "slot": "2026-11-29T22:00:00+01:00",
+    "esito": "attesa",
+    "slot": "2026-11-30T08:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": {
-     "quando": "2026-11-30T01:54:08+00:00",
-     "url": "https://github.com/guado77/gmail-wrap/actions/runs/46337551637",
+     "quando": "2026-11-30T02:56:07+00:00",
+     "url": "https://github.com/guado77/gmail-wrap/actions/runs/46343851311",
      "passo": "Genera e invia il digest"
     },
     "url": "https://github.com/guado77/gmail-wrap/actions/workflows/gmail-wrap.yml",
-    "rilanciato": "2026-11-30T02:55:29.552104+00:00"
+    "forzato": "2026-11-30T09:28:49.290816+00:00"
    },
    "chat-wrap/chat-wrap.yml": {
     "nomi": [
@@ -3085,8 +3087,8 @@
     "workflow": "chat-wrap.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-11-30T00:02:11+00:00",
-    "esito": "ritardo",
-    "slot": "2026-11-29T20:00:00+01:00",
+    "esito": "attesa",
+    "slot": "2026-11-30T08:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3101,8 +3103,8 @@
     "workflow": "fed_wrap_quotidiano.yaml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-11-29T16:00:02+00:00",
-    "esito": "nessuna_novita",
-    "slot": "2026-11-29T08:00:00+01:00",
+    "esito": "attesa",
+    "slot": "2026-11-30T08:00:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
@@ -3117,8 +3119,8 @@
     "workflow": "bis_wrap_quotidiano.yaml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-11-29T16:26:40+00:00",
-    "esito": "nessuna_novita",
-    "slot": "2026-11-29T08:30:00+01:00",
+    "esito": "attesa",
+    "slot": "2026-11-30T08:30:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
@@ -3154,8 +3156,8 @@
     "workflow": "oil-wrap.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-11-25T10:11:46+00:00",
-    "esito": null,
-    "slot": null,
+    "esito": "attesa",
+    "slot": "2026-11-30T10:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3164,7 +3166,8 @@
      "url": "https://github.com/guado77/oil-wrap/actions/runs/46265828968",
      "passo": "Genera e invia"
     },
-    "url": "https://github.com/guado77/oil-wrap/actions/workflows/oil-wrap.yml"
+    "url": "https://github.com/guado77/oil-wrap/actions/workflows/oil-wrap.yml",
+    "forzato": "2026-11-30T09:28:49.290816+00:00"
    },
    "pun-wrap/pun-wrap.yml": {
     "nomi": [
@@ -3174,8 +3177,8 @@
     "workflow": "pun-wrap.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-11-28T03:31:03+00:00",
-    "esito": null,
-    "slot": null,
+    "esito": "attesa",
+    "slot": "2026-11-30T10:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3297,7 +3300,8 @@
      "passo": "Genera e invia"
     },
     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/ecb.yml",
-    "causa": "crediti_api"
+    "causa": "crediti_api",
+    "forzato": "2026-11-30T09:28:49.290816+00:00"
    },
    "imf-spglobal-wrap_/ep.yml": {
     "nomi": [
@@ -3358,7 +3362,8 @@
      "passo": "Genera e invia"
     },
     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/pc.yml",
-    "causa": "crediti_api"
+    "causa": "crediti_api",
+    "forzato": "2026-11-30T09:28:49.290816+00:00"
    },
    "imf-spglobal-wrap_/istat.yml": {
     "nomi": [
@@ -3394,7 +3399,8 @@
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/macro-wrap-bot/actions/workflows/macro_wrap.yaml"
+    "url": "https://github.com/guado77/macro-wrap-bot/actions/workflows/macro_wrap.yaml",
+    "forzato": "2026-11-30T09:28:49.290816+00:00"
    },
    "imf-spglobal-wrap_/analysis-corner.yml": {
     "nomi": [
@@ -3478,7 +3484,8 @@
      "url": "https://github.com/guado77/fi-wrap/actions/runs/46265840873",
      "passo": "Genera e pubblica"
     },
-    "url": "https://github.com/guado77/fi-wrap/actions/workflows/fi-wrap.yml"
+    "url": "https://github.com/guado77/fi-wrap/actions/workflows/fi-wrap.yml",
+    "forzato": "2026-11-30T09:28:49.290816+00:00"
    },
    "macro-wrap-bot/macro_wrap_settimanale.yaml": {
     "nomi": [
@@ -3498,7 +3505,8 @@
      "url": "https://github.com/guado77/macro-wrap-bot/actions/runs/46265842993",
      "passo": "Genera e invia (settimanale)"
     },
-    "url": "https://github.com/guado77/macro-wrap-bot/actions/workflows/macro_wrap_settimanale.yaml"
+    "url": "https://github.com/guado77/macro-wrap-bot/actions/workflows/macro_wrap_settimanale.yaml",
+    "forzato": "2026-11-30T09:28:49.290816+00:00"
    },
    "FED-Wrap/fed_wrap_settimanale.yaml": {
     "nomi": [
@@ -3519,7 +3527,8 @@
      "passo": "Genera e invia"
     },
     "url": "https://github.com/guado77/FED-Wrap/actions/workflows/fed_wrap_settimanale.yaml",
-    "causa": "crediti_api"
+    "causa": "crediti_api",
+    "forzato": "2026-11-30T09:28:49.290816+00:00"
    },
    "Bis-Wrap/bis_wrap_settimanale.yaml": {
     "nomi": [
@@ -3529,8 +3538,8 @@
     "workflow": "bis_wrap_settimanale.yaml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-11-25T10:37:47+00:00",
-    "esito": null,
-    "slot": null,
+    "esito": "attesa",
+    "slot": "2026-11-30T09:30:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3549,8 +3558,8 @@
     "workflow": "consumi.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-11-23T18:19:57+00:00",
-    "esito": null,
-    "slot": null,
+    "esito": "attesa",
+    "slot": "2026-11-30T08:13:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3575,7 +3584,8 @@
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/cftc.yml"
+    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/cftc.yml",
+    "forzato": "2026-11-30T09:28:49.290816+00:00"
    },
    "imf-spglobal-wrap_/dts.yml": {
     "nomi": [
@@ -3591,7 +3601,8 @@
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/dts.yml"
+    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/dts.yml",
+    "forzato": "2026-11-30T09:28:49.290816+00:00"
    },
    "imf-spglobal-wrap_/cbo.yml": {
     "nomi": [
@@ -3676,9 +3687,9 @@
     "repo": "market-wrap",
     "workflow": "headline-wrap.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-11-27T17:04:40+00:00",
-    "esito": null,
-    "slot": null,
+    "ultima_uscita": "2026-11-30T09:29:19+00:00",
+    "esito": "ritardo",
+    "slot": "2026-11-30T08:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3699,7 +3710,19 @@
    ],
    "dal": "2026-11-29T16:40:16+00:00"
   },
-  "forzati": []
+  "forzati": [
+   "FED-Wrap/fed_wrap_settimanale.yaml",
+   "fi-wrap/fi-wrap.yml",
+   "gmail-wrap/gmail-wrap.yml",
+   "imf-spglobal-wrap_/cftc.yml",
+   "imf-spglobal-wrap_/dts.yml",
+   "imf-spglobal-wrap_/ecb.yml",
+   "imf-spglobal-wrap_/pc.yml",
+   "macro-wrap-bot/macro_wrap.yaml",
+   "macro-wrap-bot/macro_wrap_settimanale.yaml",
+   "market-wrap/market-wrap.yml",
+   "oil-wrap/oil-wrap.yml"
+  ]
  },
  "edizione": {
   "nome": "extra",
