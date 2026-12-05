@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T01:26:05Z",
+ "generated_at": "2026-12-05T01:57:34Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1423,62 +1423,62 @@
      "name_orig": "cftc_1_cruscotto.png",
      "path": "assets/cftc/cftc_1_cruscotto.png",
      "type": "png",
-     "date": "2026-11-30T20:33:18Z",
-     "size": 547193,
-     "sha": "776208c608ef03e51566b00ed42046a1a29c214b",
+     "date": "2026-12-05T01:36:39Z",
+     "size": 551301,
+     "sha": "36d6a458f10a6bdac763e5edb56c33f3d8a48993",
      "source": "artifact:cftc-wrap/cftc_1_cruscotto.png",
-     "artifact": 15421177226
+     "artifact": 15907711894
     },
     {
      "name": "cftc_2_tassi.png",
      "name_orig": "cftc_2_tassi.png",
      "path": "assets/cftc/cftc_2_tassi.png",
      "type": "png",
-     "date": "2026-11-30T20:33:18Z",
-     "size": 302447,
-     "sha": "9aa2fee12561b62f8b10e44ece062f4254a3c275",
+     "date": "2026-12-05T01:36:39Z",
+     "size": 306780,
+     "sha": "a20445277d00df71c0457871e476b7f6e9714fea",
      "source": "artifact:cftc-wrap/cftc_2_tassi.png",
-     "artifact": 15421177226
+     "artifact": 15907711894
     },
     {
      "name": "cftc_3_azionario.png",
      "name_orig": "cftc_3_azionario.png",
      "path": "assets/cftc/cftc_3_azionario.png",
      "type": "png",
-     "date": "2026-11-30T20:33:18Z",
-     "size": 203267,
-     "sha": "b37679d5d8f05cda3ac570dd0d738bf6fecb6df6",
+     "date": "2026-12-05T01:36:39Z",
+     "size": 204384,
+     "sha": "dcd620a8005306aa0ca90020aacf2c994fec31c9",
      "source": "artifact:cftc-wrap/cftc_3_azionario.png",
-     "artifact": 15421177226
+     "artifact": 15907711894
     },
     {
      "name": "cftc_4_materie_prime.png",
      "name_orig": "cftc_4_materie_prime.png",
      "path": "assets/cftc/cftc_4_materie_prime.png",
      "type": "png",
-     "date": "2026-11-30T20:33:18Z",
-     "size": 252108,
-     "sha": "8afedddaebb1dcf3c6da3d5cab91090a23c99bbb",
+     "date": "2026-12-05T01:36:39Z",
+     "size": 254465,
+     "sha": "9a470448848ad7b781e64b078b6ee1ba14cecef1",
      "source": "artifact:cftc-wrap/cftc_4_materie_prime.png",
-     "artifact": 15421177226
+     "artifact": 15907711894
     },
     {
      "name": "cftc_5_indice_cot.png",
      "name_orig": "cftc_5_indice_cot.png",
      "path": "assets/cftc/cftc_5_indice_cot.png",
      "type": "png",
-     "date": "2026-11-30T20:33:18Z",
-     "size": 207211,
-     "sha": "2c6cca3a7e8f21199b91486f7035313ae4eeb179",
+     "date": "2026-12-05T01:36:39Z",
+     "size": 206528,
+     "sha": "55eaaf64bd6e93b997c40793d19f51535ff15c65",
      "source": "artifact:cftc-wrap/cftc_5_indice_cot.png",
-     "artifact": 15421177226
+     "artifact": 15907711894
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": "assets/cftc/cftc_1_cruscotto.png",
-   "updated": "2026-11-30T20:33:18Z"
+   "updated": "2026-12-05T01:36:39Z"
   },
   {
    "id": "fiscal-flows",
@@ -1511,7 +1511,7 @@
      "size": 290798,
      "sha": "3040f0e313a953c4301de0e6c2f3c7e4a64fdfb7",
      "source": "artifact:ecb-wrap/serale/serale-2026-11-29.pdf",
-     "artifact": 15768034938
+     "artifact": 15907617820
     },
     {
      "name": "serale-2026-11-28.pdf",
@@ -1522,7 +1522,7 @@
      "size": 290219,
      "sha": "0da0d97c5b1fe6705c3f527164876d87c45311cc",
      "source": "artifact:ecb-wrap/serale/serale-2026-11-28.pdf",
-     "artifact": 15768034938
+     "artifact": 15907617820
     },
     {
      "name": "serale-2026-11-27.pdf",
@@ -1533,7 +1533,7 @@
      "size": 306584,
      "sha": "0138acb853dd34939d8a351fdd6241898521c3fc",
      "source": "artifact:ecb-wrap/serale/serale-2026-11-27.pdf",
-     "artifact": 15768034938
+     "artifact": 15907617820
     }
    ],
    "papers": [],
@@ -1607,7 +1607,7 @@
      "size": 290798,
      "sha": "3040f0e313a953c4301de0e6c2f3c7e4a64fdfb7",
      "source": "artifact:estat-wrap/serale/serale-2026-11-29.pdf",
-     "artifact": 15904754493
+     "artifact": 15908616175
     },
     {
      "name": "serale-2026-11-28.pdf",
@@ -1618,7 +1618,7 @@
      "size": 290219,
      "sha": "0da0d97c5b1fe6705c3f527164876d87c45311cc",
      "source": "artifact:estat-wrap/serale/serale-2026-11-28.pdf",
-     "artifact": 15904754493
+     "artifact": 15908616175
     },
     {
      "name": "serale-2026-11-27.pdf",
@@ -1629,7 +1629,7 @@
      "size": 306584,
      "sha": "0138acb853dd34939d8a351fdd6241898521c3fc",
      "source": "artifact:estat-wrap/serale/serale-2026-11-27.pdf",
-     "artifact": 15904754493
+     "artifact": 15908616175
     }
    ],
    "papers": [],
@@ -2726,9 +2726,7 @@
    14578500919,
    14659456859,
    14670817189,
-   14685230853,
    14685969671,
-   14686225387,
    14689226312,
    14694424374,
    14694722255,
@@ -2909,6 +2907,7 @@
    15468883563,
    15468982323,
    15469716513,
+   15470875563,
    15473140113,
    15478275309,
    15571693580,
@@ -2916,6 +2915,7 @@
    15584863041,
    15589479078,
    15601826000,
+   15620805029,
    15630304718,
    15634177718,
    15693458651,
