@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T18:25:23Z",
+ "generated_at": "2026-12-12T21:02:43Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -12,121 +12,33 @@
    "credit": null,
    "files": [
     {
-     "name": "wrap_evening_20261205_0402.png",
-     "name_orig": "wrap_evening_20261205_0402.png",
-     "path": "assets/market-wrap/wrap_evening_20261205_0402.png",
+     "name": "wrap_evening_20261212_2034.png",
+     "name_orig": "wrap_evening_20261212_2034.png",
+     "path": "assets/market-wrap/wrap_evening_20261212_2034.png",
      "type": "png",
-     "date": "2026-12-05T03:03:21Z",
-     "size": 245789,
-     "sha": "9b566a3b8222624c998f6ac4b34e7e5a9d8f5136",
-     "source": "artifact:market-wrap-evening/wrap_evening_20261205_0402.png",
-     "artifact": 15912121491
+     "date": "2026-12-12T19:35:41Z",
+     "size": 230816,
+     "sha": "df501ea980d4a0dc8fff744a94e6ff25d25d2b89",
+     "source": "artifact:market-wrap-evening/wrap_evening_20261212_2034.png",
+     "artifact": 16634712832
     },
     {
-     "name": "wrap_morning_20261204_1147.png",
-     "name_orig": "wrap_morning_20261204_1147.png",
-     "path": "assets/market-wrap/wrap_morning_20261204_1147.png",
-     "type": "png",
-     "date": "2026-12-04T10:49:05Z",
-     "size": 234960,
-     "sha": "dab8cab1299c576dca00facf2b1f32a420dcd102",
-     "source": "artifact:market-wrap-morning/wrap_morning_20261204_1147.png",
-     "artifact": 15832867448
-    },
-    {
-     "name": "wrap_evening_20261203_0804.png",
-     "name_orig": "wrap_evening_20261203_0804.png",
-     "path": "assets/market-wrap/wrap_evening_20261203_0804.png",
-     "type": "png",
-     "date": "2026-12-03T07:05:26Z",
-     "size": 252970,
-     "sha": "275db773b1a1528f38d7efa9dc66ed1e1fda3602",
-     "source": "artifact:market-wrap-evening/wrap_evening_20261203_0804.png",
-     "artifact": 15695051035
-    },
-    {
-     "name": "wrap_evening_20261201_2302.png",
-     "name_orig": "wrap_evening_20261201_2302.png",
-     "path": "assets/market-wrap/wrap_evening_20261201_2302.png",
-     "type": "png",
-     "date": "2026-12-01T22:04:34Z",
-     "size": 241066,
-     "sha": "b8b7f075d5ab779e4ef3a7acc5800439725425f3",
-     "source": "artifact:market-wrap-evening/wrap_evening_20261201_2302.png",
-     "artifact": 15544939432
-    },
-    {
-     "name": "wrap_morning_20261201_1109.png",
-     "name_orig": "wrap_morning_20261201_1109.png",
-     "path": "assets/market-wrap/wrap_morning_20261201_1109.png",
-     "type": "png",
-     "date": "2026-12-01T10:10:42Z",
-     "size": 241385,
-     "sha": "ed55cd99762483e892eb5cdb12a6a91c2df63d25",
-     "source": "artifact:market-wrap-morning/wrap_morning_20261201_1109.png",
-     "artifact": 15474221927
-    },
-    {
-     "name": "market-wrap-2026-12-05-0402.pdf",
-     "name_orig": "market-wrap-2026-12-05-0402.pdf",
-     "path": "assets/market-wrap/market-wrap-2026-12-05-0402.pdf",
+     "name": "market-wrap-2026-12-12-2034.pdf",
+     "name_orig": "market-wrap-2026-12-12-2034.pdf",
+     "path": "assets/market-wrap/market-wrap-2026-12-12-2034.pdf",
      "type": "pdf",
-     "date": "2026-12-05T03:03:21Z",
-     "size": 1033575,
-     "sha": "b1ff4673dae8ec46dd3275f67269b0f5f3187542",
-     "source": "artifact:market-wrap-evening/market-wrap-2026-12-05-0402.pdf",
-     "artifact": 15912121491
-    },
-    {
-     "name": "market-wrap-2026-12-04-1147.pdf",
-     "name_orig": "market-wrap-2026-12-04-1147.pdf",
-     "path": "assets/market-wrap/market-wrap-2026-12-04-1147.pdf",
-     "type": "pdf",
-     "date": "2026-12-04T10:49:05Z",
-     "size": 1017218,
-     "sha": "7b55112e7a15023ae88920b8695d1282f4c94068",
-     "source": "artifact:market-wrap-morning/market-wrap-2026-12-04-1147.pdf",
-     "artifact": 15832867448
-    },
-    {
-     "name": "market-wrap-2026-12-03-0804.pdf",
-     "name_orig": "market-wrap-2026-12-03-0804.pdf",
-     "path": "assets/market-wrap/market-wrap-2026-12-03-0804.pdf",
-     "type": "pdf",
-     "date": "2026-12-03T07:05:26Z",
-     "size": 1038224,
-     "sha": "8d21e998b09c2279aaad2be0a91855ca679fb4e8",
-     "source": "artifact:market-wrap-evening/market-wrap-2026-12-03-0804.pdf",
-     "artifact": 15695051035
-    },
-    {
-     "name": "market-wrap-2026-12-01-2302.pdf",
-     "name_orig": "market-wrap-2026-12-01-2302.pdf",
-     "path": "assets/market-wrap/market-wrap-2026-12-01-2302.pdf",
-     "type": "pdf",
-     "date": "2026-12-01T22:04:34Z",
-     "size": 1027969,
-     "sha": "ba8649591fd408c5f5574e028abb4fb5e870b452",
-     "source": "artifact:market-wrap-evening/market-wrap-2026-12-01-2302.pdf",
-     "artifact": 15544939432
-    },
-    {
-     "name": "market-wrap-2026-12-01-1109.pdf",
-     "name_orig": "market-wrap-2026-12-01-1109.pdf",
-     "path": "assets/market-wrap/market-wrap-2026-12-01-1109.pdf",
-     "type": "pdf",
-     "date": "2026-12-01T10:10:42Z",
-     "size": 1018997,
-     "sha": "2fccea8e1926ac46ba819ac33c27065ea4e213db",
-     "source": "artifact:market-wrap-morning/market-wrap-2026-12-01-1109.pdf",
-     "artifact": 15474221927
+     "date": "2026-12-12T19:35:41Z",
+     "size": 1018751,
+     "sha": "46710fe1be4250abd95ae5503ee65cd38582eb4d",
+     "source": "artifact:market-wrap-evening/market-wrap-2026-12-12-2034.pdf",
+     "artifact": 16634712832
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
-   "hero": "assets/market-wrap/wrap_evening_20261205_0402.png",
-   "updated": "2026-12-05T03:03:21Z"
+   "hero": "assets/market-wrap/wrap_evening_20261212_2034.png",
+   "updated": "2026-12-12T19:35:41Z"
   },
   {
    "id": "headline-wrap",
@@ -207,6 +119,17 @@
    "credit": null,
    "files": [
     {
+     "name": "card-2026-12-12-1934Z.png",
+     "name_orig": "card-2026-12-12-1934Z.png",
+     "path": "assets/desk/card-2026-12-12-1934Z.png",
+     "type": "png",
+     "date": "2026-12-12T19:34:00Z",
+     "size": 139619,
+     "sha": "9fa51efc993c1deafc2dce0e43306a66a7c9184a",
+     "source": "out/card-2026-12-12-1934Z.png",
+     "artifact": null
+    },
+    {
      "name": "card-2026-12-05-0255Z.png",
      "name_orig": "card-2026-12-05-0255Z.png",
      "path": "assets/desk/card-2026-12-05-0255Z.png",
@@ -215,7 +138,8 @@
      "size": 139311,
      "sha": "6a8183513d01a366679600fe3ec53bdb56695ea8",
      "source": "out/card-2026-12-05-0255Z.png",
-     "artifact": null
+     "artifact": null,
+     "vecchio": true
     },
     {
      "name": "card-2026-12-04-1039Z.png",
@@ -226,7 +150,8 @@
      "size": 137662,
      "sha": "6c865571b9aed7858d08d052bdd31d797dd07aeb",
      "source": "out/card-2026-12-04-1039Z.png",
-     "artifact": null
+     "artifact": null,
+     "vecchio": true
     },
     {
      "name": "card-2026-12-03-2059Z.png",
@@ -237,7 +162,8 @@
      "size": 138217,
      "sha": "03bb897a8bac9d2febb8ae189c96952b2e88f326",
      "source": "out/card-2026-12-03-2059Z.png",
-     "artifact": null
+     "artifact": null,
+     "vecchio": true
     },
     {
      "name": "card-2026-12-03-0703Z.png",
@@ -248,25 +174,15 @@
      "size": 137542,
      "sha": "36193ea65bb103ac21384724a89337ebc3926a75",
      "source": "out/card-2026-12-03-0703Z.png",
-     "artifact": null
-    },
-    {
-     "name": "card-2026-12-02-1648Z.png",
-     "name_orig": "card-2026-12-02-1648Z.png",
-     "path": "assets/desk/card-2026-12-02-1648Z.png",
-     "type": "png",
-     "date": "2026-12-02T16:48:00Z",
-     "size": 140688,
-     "sha": "369b179dab484c9b945ea3d07d7753c53bcd11b5",
-     "source": "out/card-2026-12-02-1648Z.png",
-     "artifact": null
+     "artifact": null,
+     "vecchio": true
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
-   "hero": "assets/desk/card-2026-12-05-0255Z.png",
-   "updated": "2026-12-05T02:55:00Z"
+   "hero": "assets/desk/card-2026-12-12-1934Z.png",
+   "updated": "2026-12-12T19:34:00Z"
   },
   {
    "id": "tvol-wrap",
@@ -466,29 +382,29 @@
      "name_orig": "fixed-income-giornaliero.png",
      "path": "assets/fi-giornaliero/fixed-income-giornaliero.png",
      "type": "png",
-     "date": "2026-12-05T03:06:54Z",
-     "size": 366384,
-     "sha": "1283f7e3b4aa871b0e9ce41944e98fe7483e0c94",
+     "date": "2026-12-12T19:38:42Z",
+     "size": 371643,
+     "sha": "81d728e84ddc11aedb09d1ff9b4c9f131daa5528",
      "source": "artifact:prova-fixed-income-giornaliero/fixed-income-giornaliero.png",
-     "artifact": 15911214253
+     "artifact": 16635280588
     },
     {
      "name": "fixed-income-giornaliero.pdf",
      "name_orig": "fixed-income-giornaliero.pdf",
      "path": "assets/fi-giornaliero/fixed-income-giornaliero.pdf",
      "type": "pdf",
-     "date": "2026-12-05T03:06:54Z",
-     "size": 23873,
-     "sha": "195d7aeb22f0791a8ec6c1734cd4fc55d75ca0d9",
+     "date": "2026-12-12T19:38:42Z",
+     "size": 23788,
+     "sha": "ce8ae567b1448cd3604e1388cce7d26ffd811f38",
      "source": "artifact:prova-fixed-income-giornaliero/fixed-income-giornaliero.pdf",
-     "artifact": 15911214253
+     "artifact": 16635280588
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": "assets/fi-giornaliero/fixed-income-giornaliero.png",
-   "updated": "2026-12-05T03:06:54Z"
+   "updated": "2026-12-12T19:38:42Z"
   },
   {
    "id": "ice-evening-wrap",
@@ -589,51 +505,51 @@
      "name_orig": "market_wrap_analisi.png",
      "path": "assets/pun-wrap/market_wrap_analisi.png",
      "type": "png",
-     "date": "2026-12-05T03:02:44Z",
-     "size": 719554,
-     "sha": "7f1a1cbbd8f0dae42bf17b1215522b3b6aab4b09",
+     "date": "2026-12-12T10:53:08Z",
+     "size": 706039,
+     "sha": "419cdb0c3082148fc8ece702bdddadd853ed0729",
      "source": "artifact:pun-wrap-immagini/market_wrap_analisi.png",
-     "artifact": 15910799435
+     "artifact": 16613390811
     },
     {
      "name": "market_wrap_bolletta.png",
      "name_orig": "market_wrap_bolletta.png",
      "path": "assets/pun-wrap/market_wrap_bolletta.png",
      "type": "png",
-     "date": "2026-12-05T03:02:44Z",
-     "size": 156287,
-     "sha": "7e22478351fe3e3e184619ab394d035e7425f8a7",
+     "date": "2026-12-12T10:53:08Z",
+     "size": 157773,
+     "sha": "ce85dce805dcea5604f2bf22e81753802841e487",
      "source": "artifact:pun-wrap-immagini/market_wrap_bolletta.png",
-     "artifact": 15910799435
-    },
-    {
-     "name": "market_wrap_gme.png",
-     "name_orig": "market_wrap_gme.png",
-     "path": "assets/pun-wrap/market_wrap_gme.png",
-     "type": "png",
-     "date": "2026-12-05T03:02:44Z",
-     "size": 490488,
-     "sha": "04c1149a60f3d4a69a05bc39ca4602b83b119d2f",
-     "source": "artifact:pun-wrap-immagini/market_wrap_gme.png",
-     "artifact": 15910799435
+     "artifact": 16613390811
     },
     {
      "name": "market_wrap_fondamentali.png",
      "name_orig": "market_wrap_fondamentali.png",
      "path": "assets/pun-wrap/market_wrap_fondamentali.png",
      "type": "png",
-     "date": "2026-12-04T10:29:30Z",
-     "size": 82734,
-     "sha": "4bda49995fe3f85179faf6864499be9b685819e1",
+     "date": "2026-12-12T10:53:08Z",
+     "size": 82440,
+     "sha": "e520e9ab55fed78a6cfd9dc141ce1427403916c3",
      "source": "artifact:pun-wrap-immagini/market_wrap_fondamentali.png",
-     "artifact": 15830914382
+     "artifact": 16613390811
+    },
+    {
+     "name": "market_wrap_gme.png",
+     "name_orig": "market_wrap_gme.png",
+     "path": "assets/pun-wrap/market_wrap_gme.png",
+     "type": "png",
+     "date": "2026-12-12T10:53:08Z",
+     "size": 493562,
+     "sha": "4384adb2048476cd648b272f84274df8c092467c",
+     "source": "artifact:pun-wrap-immagini/market_wrap_gme.png",
+     "artifact": 16613390811
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": "assets/pun-wrap/market_wrap_analisi.png",
-   "updated": "2026-12-05T03:02:44Z"
+   "updated": "2026-12-12T10:53:08Z"
   },
   {
    "id": "pun-diagnosi",
@@ -809,44 +725,56 @@
      "name_orig": "eia_1_scorte.png",
      "path": "assets/spr-monitor/eia_1_scorte.png",
      "type": "png",
-     "date": "2026-12-03T16:49:41Z",
-     "size": 175311,
-     "sha": "71bb8735ecd4212956d332373e45f9b26324ac10",
+     "date": "2026-12-12T19:35:12Z",
+     "size": 190252,
+     "sha": "e69b016e5756d793e165093faaad776ac57c0ae5",
      "source": "artifact:inventories/eia_1_scorte.png",
-     "artifact": 15749928310
+     "artifact": 16634349032
     },
     {
      "name": "eia_2_flussi.png",
      "name_orig": "eia_2_flussi.png",
      "path": "assets/spr-monitor/eia_2_flussi.png",
      "type": "png",
-     "date": "2026-12-03T16:49:41Z",
-     "size": 210129,
-     "sha": "19308282ea57493da7dae466d23193b51663cb66",
+     "date": "2026-12-12T19:35:12Z",
+     "size": 220220,
+     "sha": "19fa4150138dd2d665c83c0131cf1741a4caa1d4",
      "source": "artifact:inventories/eia_2_flussi.png",
-     "artifact": 15749928310
+     "artifact": 16634349032
     },
     {
      "name": "eia_3_paesi.png",
      "name_orig": "eia_3_paesi.png",
      "path": "assets/spr-monitor/eia_3_paesi.png",
      "type": "png",
-     "date": "2026-12-03T16:49:41Z",
-     "size": 155430,
-     "sha": "db1a5403b0e5b48d7d6887964f9b1cdd5b87ca02",
+     "date": "2026-12-12T19:35:12Z",
+     "size": 200004,
+     "sha": "76fddd05869ebede41def0200fe4b62a515d9e4c",
      "source": "artifact:inventories/eia_3_paesi.png",
-     "artifact": 15749928310
+     "artifact": 16634349032
     },
     {
      "name": "eia_note.png",
      "name_orig": "eia_note.png",
      "path": "assets/spr-monitor/eia_note.png",
      "type": "png",
-     "date": "2026-12-03T16:49:41Z",
+     "date": "2026-12-12T19:35:12Z",
      "size": 194912,
      "sha": "e0f34bea9d7acb1872232e845f22d3d1f1e176c5",
      "source": "artifact:inventories/eia_note.png",
-     "artifact": 15749928310
+     "artifact": 16634349032
+    },
+    {
+     "name": "EIA_weekly_2026-12-04.pdf",
+     "name_orig": "EIA_weekly_2026-12-04.pdf",
+     "path": "assets/spr-monitor/EIA_weekly_2026-12-04.pdf",
+     "type": "pdf",
+     "date": "2026-12-04T11:00:00Z",
+     "size": 773907,
+     "sha": "d75b2c4c5b5d2d36f9819426cc72aa8f53f11bb2",
+     "source": "artifact:inventories/EIA_weekly_2026-12-04.pdf",
+     "artifact": 16634349032,
+     "vecchio": true
     },
     {
      "name": "EIA_weekly_2026-11-27.pdf",
@@ -857,7 +785,8 @@
      "size": 718927,
      "sha": "ab33d6e3de9ebe8673c2385de0124b7e3823767d",
      "source": "artifact:inventories/EIA_weekly_2026-11-27.pdf",
-     "artifact": 15749928310
+     "artifact": 15749928310,
+     "vecchio": true
     },
     {
      "name": "EIA_weekly_2026-11-20.pdf",
@@ -870,25 +799,13 @@
      "source": "artifact:inventories/EIA_weekly_2026-11-20.pdf",
      "artifact": 15227477593,
      "vecchio": true
-    },
-    {
-     "name": "EIA_weekly_2026-11-13.pdf",
-     "name_orig": "EIA_weekly_2026-11-13.pdf",
-     "path": "assets/spr-monitor/EIA_weekly_2026-11-13.pdf",
-     "type": "pdf",
-     "date": "2026-11-13T11:00:00Z",
-     "size": 764745,
-     "sha": "59ade723469441a71310ba42d137a65ac0ae26da",
-     "source": "artifact:inventories/EIA_weekly_2026-11-13.pdf",
-     "artifact": 14476466896,
-     "vecchio": true
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": "assets/spr-monitor/eia_1_scorte.png",
-   "updated": "2026-12-03T16:49:41Z"
+   "updated": "2026-12-12T19:35:12Z"
   },
   {
    "id": "spr-doe",
@@ -917,29 +834,29 @@
      "name_orig": "inflazione-2026-11.pdf",
      "path": "assets/hicp-wrap/inflazione-2026-11.pdf",
      "type": "pdf",
-     "date": "2026-12-02T08:22:34Z",
-     "size": 6197890,
-     "sha": "080d3c26d8d8e36e800e1e94cd7bcbde890d230c",
+     "date": "2026-12-12T19:39:28Z",
+     "size": 6198361,
+     "sha": "466e63ea05bddbb511cd37b7f0662667f920b4cb",
      "source": "artifact:uscita/uscita/inflazione-2026-11.pdf",
-     "artifact": 15585166420
+     "artifact": 16635205921
     },
     {
      "name": "inflazione-2026-11.xlsx",
      "name_orig": "inflazione-2026-11.xlsx",
      "path": "assets/hicp-wrap/inflazione-2026-11.xlsx",
      "type": "xlsx",
-     "date": "2026-12-02T08:22:34Z",
-     "size": 547427,
-     "sha": "e248f5539687b825fdf1e57fd6df0ec065fe9a1f",
+     "date": "2026-12-12T19:39:28Z",
+     "size": 547464,
+     "sha": "bfb79757d1058510503914ee58429b6c8f1b4092",
      "source": "artifact:uscita/uscita/inflazione-2026-11.xlsx",
-     "artifact": 15585166420
+     "artifact": 16635205921
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-02T08:22:34Z"
+   "updated": "2026-12-12T19:39:28Z"
   },
   {
    "id": "blas-weekly",
@@ -1029,6 +946,86 @@
    "papers": [],
    "headlines": [
     {
+     "title": "Belgian Prime Minister Bart de Wever Set to Resign, Media Report",
+     "date": "2026-12-12T20:10:33Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Belgian_Prime_Minister_Bart_de_Wever_Set_to_Resign_Media_Report_-_Bloomberg.pdf",
+     "search": "https://www.bloomberg.com/search?query=Belgian%20Prime%20Minister%20Bart%20de%20Wever%20Set%20to%20Resign%2C%20Media%20Report"
+    },
+    {
+     "title": "EU Member States Have Failed to Reach Agreement on Carbon Reform",
+     "date": "2026-12-12T20:10:33Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/EU_Member_States_Have_Failed_to_Reach_Agreement_on_Carbon_Reform_-_Bloomberg.pdf",
+     "search": "https://www.bloomberg.com/search?query=EU%20Member%20States%20Have%20Failed%20to%20Reach%20Agreement%20on%20Carbon%20Reform"
+    },
+    {
+     "title": "Fed Raises Rates, Signals Additional Tightening in 2027",
+     "date": "2026-12-12T20:10:33Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Fed_Raises_Rates_Signals_Additional_Tightening_in_2027_-_Bloomberg.pdf",
+     "search": "https://www.bloomberg.com/search?query=Fed%20Raises%20Rates%2C%20Signals%20Additional%20Tightening%20in%202027"
+    },
+    {
+     "title": "German Lawmakers Approve Renewable Bill After Last-Minute Tweaks",
+     "date": "2026-12-12T20:10:33Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/German_Lawmakers_Approve_Renewable_Bill_After_Last-Minute_Tweaks_-_Bloomberg.pdf",
+     "search": "https://www.bloomberg.com/search?query=German%20Lawmakers%20Approve%20Renewable%20Bill%20After%20Last-Minute%20Tweaks"
+    },
+    {
+     "title": "Lula Puts Xi, Canada and Mexico on Agenda at Trump's G20",
+     "date": "2026-12-12T20:10:33Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Lula_Puts_Xi_Canada_and_Mexico_on_Agenda_at_Trump_s_G20_-_Bloomberg.pdf",
+     "search": "https://www.bloomberg.com/search?query=Lula%20Puts%20Xi%2C%20Canada%20and%20Mexico%20on%20Agenda%20at%20Trump%27s%20G20"
+    },
+    {
+     "title": "NYC Real Estate Dynasty Loses Luxury Towers to Lender as Refinancing Costs Climb",
+     "date": "2026-12-12T20:10:33Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/NYC_Real_Estate_Dynasty_Loses_Luxury_Towers_to_Lender_as_Refinancing_Costs_Climb_-_Bloomberg.pdf",
+     "search": "https://www.bloomberg.com/search?query=NYC%20Real%20Estate%20Dynasty%20Loses%20Luxury%20Towers%20to%20Lender%20as%20Refinancing%20Costs%20Climb"
+    },
+    {
+     "title": "Senate Passes Bill to Avert Shutdown, Delaying Fight on Iran War",
+     "date": "2026-12-12T20:10:33Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Senate_Passes_Bill_to_Avert_Shutdown_Delaying_Fight_on_Iran_War_-_Bloomberg.pdf",
+     "search": "https://www.bloomberg.com/search?query=Senate%20Passes%20Bill%20to%20Avert%20Shutdown%2C%20Delaying%20Fight%20on%20Iran%20War"
+    },
+    {
+     "title": "Trump Bets Blockade Will Make Iran Buckle But Allies Skeptical",
+     "date": "2026-12-12T20:10:33Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Trump_Bets_Blockade_Will_Make_Iran_Buckle_But_Allies_Skeptical_-_Bloomberg.pdf",
+     "search": "https://www.bloomberg.com/search?query=Trump%20Bets%20Blockade%20Will%20Make%20Iran%20Buckle%20But%20Allies%20Skeptical"
+    },
+    {
+     "title": "Trump and Xi to Dine After G20 as US Officials Downplay Tension",
+     "date": "2026-12-12T20:10:33Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Trump_and_Xi_to_Dine_After_G20_as_US_Officials_Downplay_Tension_-_Bloomberg.pdf",
+     "search": "https://www.bloomberg.com/search?query=Trump%20and%20Xi%20to%20Dine%20After%20G20%20as%20US%20Officials%20Downplay%20Tension"
+    },
+    {
+     "title": "US to Open Texas Port for Mexican Cattle Despite Screwworm Cases",
+     "date": "2026-12-12T20:10:33Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/US_to_Open_Texas_Port_for_Mexican_Cattle_Despite_Screwworm_Cases_-_Bloomberg.pdf",
+     "search": "https://www.bloomberg.com/search?query=US%20to%20Open%20Texas%20Port%20for%20Mexican%20Cattle%20Despite%20Screwworm%20Cases"
+    },
+    {
      "title": "Ireland Floats Plan to Bridge EU Divide on Carbon Market Reform",
      "date": "2026-11-29T20:09:37Z",
      "url": null,
@@ -1107,91 +1104,11 @@
      "credit": "Bloomberg",
      "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Jailed_Brazil_Beach_Soccer_Star_Drawn_Into_Russia-US_Spy_Dispute_-_Bloomberg.pdf",
      "search": "https://www.bloomberg.com/search?query=Jailed%20Brazil%20Beach%20Soccer%20Star%20Drawn%20Into%20Russia-US%20Spy%20Dispute"
-    },
-    {
-     "title": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks",
-     "date": "2026-11-28T13:08:13Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Plunging_Fuel_Prices_Bring_Relief_for_Drivers_and_Central_Banks_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=Plunging%20Fuel%20Prices%20Bring%20Relief%20for%20Drivers%20and%20Central%20Banks"
-    },
-    {
-     "title": "Vujcic and Kocher Hint at More ECB Rate Hiking, Kurier Reports",
-     "date": "2026-11-28T13:08:13Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Vujcic_and_Kocher_Hint_at_More_ECB_Rate_Hiking_Kurier_Reports_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=Vujcic%20and%20Kocher%20Hint%20at%20More%20ECB%20Rate%20Hiking%2C%20Kurier%20Reports"
-    },
-    {
-     "title": "World Economy Latest - US Consumers Temper Spending After Recent Burst",
-     "date": "2026-11-28T13:08:13Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/World_Economy_Latest_-_US_Consumers_Temper_Spending_After_Recent_Burst_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=World%20Economy%20Latest%20-%20US%20Consumers%20Temper%20Spending%20After%20Recent%20Burst"
-    },
-    {
-     "title": "AI Risk Puts Dollar on Track for Longest Winning Run Since 2024",
-     "date": "2026-11-27T13:08:26Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/AI_Risk_Puts_Dollar_on_Track_for_Longest_Winning_Run_Since_2024_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=AI%20Risk%20Puts%20Dollar%20on%20Track%20for%20Longest%20Winning%20Run%20Since%202024"
-    },
-    {
-     "title": "European Workers’ AI Use on Par With That of US Peers ECB Says",
-     "date": "2026-11-27T13:08:26Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/European_Workers_AI_Use_on_Par_With_That_of_US_Peers_ECB_Says_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=European%20Workers%E2%80%99%20AI%20Use%20on%20Par%20With%20That%20of%20US%20Peers%20ECB%20Says"
-    },
-    {
-     "title": "France’s Economy Slows More Than Previously Estimated",
-     "date": "2026-11-27T13:08:26Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Frances_Economy_Slows_More_Than_Previously_Estimated_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=France%E2%80%99s%20Economy%20Slows%20More%20Than%20Previously%20Estimated"
-    },
-    {
-     "title": "French Inflation Slows Much More Than Expected as Energy Eases",
-     "date": "2026-11-27T13:08:26Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/French_Inflation_Slows_Much_More_Than_Expected_as_Energy_Eases_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=French%20Inflation%20Slows%20Much%20More%20Than%20Expected%20as%20Energy%20Eases"
-    },
-    {
-     "title": "ICE Maintains Flagship Gilt Futures Design After Market Feedback",
-     "date": "2026-11-27T13:08:26Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/ICE_Maintains_Flagship_Gilt_Futures_Design_After_Market_Feedback_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=ICE%20Maintains%20Flagship%20Gilt%20Futures%20Design%20After%20Market%20Feedback"
-    },
-    {
-     "title": "India’s RBI to Help Small Firms Grow Globally Malhotra Says",
-     "date": "2026-11-27T13:08:26Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Indias_RBI_to_Help_Small_Firms_Grow_Globally_Malhotra_Says_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=India%E2%80%99s%20RBI%20to%20Help%20Small%20Firms%20Grow%20Globally%20Malhotra%20Says"
-    },
-    {
-     "title": "Iraqi Oil Loadings Get Pushed Back as Buyers Weigh Alternatives",
-     "date": "2026-11-27T13:08:26Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Iraqi_Oil_Loadings_Get_Pushed_Back_as_Buyers_Weigh_Alternatives_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=Iraqi%20Oil%20Loadings%20Get%20Pushed%20Back%20as%20Buyers%20Weigh%20Alternatives"
     }
    ],
    "error": null,
    "hero": null,
-   "updated": "2026-11-29T20:09:37Z"
+   "updated": "2026-12-12T20:10:33Z"
   },
   {
    "id": "spg",
@@ -1208,7 +1125,7 @@
      "date": "2026-12-03T13:31:02Z",
      "url": null,
      "credit": "S&P Global",
-     "private": null
+     "private": "https://github.com/guado77/market-desk-private/blob/main/spg/Pension_Risk_Transfer_The_Industrialization_of_Asset_Origination.pdf"
     },
     {
      "title": "AI Anxiety or Opportunity",
@@ -1365,7 +1282,7 @@
      "size": 290798,
      "sha": "3040f0e313a953c4301de0e6c2f3c7e4a64fdfb7",
      "source": "artifact:analysis-corner/serale/serale-2026-11-29.pdf",
-     "artifact": 15913215735
+     "artifact": 16635151438
     },
     {
      "name": "serale-2026-11-28.pdf",
@@ -1376,7 +1293,7 @@
      "size": 290219,
      "sha": "0da0d97c5b1fe6705c3f527164876d87c45311cc",
      "source": "artifact:analysis-corner/serale/serale-2026-11-28.pdf",
-     "artifact": 15913215735
+     "artifact": 16635151438
     },
     {
      "name": "serale-2026-11-27.pdf",
@@ -1387,7 +1304,7 @@
      "size": 306584,
      "sha": "0138acb853dd34939d8a351fdd6241898521c3fc",
      "source": "artifact:analysis-corner/serale/serale-2026-11-27.pdf",
-     "artifact": 15913215735
+     "artifact": 16635151438
     }
    ],
    "papers": [],
@@ -1423,62 +1340,62 @@
      "name_orig": "cftc_1_cruscotto.png",
      "path": "assets/cftc/cftc_1_cruscotto.png",
      "type": "png",
-     "date": "2026-12-05T01:36:39Z",
-     "size": 551301,
-     "sha": "36d6a458f10a6bdac763e5edb56c33f3d8a48993",
+     "date": "2026-12-12T19:36:35Z",
+     "size": 549047,
+     "sha": "1ca072642d92bf8f4620272a5fd8a5df6cf74e81",
      "source": "artifact:cftc-wrap/cftc_1_cruscotto.png",
-     "artifact": 15907711894
+     "artifact": 16635400619
     },
     {
      "name": "cftc_2_tassi.png",
      "name_orig": "cftc_2_tassi.png",
      "path": "assets/cftc/cftc_2_tassi.png",
      "type": "png",
-     "date": "2026-12-05T01:36:39Z",
-     "size": 306780,
-     "sha": "a20445277d00df71c0457871e476b7f6e9714fea",
+     "date": "2026-12-12T19:36:35Z",
+     "size": 311403,
+     "sha": "19037da1a401b67ed80b42e6abbee3b60beb002b",
      "source": "artifact:cftc-wrap/cftc_2_tassi.png",
-     "artifact": 15907711894
+     "artifact": 16635400619
     },
     {
      "name": "cftc_3_azionario.png",
      "name_orig": "cftc_3_azionario.png",
      "path": "assets/cftc/cftc_3_azionario.png",
      "type": "png",
-     "date": "2026-12-05T01:36:39Z",
-     "size": 204384,
-     "sha": "dcd620a8005306aa0ca90020aacf2c994fec31c9",
+     "date": "2026-12-12T19:36:35Z",
+     "size": 211960,
+     "sha": "6e749b68fdbb92f29ed9ea0e1b5851140761390e",
      "source": "artifact:cftc-wrap/cftc_3_azionario.png",
-     "artifact": 15907711894
+     "artifact": 16635400619
     },
     {
      "name": "cftc_4_materie_prime.png",
      "name_orig": "cftc_4_materie_prime.png",
      "path": "assets/cftc/cftc_4_materie_prime.png",
      "type": "png",
-     "date": "2026-12-05T01:36:39Z",
-     "size": 254465,
-     "sha": "9a470448848ad7b781e64b078b6ee1ba14cecef1",
+     "date": "2026-12-12T19:36:35Z",
+     "size": 257940,
+     "sha": "3b96ca6e0c6c38ea78c6c92b322e9094d0825072",
      "source": "artifact:cftc-wrap/cftc_4_materie_prime.png",
-     "artifact": 15907711894
+     "artifact": 16635400619
     },
     {
      "name": "cftc_5_indice_cot.png",
      "name_orig": "cftc_5_indice_cot.png",
      "path": "assets/cftc/cftc_5_indice_cot.png",
      "type": "png",
-     "date": "2026-12-05T01:36:39Z",
-     "size": 206528,
-     "sha": "55eaaf64bd6e93b997c40793d19f51535ff15c65",
+     "date": "2026-12-12T19:36:35Z",
+     "size": 205825,
+     "sha": "3be1bbc2bd08ead3a7f38ab409e450539a4c410d",
      "source": "artifact:cftc-wrap/cftc_5_indice_cot.png",
-     "artifact": 15907711894
+     "artifact": 16635400619
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": "assets/cftc/cftc_1_cruscotto.png",
-   "updated": "2026-12-05T01:36:39Z"
+   "updated": "2026-12-12T19:36:35Z"
   },
   {
    "id": "fiscal-flows",
@@ -1511,7 +1428,7 @@
      "size": 290798,
      "sha": "3040f0e313a953c4301de0e6c2f3c7e4a64fdfb7",
      "source": "artifact:ecb-wrap/serale/serale-2026-11-29.pdf",
-     "artifact": 15910066771
+     "artifact": 16634199718
     },
     {
      "name": "serale-2026-11-28.pdf",
@@ -1522,7 +1439,7 @@
      "size": 290219,
      "sha": "0da0d97c5b1fe6705c3f527164876d87c45311cc",
      "source": "artifact:ecb-wrap/serale/serale-2026-11-28.pdf",
-     "artifact": 15910066771
+     "artifact": 16634199718
     },
     {
      "name": "serale-2026-11-27.pdf",
@@ -1533,7 +1450,7 @@
      "size": 306584,
      "sha": "0138acb853dd34939d8a351fdd6241898521c3fc",
      "source": "artifact:ecb-wrap/serale/serale-2026-11-27.pdf",
-     "artifact": 15910066771
+     "artifact": 16634199718
     }
    ],
    "papers": [],
@@ -1559,7 +1476,7 @@
      "size": 290798,
      "sha": "3040f0e313a953c4301de0e6c2f3c7e4a64fdfb7",
      "source": "artifact:ep-wrap/serale/serale-2026-11-29.pdf",
-     "artifact": 15909229687
+     "artifact": 16635057248
     },
     {
      "name": "serale-2026-11-28.pdf",
@@ -1570,7 +1487,7 @@
      "size": 290219,
      "sha": "0da0d97c5b1fe6705c3f527164876d87c45311cc",
      "source": "artifact:ep-wrap/serale/serale-2026-11-28.pdf",
-     "artifact": 15909229687
+     "artifact": 16635057248
     },
     {
      "name": "serale-2026-11-27.pdf",
@@ -1581,7 +1498,7 @@
      "size": 306584,
      "sha": "0138acb853dd34939d8a351fdd6241898521c3fc",
      "source": "artifact:ep-wrap/serale/serale-2026-11-27.pdf",
-     "artifact": 15909229687
+     "artifact": 16635057248
     }
    ],
    "papers": [],
@@ -1607,7 +1524,7 @@
      "size": 290798,
      "sha": "3040f0e313a953c4301de0e6c2f3c7e4a64fdfb7",
      "source": "artifact:estat-wrap/serale/serale-2026-11-29.pdf",
-     "artifact": 15908616175
+     "artifact": 16634049837
     },
     {
      "name": "serale-2026-11-28.pdf",
@@ -1618,7 +1535,7 @@
      "size": 290219,
      "sha": "0da0d97c5b1fe6705c3f527164876d87c45311cc",
      "source": "artifact:estat-wrap/serale/serale-2026-11-28.pdf",
-     "artifact": 15908616175
+     "artifact": 16634049837
     },
     {
      "name": "serale-2026-11-27.pdf",
@@ -1629,7 +1546,7 @@
      "size": 306584,
      "sha": "0138acb853dd34939d8a351fdd6241898521c3fc",
      "source": "artifact:estat-wrap/serale/serale-2026-11-27.pdf",
-     "artifact": 15908616175
+     "artifact": 16634049837
     }
    ],
    "papers": [],
@@ -1655,7 +1572,7 @@
      "size": 290798,
      "sha": "3040f0e313a953c4301de0e6c2f3c7e4a64fdfb7",
      "source": "artifact:istat-wrap/serale/serale-2026-11-29.pdf",
-     "artifact": 15885071041
+     "artifact": 16634487978
     },
     {
      "name": "serale-2026-11-28.pdf",
@@ -1666,7 +1583,7 @@
      "size": 290219,
      "sha": "0da0d97c5b1fe6705c3f527164876d87c45311cc",
      "source": "artifact:istat-wrap/serale/serale-2026-11-28.pdf",
-     "artifact": 15885071041
+     "artifact": 16634487978
     },
     {
      "name": "serale-2026-11-27.pdf",
@@ -1677,7 +1594,7 @@
      "size": 306584,
      "sha": "0138acb853dd34939d8a351fdd6241898521c3fc",
      "source": "artifact:istat-wrap/serale/serale-2026-11-27.pdf",
-     "artifact": 15885071041
+     "artifact": 16634487978
     }
    ],
    "papers": [],
@@ -1703,7 +1620,7 @@
      "size": 290798,
      "sha": "3040f0e313a953c4301de0e6c2f3c7e4a64fdfb7",
      "source": "artifact:pc-wrap/serale/serale-2026-11-29.pdf",
-     "artifact": 15909475168
+     "artifact": 16635086736
     },
     {
      "name": "serale-2026-11-28.pdf",
@@ -1714,7 +1631,7 @@
      "size": 290219,
      "sha": "0da0d97c5b1fe6705c3f527164876d87c45311cc",
      "source": "artifact:pc-wrap/serale/serale-2026-11-28.pdf",
-     "artifact": 15909475168
+     "artifact": 16635086736
     },
     {
      "name": "serale-2026-11-27.pdf",
@@ -1725,7 +1642,7 @@
      "size": 306584,
      "sha": "0138acb853dd34939d8a351fdd6241898521c3fc",
      "source": "artifact:pc-wrap/serale/serale-2026-11-27.pdf",
-     "artifact": 15909475168
+     "artifact": 16635086736
     }
    ],
    "papers": [],
@@ -1743,44 +1660,44 @@
    "credit": null,
    "files": [
     {
-     "name": "zerohedge-2026-12-05-sera.pdf",
-     "name_orig": "zerohedge-2026-12-05-sera.pdf",
-     "path": "assets/zerohedge/zerohedge-2026-12-05-sera.pdf",
+     "name": "zerohedge-2026-12-12-manuale.pdf",
+     "name_orig": "zerohedge-2026-12-12-manuale.pdf",
+     "path": "assets/zerohedge/zerohedge-2026-12-12-manuale.pdf",
      "type": "pdf",
-     "date": "2026-12-05T02:52:57Z",
-     "size": 45546,
-     "sha": "33283c55a29910e8173847b356261c36466dd439",
-     "source": "artifact:zh-wrap/zerohedge-2026-12-05-sera.pdf",
-     "artifact": 15910653475
+     "date": "2026-12-12T19:35:34Z",
+     "size": 39148,
+     "sha": "4b828ca22841f0e1e534a15a01a7406ea41dc4cf",
+     "source": "artifact:zh-wrap/zerohedge-2026-12-12-manuale.pdf",
+     "artifact": 16634284246
     },
     {
-     "name": "zerohedge-2026-12-03-pranzo.pdf",
-     "name_orig": "zerohedge-2026-12-03-pranzo.pdf",
-     "path": "assets/zerohedge/zerohedge-2026-12-03-pranzo.pdf",
+     "name": "serale-2026-11-29.pdf",
+     "name_orig": "serale-2026-11-29.pdf",
+     "path": "assets/zerohedge/serale-2026-11-29.pdf",
      "type": "pdf",
-     "date": "2026-12-03T13:18:51Z",
-     "size": 33977,
-     "sha": "ba7f4c8b8e1369c295b97001ca9ebf6fe4230772",
-     "source": "artifact:zh-wrap/zerohedge-2026-12-03-pranzo.pdf",
-     "artifact": 15723957562
+     "date": "2026-11-29T11:00:00Z",
+     "size": 290798,
+     "sha": "3040f0e313a953c4301de0e6c2f3c7e4a64fdfb7",
+     "source": "artifact:zh-wrap/serale/serale-2026-11-29.pdf",
+     "artifact": 16634284246
     },
     {
-     "name": "zerohedge-2026-12-03-manuale.pdf",
-     "name_orig": "zerohedge-2026-12-03-manuale.pdf",
-     "path": "assets/zerohedge/zerohedge-2026-12-03-manuale.pdf",
+     "name": "serale-2026-11-28.pdf",
+     "name_orig": "serale-2026-11-28.pdf",
+     "path": "assets/zerohedge/serale-2026-11-28.pdf",
      "type": "pdf",
-     "date": "2026-12-03T07:05:05Z",
-     "size": 42625,
-     "sha": "709239fcbe7df46038f39f4152dfe61165f15944",
-     "source": "artifact:zh-wrap/zerohedge-2026-12-03-manuale.pdf",
-     "artifact": 15694297124
+     "date": "2026-11-28T11:00:00Z",
+     "size": 290219,
+     "sha": "0da0d97c5b1fe6705c3f527164876d87c45311cc",
+     "source": "artifact:zh-wrap/serale/serale-2026-11-28.pdf",
+     "artifact": 16634284246
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-05T02:52:57Z"
+   "updated": "2026-12-12T19:35:34Z"
   },
   {
    "id": "fed",
@@ -1803,6 +1720,146 @@
     }
    ],
    "papers": [
+    {
+     "title": "Artificial Intelligence and the U.S. Economy Current Evidence",
+     "path": "assets/fed/Artificial_Intelligence_and_the_U.S._Economy_Current_Evidence.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": "2026-12-12",
+     "date": "2026-12-12T11:00:00Z",
+     "size": 1297492,
+     "sha": "5199460eea4a7b64bc820f264e183f3754b10ff3",
+     "source": "dati/pdf/ingresso/Artificial Intelligence and the U.S. Economy Current Evidence.pdf",
+     "name_orig": "Artificial Intelligence and the U.S. Economy Current Evidence.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "Costly Misdemeanours Labour Market Effects of Low Level Drink Driving Violations",
+     "path": "assets/fed/Costly_Misdemeanours_Labour_Market_Effects_of_Low-Level_Drink-Driving_Violations.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": "2026-12-12",
+     "date": "2026-12-12T11:00:00Z",
+     "size": 2265554,
+     "sha": "ddb8908cd700224c458f8ccb8f4dc9a1b7063772",
+     "source": "dati/pdf/ingresso/Costly Misdemeanours Labour Market Effects of Low-Level Drink-Driving Violations.pdf",
+     "name_orig": "Costly Misdemeanours Labour Market Effects of Low-Level Drink-Driving Violations.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "Europe's Natural Gas Outlook for the Upcoming Winter 2026 2027",
+     "path": "assets/fed/Europe_s_Natural_Gas_Outlook_for_the_Upcoming_Winter_2026_2027.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": "2026-12-12",
+     "date": "2026-12-12T11:00:00Z",
+     "size": 1186891,
+     "sha": "1c56a5b023a6bd43c48ed0ed0234469e43210122",
+     "source": "dati/pdf/ingresso/Europe's Natural Gas Outlook for the Upcoming Winter 2026 2027.pdf",
+     "name_orig": "Europe's Natural Gas Outlook for the Upcoming Winter 2026 2027.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "FRASER Has the History on...Toys and Games",
+     "path": "assets/fed/FRASER_Has_the_History_on...Toys_and_Games.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": "2026-12-12",
+     "date": "2026-12-12T11:00:00Z",
+     "size": 125360,
+     "sha": "c2a6ed4e7bd3bac5f8f35d768f790857743fa288",
+     "source": "dati/pdf/ingresso/FRASER Has the History on...Toys and Games.pdf",
+     "name_orig": "FRASER Has the History on...Toys and Games.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "Increasing International Interdependence Global Supply Chains and Cross Border Macroeconomic Spillovers",
+     "path": "assets/fed/Increasing_International_Interdependence_Global_Supply_Chains_and_Cross-Border_Macroeconomic_Spillovers.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": "2026-12-12",
+     "date": "2026-12-12T11:00:00Z",
+     "size": 1445315,
+     "sha": "1e7cc795cfb37a4b398d147b6f7743f86c49dbb5",
+     "source": "dati/pdf/ingresso/Increasing International Interdependence Global Supply Chains and Cross-Border Macroeconomic Spillovers.pdf",
+     "name_orig": "Increasing International Interdependence Global Supply Chains and Cross-Border Macroeconomic Spillovers.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "The Surprising Stability of Hedge Fund Repo Haircuts",
+     "path": "assets/fed/The_Surprising_Stability_of_Hedge_Fund_Repo_Haircuts.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": "2026-12-12",
+     "date": "2026-12-12T11:00:00Z",
+     "size": 4436515,
+     "sha": "7ee35c5ba2fe81ede58c29f9e9be9764343fa880",
+     "source": "dati/pdf/ingresso/The Surprising Stability of Hedge Fund Repo Haircuts.pdf",
+     "name_orig": "The Surprising Stability of Hedge Fund Repo Haircuts.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "The Welfare Effects of Bank Liquidity and Capital Requirements (Revised)",
+     "path": "assets/fed/The_Welfare_Effects_of_Bank_Liquidity_and_Capital_Requirements_Revised.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": "2026-12-12",
+     "date": "2026-12-12T11:00:00Z",
+     "size": 1893707,
+     "sha": "b4874ce931922843ce9ef7b296388880d65bb158",
+     "source": "dati/pdf/ingresso/The Welfare Effects of Bank Liquidity and Capital Requirements (Revised).pdf",
+     "name_orig": "The Welfare Effects of Bank Liquidity and Capital Requirements (Revised).pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "When productivity booms, do interest rates rise",
+     "path": "assets/fed/When_productivity_booms_do_interest_rates_rise.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": "2026-12-12",
+     "date": "2026-12-12T11:00:00Z",
+     "size": 621228,
+     "sha": "03a2b40dd1862afb0551c3462b455bd307324039",
+     "source": "dati/pdf/ingresso/When productivity booms, do interest rates rise.pdf",
+     "name_orig": "When productivity booms, do interest rates rise.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "Where's The Bank Banking Access in the Era of Branch Consolidation (Revised)",
+     "path": "assets/fed/Where_s_The_Bank_Banking_Access_in_the_Era_of_Branch_Consolidation_Revised.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": "2026-12-12",
+     "date": "2026-12-12T11:00:00Z",
+     "size": 6110752,
+     "sha": "a637dbea0990d2c238b4223c38902dcc82e518cf",
+     "source": "dati/pdf/ingresso/Where's The Bank Banking Access in the Era of Branch Consolidation (Revised).pdf",
+     "name_orig": "Where's The Bank Banking Access in the Era of Branch Consolidation (Revised).pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "Why Has Global Trade Remained Resilient Despite High Trade Policy Uncertainty",
+     "path": "assets/fed/Why_Has_Global_Trade_Remained_Resilient_Despite_High_Trade_Policy_Uncertainty.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": "2026-12-12",
+     "date": "2026-12-12T11:00:00Z",
+     "size": 653511,
+     "sha": "3ec27373160aa35b352db8b50784dd60a7c41943",
+     "source": "dati/pdf/ingresso/Why Has Global Trade Remained Resilient Despite High Trade Policy Uncertainty.pdf",
+     "name_orig": "Why Has Global Trade Remained Resilient Despite High Trade Policy Uncertainty.pdf",
+     "credit": "Federal Reserve"
+    },
     {
      "title": "Should We Be Confident about Consumer Confidence’s Ability to Predict Spending?",
      "path": "assets/fed/2026-11-25-stlouisfed-ote-consumer-confidence-ability-to-predict-spending.pdf",
@@ -1942,152 +1999,12 @@
      "source": "dati/pdf/elaborati/2026-10-06-dallasfed-productivity-key-raising-living-standards.pdf",
      "name_orig": "2026-10-06-dallasfed-productivity-key-raising-living-standards.pdf",
      "credit": "Federal Reserve"
-    },
-    {
-     "title": "Tariffs increased in 2025; why did U.S. imports grow? - Dallasfed.org",
-     "path": "assets/fed/2026-10-06-dallasfed-tariffs-increased-2025-why-us-imports-grew.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-07",
-     "date": "2026-10-07T10:00:00Z",
-     "size": 407025,
-     "sha": "014e2b08725b1a9ffb35bf79e4f9fd8f8705b511",
-     "source": "dati/pdf/elaborati/2026-10-06-dallasfed-tariffs-increased-2025-why-us-imports-grew.pdf",
-     "name_orig": "2026-10-06-dallasfed-tariffs-increased-2025-why-us-imports-grew.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "Speech by Vice Chair for Supervision Bowman on modernizing regulation and supervision",
-     "path": "assets/fed/2026-10-06-fed-bowman-modernizing-regulatory-supervisory-landscape.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "Federal Reserve Board",
-     "pubdate": "2026-10-07",
-     "date": "2026-10-07T10:00:00Z",
-     "size": 166516,
-     "sha": "8aec6d75a784e88afaef563fb5010aa356621798",
-     "source": "dati/pdf/elaborati/2026-10-06-fed-bowman-modernizing-regulatory-supervisory-landscape.pdf",
-     "name_orig": "2026-10-06-fed-bowman-modernizing-regulatory-supervisory-landscape.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "Global Supply Chain Pressure Index (GSCPI) - FEDERAL RESERVE BANK of NEW YORK",
-     "path": "assets/fed/2026-10-06-nyfed-global-supply-chain-pressure-index-september-2026.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-07",
-     "date": "2026-10-07T10:00:00Z",
-     "size": 1227676,
-     "sha": "7f404a87131d634b4e89e69c8ecbf2924b7289aa",
-     "source": "dati/pdf/elaborati/2026-10-06-nyfed-global-supply-chain-pressure-index-september-2026.pdf",
-     "name_orig": "2026-10-06-nyfed-global-supply-chain-pressure-index-september-2026.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "How Fast Do Tariffs Pass Through into Consumer Prices? - Liberty Street Economics",
-     "path": "assets/fed/2026-10-06-nyfed-lse-how-fast-tariffs-pass-through-consumer-prices.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-07",
-     "date": "2026-10-07T10:00:00Z",
-     "size": 2023367,
-     "sha": "75e80b7fc797ac55dba9d56dbe2863ceb2c1a021",
-     "source": "dati/pdf/elaborati/2026-10-06-nyfed-lse-how-fast-tariffs-pass-through-consumer-prices.pdf",
-     "name_orig": "2026-10-06-nyfed-lse-how-fast-tariffs-pass-through-consumer-prices.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "Silos, Storefronts, and Skills: A Two-Day Look at North Central Pennsylvania's Economy",
-     "path": "assets/fed/2026-10-06-philadelphiafed-north-central-pennsylvania-economy-tour.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-07",
-     "date": "2026-10-07T10:00:00Z",
-     "size": 2134524,
-     "sha": "f891eedcad6ba4489d42c6f69c2ff16ca37a59de",
-     "source": "dati/pdf/elaborati/2026-10-06-philadelphiafed-north-central-pennsylvania-economy-tour.pdf",
-     "name_orig": "2026-10-06-philadelphiafed-north-central-pennsylvania-economy-tour.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "Eighth District Firms Expect Steady Inflation in Upcoming Months | St. Louis Fed",
-     "path": "assets/fed/2026-10-06-stlouisfed-eighth-district-firms-steady-inflation.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-07",
-     "date": "2026-10-07T10:00:00Z",
-     "size": 337257,
-     "sha": "5a32068fb85e283d752dbe6f9c946ba8aa242797",
-     "source": "dati/pdf/elaborati/2026-10-06-stlouisfed-eighth-district-firms-steady-inflation.pdf",
-     "name_orig": "2026-10-06-stlouisfed-eighth-district-firms-steady-inflation.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "Order Approving the Acquisition of a Bank Holding Company, the Merger of Banks, and the Establishment of Branches",
-     "path": "assets/fed/2026-10-05-fed-isabella-bank-corporation-approval.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "Federal Reserve Board",
-     "pubdate": "2026-10-06",
-     "date": "2026-10-06T10:00:00Z",
-     "size": 228017,
-     "sha": "1af624d2d933361896ca5bd23c0eff93fac36d93",
-     "source": "dati/pdf/elaborati/2026-10-05-fed-isabella-bank-corporation-approval.pdf",
-     "name_orig": "2026-10-05-fed-isabella-bank-corporation-approval.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "Federal Reserve Board - Federal Reserve Board announces approval of application by Isabella Bank Corporation",
-     "path": "assets/fed/2026-10-05-fed-isabella-bank-corporation-press-release.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-06",
-     "date": "2026-10-06T10:00:00Z",
-     "size": 107783,
-     "sha": "9874aa390b886f624f7d2498cfc36e2a8c661442",
-     "source": "dati/pdf/elaborati/2026-10-05-fed-isabella-bank-corporation-press-release.pdf",
-     "name_orig": "2026-10-05-fed-isabella-bank-corporation-press-release.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "Insured, but Still on the Hook: Who Bears the Most Risk in Homeowner's Insurance? - Liberty Street Economics",
-     "path": "assets/fed/2026-10-05-nyfed-lse-insured-but-still-on-the-hook-homeowners-insurance.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-06",
-     "date": "2026-10-06T10:00:00Z",
-     "size": 1106219,
-     "sha": "3c321406fb4c09528485092bc248ac47024d5515",
-     "source": "dati/pdf/elaborati/2026-10-05-nyfed-lse-insured-but-still-on-the-hook-homeowners-insurance.pdf",
-     "name_orig": "2026-10-05-nyfed-lse-insured-but-still-on-the-hook-homeowners-insurance.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "Consumption, Savings, and Earnings Responses to Financial Windfalls",
-     "path": "assets/fed/2026-10-05-nyfed-sr1208-financial-windfalls-consumption-savings.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "Rajashri Chakrabarti",
-     "pubdate": "2026-10-06",
-     "date": "2026-10-06T10:00:00Z",
-     "size": 1957898,
-     "sha": "06bfe50764a0a660f6d8db80f81c047ad0a44719",
-     "source": "dati/pdf/elaborati/2026-10-05-nyfed-sr1208-financial-windfalls-consumption-savings.pdf",
-     "name_orig": "2026-10-05-nyfed-sr1208-financial-windfalls-consumption-savings.pdf",
-     "credit": "Federal Reserve"
     }
    ],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-11-26T11:00:00Z"
+   "updated": "2026-12-12T11:00:00Z"
   },
   {
    "id": "bis",
@@ -2111,290 +2028,290 @@
    ],
    "papers": [
     {
-     "title": "Economic activity, prices, and monetary policy in Japan",
-     "path": "assets/bis/2026-11-19-speech-boj-asada-economic-activity-prices-monetary-policy-japan.pdf",
-     "url": "https://www.bis.org/speeches/20260916-economic-activity-prices-and-monetary-policy-japan",
+     "title": "Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+     "path": "assets/bis/Hearing_of_the_Committee_on_Economic_and_Monetary_Affairs_of_the_European_Parliament.pdf",
+     "url": "https://www.bis.org/speeches/20260930-hearing-committee-economic-and-monetary-affairs-european-parliament",
      "fonte": "BIS - Discorsi dei banchieri centrali",
-     "authors": "Hajime Takata",
-     "pubdate": "2026-09-16",
-     "date": "2026-11-20T11:00:00Z",
-     "size": 483828,
-     "sha": "09c0c6debcf4106bea0f4d930d95e9540f0012e0",
-     "source": "dati/pdf/elaborati/2026-11-19-speech-boj-asada-economic-activity-prices-monetary-policy-japan.pdf",
-     "name_orig": "2026-11-19-speech-boj-asada-economic-activity-prices-monetary-policy-japan.pdf",
+     "authors": "Christine Lagarde",
+     "pubdate": "2026-09-30",
+     "date": "2026-12-12T11:00:00Z",
+     "size": 85040,
+     "sha": "a0aeb4cca93ef98b8fd8c4973a50c9ce0610064a",
+     "source": "dati/pdf/elaborati/Hearing of the Committee on Economic and Monetary Affairs of the European Parliament.pdf",
+     "name_orig": "Hearing of the Committee on Economic and Monetary Affairs of the European Parliament.pdf",
      "credit": "BIS"
     },
     {
-     "title": "Financial literacy towards an inclusive economy | Bank for International Settlements",
-     "path": "assets/bis/2026-10-16-speech-cbsl-weerasinghe-financial-literacy-inclusive-economy.pdf",
+     "title": "A global long run quarterly GDP database sources, construction and validation (_krj0jzd0ut)",
+     "path": "assets/bis/A_global_long-run_quarterly_GDP_database_sources_construction_and_validation__krj0jzd0ut.pdf",
      "url": null,
      "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-20",
-     "date": "2026-10-20T10:00:00Z",
-     "size": 344677,
-     "sha": "d2378ab768096c84dd2e7545238314121270c3d7",
-     "source": "dati/pdf/elaborati/2026-10-16-speech-cbsl-weerasinghe-financial-literacy-inclusive-economy.pdf",
-     "name_orig": "2026-10-16-speech-cbsl-weerasinghe-financial-literacy-inclusive-economy.pdf",
+     "authors": null,
+     "pubdate": "2026-12-12",
+     "date": "2026-12-12T11:00:00Z",
+     "size": 1305706,
+     "sha": "3ca23f2b2001be32de5f880aa7e60ac8b4efb850",
+     "source": "dati/pdf/ingresso/A global long-run quarterly GDP database sources, construction and validation (_krj0jzd0ut).pdf",
+     "name_orig": "A global long-run quarterly GDP database sources, construction and validation (_krj0jzd0ut).pdf",
      "credit": "BIS"
     },
     {
-     "title": "Partnerships for prosperity - unlocking regional potential | Bank for International Settlements",
-     "path": "assets/bis/2026-10-16-speech-cbsl-weerasinghe-partnerships-prosperity-regional-potential.pdf",
+     "title": "Advancing intelligent economies through AI, digital transformation, and sustainable innovation",
+     "path": "assets/bis/Advancing_intelligent_economies_through_AI_digital_transformation_and_sustainable_innovation.pdf",
      "url": null,
      "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-20",
-     "date": "2026-10-20T10:00:00Z",
-     "size": 444944,
-     "sha": "5a7aff4aa3dc4ee29eb24b2da9e4e6009f416903",
-     "source": "dati/pdf/elaborati/2026-10-16-speech-cbsl-weerasinghe-partnerships-prosperity-regional-potential.pdf",
-     "name_orig": "2026-10-16-speech-cbsl-weerasinghe-partnerships-prosperity-regional-potential.pdf",
+     "authors": null,
+     "pubdate": "2026-12-12",
+     "date": "2026-12-12T11:00:00Z",
+     "size": 75503,
+     "sha": "6a4419220b6fb91ecd48676632130a8e40690bcb",
+     "source": "dati/pdf/ingresso/Advancing intelligent economies through AI, digital transformation, and sustainable innovation.pdf",
+     "name_orig": "Advancing intelligent economies through AI, digital transformation, and sustainable innovation.pdf",
      "credit": "BIS"
     },
     {
-     "title": "Effective supervision through timely remediation | Bank for International Settlements",
-     "path": "assets/bis/2026-10-16-speech-ecb-elderson-effective-supervision-timely-remediation.pdf",
+     "title": "Artificial Intelligence   opportunity, trust and digital sovereignty",
+     "path": "assets/bis/Artificial_Intelligence_-_opportunity_trust_and_digital_sovereignty.pdf",
      "url": null,
      "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-20",
-     "date": "2026-10-20T10:00:00Z",
-     "size": 372205,
-     "sha": "7a620bb1c3d1cbe7ae4c69eaf9b5f9a0316c92c6",
-     "source": "dati/pdf/elaborati/2026-10-16-speech-ecb-elderson-effective-supervision-timely-remediation.pdf",
-     "name_orig": "2026-10-16-speech-ecb-elderson-effective-supervision-timely-remediation.pdf",
+     "authors": null,
+     "pubdate": "2026-12-12",
+     "date": "2026-12-12T11:00:00Z",
+     "size": 78256,
+     "sha": "c492726c34c24827de7ed523bdeeb4cf930fb1a2",
+     "source": "dati/pdf/ingresso/Artificial Intelligence - opportunity, trust and digital sovereignty.pdf",
+     "name_orig": "Artificial Intelligence - opportunity, trust and digital sovereignty.pdf",
      "credit": "BIS"
     },
     {
-     "title": "Ensuring resilience in the face of uncertainty",
-     "path": "assets/bis/2026-10-16-speech-ecb-elderson-ensuring-resilience-face-uncertainty.pdf",
-     "url": "https://www.bis.org/speeches/20261016-ensuring-resilience-face-uncertainty",
-     "fonte": "BIS - Discorsi dei banchieri centrali",
-     "authors": "Frank Elderson",
-     "pubdate": "2026-10-19",
-     "date": "2026-10-20T10:00:00Z",
-     "size": 233575,
-     "sha": "a90f44508047e1eb45fd1508b5628f894d19503e",
-     "source": "dati/pdf/elaborati/2026-10-16-speech-ecb-elderson-ensuring-resilience-face-uncertainty.pdf",
-     "name_orig": "2026-10-16-speech-ecb-elderson-ensuring-resilience-face-uncertainty.pdf",
-     "credit": "BIS"
-    },
-    {
-     "title": "Financial resilience in an age of repeated shocks | Bank for International Settlements",
-     "path": "assets/bis/2026-10-19-speech-boe-bailey-financial-resilience-age-repeated-shocks.pdf",
+     "title": "Basel Committee publishes a targeted review of the Principles for Sound Liquidity Risk Management and Supervis (18mifnjt2h4)",
+     "path": "assets/bis/Basel_Committee_publishes_a_targeted_review_of_the_Principles_for_Sound_Liquidity_Risk_Management_and_Supervis_18mifnjt2h4.pdf",
      "url": null,
      "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-20",
-     "date": "2026-10-20T10:00:00Z",
-     "size": 385612,
-     "sha": "649713f1879d02561891c4491c260fc833cdf799",
-     "source": "dati/pdf/elaborati/2026-10-19-speech-boe-bailey-financial-resilience-age-repeated-shocks.pdf",
-     "name_orig": "2026-10-19-speech-boe-bailey-financial-resilience-age-repeated-shocks.pdf",
+     "authors": null,
+     "pubdate": "2026-12-12",
+     "date": "2026-12-12T11:00:00Z",
+     "size": 304327,
+     "sha": "49b27f12e2a0a7f971de491cc6ae2ddc75ee1b24",
+     "source": "dati/pdf/ingresso/Basel Committee publishes a targeted review of the Principles for Sound Liquidity Risk Management and Supervis (18mifnjt2h4).pdf",
+     "name_orig": "Basel Committee publishes a targeted review of the Principles for Sound Liquidity Risk Management and Supervis (18mifnjt2h4).pdf",
      "credit": "BIS"
     },
     {
-     "title": "Monetary Policy in Testing Times:",
-     "path": "assets/bis/2026-10-19-speech-bof-rehn-monetary-policy-testing-times-power-politics-ai.pdf",
+     "title": "Can central banks say too much (20261210 can central banks say too much)",
+     "path": "assets/bis/Can_central_banks_say_too_much_20261210-can-central-banks-say-too-much.pdf",
      "url": null,
      "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-20",
-     "date": "2026-10-20T10:00:00Z",
-     "size": 1387064,
-     "sha": "badd8a20247baf0f3398cc185c13c3bdbff1fc0f",
-     "source": "dati/pdf/elaborati/2026-10-19-speech-bof-rehn-monetary-policy-testing-times-power-politics-ai.pdf",
-     "name_orig": "2026-10-19-speech-bof-rehn-monetary-policy-testing-times-power-politics-ai.pdf",
+     "authors": null,
+     "pubdate": "2026-12-12",
+     "date": "2026-12-12T11:00:00Z",
+     "size": 413741,
+     "sha": "f3e479698c01c68bbd6ceaee58603ffe9505c059",
+     "source": "dati/pdf/ingresso/Can central banks say too much (20261210-can-central-banks-say-too-much).pdf",
+     "name_orig": "Can central banks say too much (20261210-can-central-banks-say-too-much).pdf",
      "credit": "BIS"
     },
     {
-     "title": "Remarks on the panel topic “Paths to prosperity - forging growth, trade and investment between Europe and Asia”",
-     "path": "assets/bis/2026-10-19-speech-bundesbank-nagel-paths-prosperity-europe-asia.pdf",
-     "url": "https://www.bis.org/speeches/20261019-remarks-panel-topic-paths-prosperity-forging-growth-trade-and-investment-between-europe-and-asia",
-     "fonte": "BIS - Discorsi dei banchieri centrali",
-     "authors": "Joachim Nagel",
-     "pubdate": "2026-10-19",
-     "date": "2026-10-20T10:00:00Z",
-     "size": 393097,
-     "sha": "e48ca4dbf26aac78ba345630924e7eca0139d80b",
-     "source": "dati/pdf/elaborati/2026-10-19-speech-bundesbank-nagel-paths-prosperity-europe-asia.pdf",
-     "name_orig": "2026-10-19-speech-bundesbank-nagel-paths-prosperity-europe-asia.pdf",
-     "credit": "BIS"
-    },
-    {
-     "title": "The AI opportunity for Europe | Bank for International Settlements",
-     "path": "assets/bis/2026-10-19-speech-ecb-lane-ai-opportunity-europe.pdf",
+     "title": "Climate and the cost of inaction (20261208 climate and cost inaction)",
+     "path": "assets/bis/Climate_and_the_cost_of_inaction_20261208-climate-and-cost-inaction.pdf",
      "url": null,
      "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-20",
-     "date": "2026-10-20T10:00:00Z",
-     "size": 365365,
-     "sha": "eb054b34906fc376816759aec266ed1016c60c66",
-     "source": "dati/pdf/elaborati/2026-10-19-speech-ecb-lane-ai-opportunity-europe.pdf",
-     "name_orig": "2026-10-19-speech-ecb-lane-ai-opportunity-europe.pdf",
+     "authors": null,
+     "pubdate": "2026-12-12",
+     "date": "2026-12-12T11:00:00Z",
+     "size": 79937,
+     "sha": "635a03fe7ee883e361a852fe789c5e4bc8a88aba",
+     "source": "dati/pdf/ingresso/Climate and the cost of inaction (20261208-climate-and-cost-inaction).pdf",
+     "name_orig": "Climate and the cost of inaction (20261208-climate-and-cost-inaction).pdf",
      "credit": "BIS"
     },
     {
-     "title": "Supervisory modernisation after Silicon Valley Bank | Bank for International Settlements",
-     "path": "assets/bis/2026-10-19-speech-fed-bowman-supervisory-modernisation-after-svb.pdf",
+     "title": "Closing remarks   “The quantum transition”",
+     "path": "assets/bis/Closing_remarks_-_The_quantum_transition.pdf",
      "url": null,
      "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-20",
-     "date": "2026-10-20T10:00:00Z",
-     "size": 427207,
-     "sha": "2d2fbcd89adc557fdccc010dd55db19c8f2f7c30",
-     "source": "dati/pdf/elaborati/2026-10-19-speech-fed-bowman-supervisory-modernisation-after-svb.pdf",
-     "name_orig": "2026-10-19-speech-fed-bowman-supervisory-modernisation-after-svb.pdf",
+     "authors": null,
+     "pubdate": "2026-12-12",
+     "date": "2026-12-12T11:00:00Z",
+     "size": 75890,
+     "sha": "6a7e95cb3e43e54c1e6a702f9814b684dfae6ad2",
+     "source": "dati/pdf/ingresso/Closing remarks - “The quantum transition”.pdf",
+     "name_orig": "Closing remarks - “The quantum transition”.pdf",
      "credit": "BIS"
     },
     {
-     "title": "Opening remarks - “Beyond the cycle: growth, innovation and resilience of the Chinese economy” Conference",
-     "path": "assets/bis/2026-10-19-speech-hkma-yue-opening-remarks-beyond-cycle-chinese-economy.pdf",
-     "url": "https://www.bis.org/speeches/20261019-opening-remarks-beyond-cycle-growth-innovation-and-resilience-chinese-economy-conference",
-     "fonte": "BIS - Discorsi dei banchieri centrali",
-     "authors": "Eddie Yue",
-     "pubdate": "2026-10-19",
-     "date": "2026-10-20T10:00:00Z",
-     "size": 429610,
-     "sha": "2df02cc0e13595f8a8433aa860f479e2efdf1fc9",
-     "source": "dati/pdf/elaborati/2026-10-19-speech-hkma-yue-opening-remarks-beyond-cycle-chinese-economy.pdf",
-     "name_orig": "2026-10-19-speech-hkma-yue-opening-remarks-beyond-cycle-chinese-economy.pdf",
-     "credit": "BIS"
-    },
-    {
-     "title": "Building trusted foundations for digital finance | Bank for International Settlements",
-     "path": "assets/bis/2026-10-19-speech-mas-chia-building-trusted-foundations-digital-finance.pdf",
+     "title": "Effective macroprudential policy in an uncertain world",
+     "path": "assets/bis/Effective_macroprudential_policy_in_an_uncertain_world.pdf",
      "url": null,
      "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-20",
-     "date": "2026-10-20T10:00:00Z",
-     "size": 457384,
-     "sha": "7c413ea5eff2923b0d989142569b92bbe5bc20fb",
-     "source": "dati/pdf/elaborati/2026-10-19-speech-mas-chia-building-trusted-foundations-digital-finance.pdf",
-     "name_orig": "2026-10-19-speech-mas-chia-building-trusted-foundations-digital-finance.pdf",
+     "authors": null,
+     "pubdate": "2026-12-12",
+     "date": "2026-12-12T11:00:00Z",
+     "size": 233330,
+     "sha": "66b0bac28373941bdddebdbb6db796a0a3cd1571",
+     "source": "dati/pdf/ingresso/Effective macroprudential policy in an uncertain world.pdf",
+     "name_orig": "Effective macroprudential policy in an uncertain world.pdf",
      "credit": "BIS"
     },
     {
-     "title": "Are stablecoins and bank deposits substitutes?",
-     "path": "assets/bis/2026-10-13-wp1382-stablecoins-bank-deposits-substitutes.pdf",
+     "title": "Expanding opportunity through Islamic finance",
+     "path": "assets/bis/Expanding_opportunity_through_Islamic_finance.pdf",
      "url": null,
      "fonte": null,
-     "authors": "Rashad Ahmed and Inaki Aldasoro",
-     "pubdate": "2026-10-19",
-     "date": "2026-10-19T10:00:00Z",
-     "size": 371187,
-     "sha": "740c4010a37f058d994d22ff8e27727c6c4fc91a",
-     "source": "dati/pdf/elaborati/2026-10-13-wp1382-stablecoins-bank-deposits-substitutes.pdf",
-     "name_orig": "2026-10-13-wp1382-stablecoins-bank-deposits-substitutes.pdf",
+     "authors": null,
+     "pubdate": "2026-12-12",
+     "date": "2026-12-12T11:00:00Z",
+     "size": 84033,
+     "sha": "87e4bde9ccafbf0467741bb5c0ec6f5f0a403e66",
+     "source": "dati/pdf/ingresso/Expanding opportunity through Islamic finance.pdf",
+     "name_orig": "Expanding opportunity through Islamic finance.pdf",
      "credit": "BIS"
     },
     {
-     "title": "Money and the architecture of trust",
-     "path": "assets/bis/2026-10-14-paper-175-money-architecture-trust.pdf",
+     "title": "Global financial imbalances   looking back, taking stock, and priorities ahead",
+     "path": "assets/bis/Global_financial_imbalances_-_looking_back_taking_stock_and_priorities_ahead.pdf",
      "url": null,
      "fonte": null,
-     "authors": "I�aki Aldasoro",
-     "pubdate": "2026-10-19",
-     "date": "2026-10-19T10:00:00Z",
-     "size": 837337,
-     "sha": "c61a356402853edb0bea4052b0488ef422d67e6a",
-     "source": "dati/pdf/elaborati/2026-10-14-paper-175-money-architecture-trust.pdf",
-     "name_orig": "2026-10-14-paper-175-money-architecture-trust.pdf",
+     "authors": null,
+     "pubdate": "2026-12-12",
+     "date": "2026-12-12T11:00:00Z",
+     "size": 1249065,
+     "sha": "244a79e8379fc3b6a2cff7346418cb47d311a5f1",
+     "source": "dati/pdf/ingresso/Global financial imbalances - looking back, taking stock, and priorities ahead.pdf",
+     "name_orig": "Global financial imbalances - looking back, taking stock, and priorities ahead.pdf",
      "credit": "BIS"
     },
     {
-     "title": "Offshore forwards and exchange rate transmission in emerging markets",
-     "path": "assets/bis/2026-10-16-wp1383-offshore-forwards-exchange-rate-transmission-emerging-markets.pdf",
+     "title": "India's debt markets   shaping the next chapter",
+     "path": "assets/bis/India_s_debt_markets_-_shaping_the_next_chapter.pdf",
      "url": null,
      "fonte": null,
-     "authors": "Gerardo Ferrara, Andreas Schrimpf, Ganesh Viswanath-Natraj and Zijie Wang",
-     "pubdate": "2026-10-19",
-     "date": "2026-10-19T10:00:00Z",
-     "size": 1114266,
-     "sha": "9fb005743be05ccd53fcbecb1642b60eabfaf790",
-     "source": "dati/pdf/elaborati/2026-10-16-wp1383-offshore-forwards-exchange-rate-transmission-emerging-markets.pdf",
-     "name_orig": "2026-10-16-wp1383-offshore-forwards-exchange-rate-transmission-emerging-markets.pdf",
+     "authors": null,
+     "pubdate": "2026-12-12",
+     "date": "2026-12-12T11:00:00Z",
+     "size": 84299,
+     "sha": "d4c2147242c8207fe8e5ada8b32bd84c08f561b8",
+     "source": "dati/pdf/ingresso/India's debt markets - shaping the next chapter.pdf",
+     "name_orig": "India's debt markets - shaping the next chapter.pdf",
      "credit": "BIS"
     },
     {
-     "title": "Basel Committee finalises measures to address window-dressing in the G-SIB framework and consults on G-SIB methodology review | Bank for International Settlements",
-     "path": "assets/bis/Basel_Committee_finalises_measures_to_address_window-dressing_in_the_G-SIB_framework_and_consults_on_G-SIB_met_xafhp2iapff.pdf",
+     "title": "Innovation in payments and finance (20261211 innovation payments and finance)",
+     "path": "assets/bis/Innovation_in_payments_and_finance_20261211-innovation-payments-and-finance.pdf",
      "url": null,
      "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-19",
-     "date": "2026-10-19T10:00:00Z",
-     "size": 345510,
-     "sha": "40f7603f76d074a8b1d3f000951cd4f1da6567b4",
-     "source": "dati/pdf/elaborati/Basel Committee finalises measures to address window-dressing in the G-SIB framework and consults on G-SIB met (xafhp2iapff).pdf",
-     "name_orig": "Basel Committee finalises measures to address window-dressing in the G-SIB framework and consults on G-SIB met (xafhp2iapff).pdf",
+     "authors": null,
+     "pubdate": "2026-12-12",
+     "date": "2026-12-12T11:00:00Z",
+     "size": 81296,
+     "sha": "44acbf0eb57fd8720d4284066bbca95e65b82057",
+     "source": "dati/pdf/ingresso/Innovation in payments and finance (20261211-innovation-payments-and-finance).pdf",
+     "name_orig": "Innovation in payments and finance (20261211-innovation-payments-and-finance).pdf",
      "credit": "BIS"
     },
     {
-     "title": "Cross-border payments as a necessity for Africa's resilience and economic transformation | Bank for International Settlements",
-     "path": "assets/bis/Cross-border_payments_as_a_necessity_for_Africa_s_resilience_and_economic_transformation.pdf",
+     "title": "Launch of IPSA, Albania's instant payments system",
+     "path": "assets/bis/Launch_of_IPSA_Albania_s_instant_payments_system.pdf",
      "url": null,
      "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-19",
-     "date": "2026-10-19T10:00:00Z",
-     "size": 473128,
-     "sha": "fbe82fd07034593aa5251ae649c24716f45c553d",
-     "source": "dati/pdf/elaborati/Cross-border payments as a necessity for Africa's resilience and economic transformation.pdf",
-     "name_orig": "Cross-border payments as a necessity for Africa's resilience and economic transformation.pdf",
+     "authors": null,
+     "pubdate": "2026-12-12",
+     "date": "2026-12-12T11:00:00Z",
+     "size": 76927,
+     "sha": "0a7bff1108ca0cfe0cc50864ab8515d6df243969",
+     "source": "dati/pdf/ingresso/Launch of IPSA, Albania's instant payments system.pdf",
+     "name_orig": "Launch of IPSA, Albania's instant payments system.pdf",
      "credit": "BIS"
     },
     {
-     "title": "Global standard-setting bodies publish final report on guidance for FMIs on general business risks and general business losses | Bank for International Settlements",
-     "path": "assets/bis/Global_standard-setting_bodies_publish_final_report_on_guidance_for_FMIs_on_general_business_risks_and_general_business_losses.pdf",
+     "title": "MSMEs as catalysts for building a resilient and inclusive economy",
+     "path": "assets/bis/MSMEs_as_catalysts_for_building_a_resilient_and_inclusive_economy.pdf",
      "url": null,
      "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-19",
-     "date": "2026-10-19T10:00:00Z",
-     "size": 365404,
-     "sha": "86b4703494c9726d9236a284a73089835e215d00",
-     "source": "dati/pdf/elaborati/Global standard-setting bodies publish final report on guidance for FMIs on general business risks and general business losses.pdf",
-     "name_orig": "Global standard-setting bodies publish final report on guidance for FMIs on general business risks and general business losses.pdf",
+     "authors": null,
+     "pubdate": "2026-12-12",
+     "date": "2026-12-12T11:00:00Z",
+     "size": 88247,
+     "sha": "13392dd602db18248a68b232a42e7db759dadaeb",
+     "source": "dati/pdf/ingresso/MSMEs as catalysts for building a resilient and inclusive economy.pdf",
+     "name_orig": "MSMEs as catalysts for building a resilient and inclusive economy.pdf",
      "credit": "BIS"
     },
     {
-     "title": "Intelligence-led financial crime prevention: the power of data, insights and collaboration | Bank for International Settlements",
-     "path": "assets/bis/Intelligence-led_financial_crime_prevention_the_power_of_data_insights_and_collaboration.pdf",
+     "title": "Monetary policy in a world of high debt the role of the central bank's balance sheet (16xfyyou2f6)",
+     "path": "assets/bis/Monetary_policy_in_a_world_of_high_debt_the_role_of_the_central_bank_s_balance_sheet_16xfyyou2f6.pdf",
      "url": null,
      "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-19",
-     "date": "2026-10-19T10:00:00Z",
-     "size": 467240,
-     "sha": "49de30550ecfe73cb3cba8d357a0a0d4e4d60279",
-     "source": "dati/pdf/elaborati/Intelligence-led financial crime prevention the power of data, insights and collaboration.pdf",
-     "name_orig": "Intelligence-led financial crime prevention the power of data, insights and collaboration.pdf",
+     "authors": null,
+     "pubdate": "2026-12-12",
+     "date": "2026-12-12T11:00:00Z",
+     "size": 1293415,
+     "sha": "40583134636f0665d4ae0654bd9d070e817d8a2f",
+     "source": "dati/pdf/ingresso/Monetary policy in a world of high debt the role of the central bank's balance sheet (16xfyyou2f6).pdf",
+     "name_orig": "Monetary policy in a world of high debt the role of the central bank's balance sheet (16xfyyou2f6).pdf",
      "credit": "BIS"
     },
     {
-     "title": "Leveraging the Mauritius IFC as a payment system hub | Bank for International Settlements",
-     "path": "assets/bis/Leveraging_the_Mauritius_IFC_as_a_payment_system_hub.pdf",
+     "title": "Opening remarks   Inaugural Macro Finance Conference",
+     "path": "assets/bis/Opening_remarks_-_Inaugural_Macro-Finance_Conference.pdf",
      "url": null,
      "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-19",
-     "date": "2026-10-19T10:00:00Z",
-     "size": 439364,
-     "sha": "bf917e1baf47ff0a38db993ebdffc7c2d62d95b1",
-     "source": "dati/pdf/elaborati/Leveraging the Mauritius IFC as a payment system hub.pdf",
-     "name_orig": "Leveraging the Mauritius IFC as a payment system hub.pdf",
+     "authors": null,
+     "pubdate": "2026-12-12",
+     "date": "2026-12-12T11:00:00Z",
+     "size": 80092,
+     "sha": "8e989b26e2c3cb5eed3b15e178d989d34c940397",
+     "source": "dati/pdf/ingresso/Opening remarks - Inaugural Macro-Finance Conference.pdf",
+     "name_orig": "Opening remarks - Inaugural Macro-Finance Conference.pdf",
+     "credit": "BIS"
+    },
+    {
+     "title": "Overview Markets swayed by inflation and growth prospects (r_qt2212a)",
+     "path": "assets/bis/Overview_Markets_swayed_by_inflation_and_growth_prospects_r_qt2212a.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": "2026-12-12",
+     "date": "2026-12-12T11:00:00Z",
+     "size": 288857,
+     "sha": "66adfbda5ff4cf4607b88d8995329f3444a93314",
+     "source": "dati/pdf/ingresso/Overview Markets swayed by inflation and growth prospects (r_qt2212a).pdf",
+     "name_orig": "Overview Markets swayed by inflation and growth prospects (r_qt2212a).pdf",
+     "credit": "BIS"
+    },
+    {
+     "title": "Paving the way for Sri Lanka's knowledge economy",
+     "path": "assets/bis/Paving_the_way_for_Sri_Lanka_s_knowledge_economy.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": "2026-12-12",
+     "date": "2026-12-12T11:00:00Z",
+     "size": 165467,
+     "sha": "6d3caaa82813648496f9292c86a237b9398c0a63",
+     "source": "dati/pdf/ingresso/Paving the way for Sri Lanka's knowledge economy.pdf",
+     "name_orig": "Paving the way for Sri Lanka's knowledge economy.pdf",
+     "credit": "BIS"
+    },
+    {
+     "title": "Presentation of the Financial Stability Report Second Half 2026",
+     "path": "assets/bis/Presentation_of_the_Financial_Stability_Report_Second_Half_2026.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": "2026-12-12",
+     "date": "2026-12-12T11:00:00Z",
+     "size": 454511,
+     "sha": "aeb364dd4c9af8434cdafac482421eb06875a104",
+     "source": "dati/pdf/ingresso/Presentation of the Financial Stability Report Second Half 2026.pdf",
+     "name_orig": "Presentation of the Financial Stability Report Second Half 2026.pdf",
      "credit": "BIS"
     }
    ],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-11-25T10:37:51Z"
+   "updated": "2026-12-12T11:00:00Z"
   },
   {
    "id": "imf",
@@ -2700,16 +2617,6 @@
  },
  "artifacts_seen": {
   "empty": [
-   13452457150,
-   13527351488,
-   13537586531,
-   13703889138,
-   13709888905,
-   13719467617,
-   13790763669,
-   13802126107,
-   13880411976,
-   13973854034,
    13983183926,
    14062909279,
    14074553096,
@@ -2725,211 +2632,41 @@
    14578500919,
    14659456859,
    14670817189,
-   14727129256,
-   14729774114,
-   14730284719,
-   14730404095,
-   14730480983,
-   14731607656,
-   14732211755,
-   14741618992,
-   14741833080,
-   14756421845,
-   14775878558,
-   14779340348,
-   14779504478,
-   14779831823,
-   14780481990,
-   14781605648,
-   14781827407,
-   14793937447,
-   14835952730,
    14856377801,
-   14856741169,
    14868273549,
-   14870140020,
-   14871891345,
    14879881305,
-   14886792514,
-   14887624119,
-   14888929959,
-   14889042698,
-   14889055591,
-   14889388042,
-   14889486621,
-   14891070842,
-   14891586330,
-   14892615945,
-   14894276794,
-   14895656354,
-   14895750809,
-   14895775264,
-   14938173244,
    14957398896,
-   14958371497,
-   14963348590,
    14964231882,
-   14966338728,
    14974307555,
-   14982810765,
-   14984976848,
-   14986704344,
-   14986773580,
-   14986802205,
-   14988341076,
-   14988365843,
-   14988399584,
-   14988754455,
-   14990343164,
-   14992862477,
-   14995519327,
-   14995879891,
-   14996153242,
-   14996396921,
-   15009794158,
-   15010049238,
-   15010404272,
-   15011051964,
-   15011231345,
-   15011247076,
-   15011316128,
-   15011715286,
-   15037504921,
-   15056019443,
    15057417829,
    15057609557,
-   15060216292,
-   15062975170,
    15070500713,
-   15076684997,
-   15079348747,
-   15080024339,
-   15080222026,
-   15080689171,
-   15081060758,
-   15081238848,
-   15082248542,
-   15083248445,
-   15084548124,
-   15085719176,
-   15132029033,
-   15148179456,
-   15149638896,
    15149865862,
    15150577278,
-   15151968064,
    15157272786,
-   15163369644,
-   15165533734,
-   15166143852,
-   15166306329,
-   15166826161,
-   15167018413,
-   15167401886,
-   15168626229,
-   15169815288,
-   15169948897,
-   15171625723,
-   15175699402,
-   15175833901,
-   15176052285,
-   15210600438,
    15226968813,
    15228037112,
-   15228050204,
-   15228237184,
-   15230630688,
    15234269773,
-   15239937506,
-   15240949637,
-   15242511776,
-   15242763403,
-   15242984924,
-   15243033454,
-   15243455787,
-   15244014785,
-   15244693774,
-   15245834953,
-   15246010530,
-   15250424240,
-   15251575786,
-   15251635245,
-   15251765398,
-   15267005843,
-   15276612329,
-   15284671197,
-   15287190901,
-   15287823635,
-   15288025919,
-   15288368841,
-   15289028156,
-   15289628321,
-   15290344164,
-   15311529226,
-   15312301706,
-   15312391593,
-   15314259021,
-   15334158202,
-   15338011332,
-   15339420760,
-   15339674015,
-   15339907451,
-   15340831441,
-   15341405650,
-   15342378960,
-   15362857182,
-   15364570088,
-   15364625367,
-   15401008298,
-   15420483056,
    15421263805,
-   15421685799,
-   15436522865,
    15436580153,
-   15437809875,
    15450749550,
-   15463611954,
-   15465659726,
-   15467498101,
-   15467589990,
-   15467857499,
-   15468354299,
-   15468816823,
-   15468883563,
-   15468982323,
-   15469716513,
-   15469999049,
-   15470875563,
-   15473140113,
-   15478275309,
-   15571693580,
-   15578668272,
-   15584863041,
-   15589479078,
+   15585166420,
    15601826000,
-   15620805029,
-   15623803175,
-   15625005316,
-   15625478286,
-   15630304718,
-   15634177718,
-   15637125058,
-   15693458651,
-   15694621586,
-   15707880033,
-   15714826174,
    15722927070,
    15748375742,
-   15823140873,
-   15869708830,
    15881521300,
    15891233137,
-   15911003851,
-   15936839440
+   16111194247,
+   16345886858,
+   16387356071,
+   16474198743,
+   16512672378,
+   16589180472,
+   16635416102
   ]
  },
  "monitor": {
-  "generato": "2026-12-05T16:31:31.045838+00:00",
+  "generato": "2026-12-12T19:33:20.521262+00:00",
   "workflow": {
    "market-wrap/market-wrap.yml": {
     "nomi": [
@@ -2940,12 +2677,13 @@
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-05T03:03:18+00:00",
     "esito": "mancata",
-    "slot": "2026-12-04T22:30:00+01:00",
+    "slot": "2026-12-11T22:30:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/market-wrap/actions/workflows/market-wrap.yml"
+    "url": "https://github.com/guado77/market-wrap/actions/workflows/market-wrap.yml",
+    "forzato": "2026-12-12T19:33:20.521262+00:00"
    },
    "basis-trade-wrap/basis.yml": {
     "nomi": [
@@ -2956,12 +2694,13 @@
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-05T03:01:36+00:00",
     "esito": "mancata",
-    "slot": "2026-12-04T21:15:00+01:00",
+    "slot": "2026-12-11T21:15:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/basis-trade-wrap/actions/workflows/basis.yml"
+    "url": "https://github.com/guado77/basis-trade-wrap/actions/workflows/basis.yml",
+    "forzato": "2026-12-12T19:33:20.521262+00:00"
    },
    "imf-spglobal-wrap_/imf.yml": {
     "nomi": [
@@ -2971,13 +2710,14 @@
     "workflow": "imf.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-05T14:29:31+00:00",
-    "esito": "ritardo",
-    "slot": "2026-12-05T07:20:00+01:00",
+    "esito": "nessuna_novita",
+    "slot": "2026-12-12T07:20:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/imf.yml"
+    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/imf.yml",
+    "forzato": "2026-12-12T19:33:20.521262+00:00"
    },
    "gmail-wrap/gmail-wrap.yml": {
     "nomi": [
@@ -2988,7 +2728,7 @@
     "stato_workflow": "active",
     "ultima_uscita": "2026-11-25T10:09:43+00:00",
     "esito": "mancata",
-    "slot": "2026-12-05T08:00:00+01:00",
+    "slot": "2026-12-12T08:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -2998,7 +2738,7 @@
      "passo": "Genera e invia il digest"
     },
     "url": "https://github.com/guado77/gmail-wrap/actions/workflows/gmail-wrap.yml",
-    "rilanciato": "2026-12-05T16:31:31.045838+00:00"
+    "forzato": "2026-12-12T19:33:20.521262+00:00"
    },
    "chat-wrap/chat-wrap.yml": {
     "nomi": [
@@ -3008,8 +2748,8 @@
     "workflow": "chat-wrap.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-05T00:58:49+00:00",
-    "esito": "mancata",
-    "slot": "2026-12-05T08:00:00+01:00",
+    "esito": "attesa",
+    "slot": "2026-12-12T20:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3025,12 +2765,13 @@
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-05T16:06:02+00:00",
     "esito": "nessuna_novita",
-    "slot": "2026-12-05T08:00:00+01:00",
+    "slot": "2026-12-12T08:00:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/FED-Wrap/actions/workflows/fed_wrap_quotidiano.yaml"
+    "url": "https://github.com/guado77/FED-Wrap/actions/workflows/fed_wrap_quotidiano.yaml",
+    "forzato": "2026-12-12T19:33:20.521262+00:00"
    },
    "Bis-Wrap/bis_wrap_quotidiano.yaml": {
     "nomi": [
@@ -3041,12 +2782,13 @@
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-05T16:29:35+00:00",
     "esito": "nessuna_novita",
-    "slot": "2026-12-05T08:30:00+01:00",
+    "slot": "2026-12-12T08:30:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/Bis-Wrap/actions/workflows/bis_wrap_quotidiano.yaml"
+    "url": "https://github.com/guado77/Bis-Wrap/actions/workflows/bis_wrap_quotidiano.yaml",
+    "forzato": "2026-12-12T19:33:20.521262+00:00"
    },
    "tvol-wrap/tvol.yml": {
     "nomi": [
@@ -3057,8 +2799,8 @@
     "workflow": "tvol.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-05T16:00:12+00:00",
-    "esito": "mancata",
-    "slot": "2026-12-05T10:00:00+01:00",
+    "esito": "attesa",
+    "slot": "2026-12-12T18:30:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3067,7 +2809,8 @@
      "url": "https://github.com/guado77/tvol-wrap/actions/runs/47539347345",
      "passo": "aggiorna lo storico"
     },
-    "url": "https://github.com/guado77/tvol-wrap/actions/workflows/tvol.yml"
+    "url": "https://github.com/guado77/tvol-wrap/actions/workflows/tvol.yml",
+    "forzato": "2026-12-12T19:33:20.521262+00:00"
    },
    "oil-wrap/oil-wrap.yml": {
     "nomi": [
@@ -3078,7 +2821,7 @@
     "stato_workflow": "active",
     "ultima_uscita": "2026-11-25T10:11:46+00:00",
     "esito": "mancata",
-    "slot": "2026-12-04T23:00:00+01:00",
+    "slot": "2026-12-11T23:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3087,7 +2830,8 @@
      "url": "https://github.com/guado77/oil-wrap/actions/runs/47470910222",
      "passo": "Genera e invia"
     },
-    "url": "https://github.com/guado77/oil-wrap/actions/workflows/oil-wrap.yml"
+    "url": "https://github.com/guado77/oil-wrap/actions/workflows/oil-wrap.yml",
+    "forzato": "2026-12-12T19:33:20.521262+00:00"
    },
    "pun-wrap/pun-wrap.yml": {
     "nomi": [
@@ -3096,9 +2840,9 @@
     "repo": "pun-wrap",
     "workflow": "pun-wrap.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-05T03:02:41+00:00",
-    "esito": "mancata",
-    "slot": "2026-12-04T23:00:00+01:00",
+    "ultima_uscita": "2026-12-12T10:53:05+00:00",
+    "esito": "ritardo",
+    "slot": "2026-12-11T23:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3127,7 +2871,8 @@
      "url": "https://github.com/guado77/hicp-wrap/actions/runs/43094844402",
      "passo": "Run actions/upload-artifact@v4"
     },
-    "url": "https://github.com/guado77/hicp-wrap/actions/workflows/aggiorna.yml"
+    "url": "https://github.com/guado77/hicp-wrap/actions/workflows/aggiorna.yml",
+    "forzato": "2026-12-12T19:33:20.521262+00:00"
    },
    "imf-spglobal-wrap_/zh.yml": {
     "nomi": [
@@ -3137,13 +2882,14 @@
     "workflow": "zh.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-05T02:52:53+00:00",
-    "esito": "attesa",
-    "slot": "2026-12-05T13:00:00+01:00",
+    "esito": "mancata",
+    "slot": "2026-12-12T13:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/zh.yml"
+    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/zh.yml",
+    "forzato": "2026-12-12T19:33:20.521262+00:00"
    },
    "imf-spglobal-wrap_/spg.yml": {
     "nomi": [
@@ -3153,8 +2899,8 @@
     "workflow": "spg.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-01T07:53:45+00:00",
-    "esito": "nessuna_novita",
-    "slot": "2026-12-04T15:35:00+01:00",
+    "esito": null,
+    "slot": null,
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
@@ -3164,7 +2910,7 @@
      "passo": "Genera e invia"
     },
     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/spg.yml",
-    "causa": "crediti_api"
+    "forzato": "2026-12-12T19:33:20.521262+00:00"
    },
    "ice-evening-wrap/wrap.yml": {
     "nomi": [
@@ -3175,7 +2921,7 @@
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-05T00:42:51+00:00",
     "esito": "mancata",
-    "slot": "2026-12-04T20:00:00+01:00",
+    "slot": "2026-12-11T20:00:00+01:00",
     "condizionale": false,
     "manuale": "richiede il captcha ICE dal PC: si avvia a mano",
     "run_in_corso": 0,
@@ -3190,8 +2936,8 @@
     "workflow": "bloomberg-wrap.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-05T02:56:07+00:00",
-    "esito": "ritardo",
-    "slot": "2026-12-04T22:15:00+01:00",
+    "esito": "nessuna_novita",
+    "slot": "2026-12-11T22:15:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
@@ -3200,7 +2946,8 @@
      "url": "https://github.com/guado77/bloomberg-wrap/actions/runs/42744552244",
      "passo": "Run actions/checkout@v4"
     },
-    "url": "https://github.com/guado77/bloomberg-wrap/actions/workflows/bloomberg-wrap.yml"
+    "url": "https://github.com/guado77/bloomberg-wrap/actions/workflows/bloomberg-wrap.yml",
+    "forzato": "2026-12-12T19:33:20.521262+00:00"
    },
    "imf-spglobal-wrap_/ecb.yml": {
     "nomi": [
@@ -3211,7 +2958,7 @@
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-03T07:06:31+00:00",
     "esito": "nessuna_novita",
-    "slot": "2026-12-04T21:07:00+01:00",
+    "slot": "2026-12-11T21:07:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
@@ -3221,7 +2968,7 @@
      "passo": "Genera e invia"
     },
     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/ecb.yml",
-    "causa": "crediti_api"
+    "forzato": "2026-12-12T19:33:20.521262+00:00"
    },
    "imf-spglobal-wrap_/ep.yml": {
     "nomi": [
@@ -3232,7 +2979,7 @@
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-03T07:04:17+00:00",
     "esito": "nessuna_novita",
-    "slot": "2026-12-04T21:37:00+01:00",
+    "slot": "2026-12-11T21:37:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
@@ -3242,7 +2989,7 @@
      "passo": "Genera e invia"
     },
     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/ep.yml",
-    "causa": "crediti_api"
+    "forzato": "2026-12-12T19:33:20.521262+00:00"
    },
    "imf-spglobal-wrap_/estat.yml": {
     "nomi": [
@@ -3253,7 +3000,7 @@
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-03T07:07:49+00:00",
     "esito": "nessuna_novita",
-    "slot": "2026-12-04T20:07:00+01:00",
+    "slot": "2026-12-11T20:07:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
@@ -3263,7 +3010,7 @@
      "passo": "Genera e invia"
     },
     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/estat.yml",
-    "causa": "crediti_api"
+    "forzato": "2026-12-12T19:33:20.521262+00:00"
    },
    "imf-spglobal-wrap_/pc.yml": {
     "nomi": [
@@ -3274,7 +3021,7 @@
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-03T07:04:11+00:00",
     "esito": "nessuna_novita",
-    "slot": "2026-12-04T20:37:00+01:00",
+    "slot": "2026-12-11T20:37:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
@@ -3284,7 +3031,7 @@
      "passo": "Genera e invia"
     },
     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/pc.yml",
-    "causa": "crediti_api"
+    "forzato": "2026-12-12T19:33:20.521262+00:00"
    },
    "imf-spglobal-wrap_/istat.yml": {
     "nomi": [
@@ -3305,7 +3052,7 @@
      "passo": "Genera e invia"
     },
     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/istat.yml",
-    "causa": "crediti_api"
+    "forzato": "2026-12-12T19:33:20.521262+00:00"
    },
    "macro-wrap-bot/macro_wrap.yaml": {
     "nomi": [
@@ -3315,13 +3062,14 @@
     "workflow": "macro_wrap.yaml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-05T02:04:14+00:00",
-    "esito": "ritardo",
-    "slot": "2026-12-04T21:45:00+01:00",
+    "esito": "nessuna_novita",
+    "slot": "2026-12-11T21:45:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/macro-wrap-bot/actions/workflows/macro_wrap.yaml"
+    "url": "https://github.com/guado77/macro-wrap-bot/actions/workflows/macro_wrap.yaml",
+    "forzato": "2026-12-12T19:33:20.521262+00:00"
    },
    "imf-spglobal-wrap_/analysis-corner.yml": {
     "nomi": [
@@ -3332,12 +3080,13 @@
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-05T03:30:40+00:00",
     "esito": "nessuna_novita",
-    "slot": "2026-12-04T23:00:00+01:00",
+    "slot": "2026-12-11T23:00:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/analysis-corner.yml"
+    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/analysis-corner.yml",
+    "forzato": "2026-12-12T19:33:20.521262+00:00"
    },
    "fi-wrap/fi-giornaliero.yml": {
     "nomi": [
@@ -3348,12 +3097,13 @@
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-05T03:06:53+00:00",
     "esito": "mancata",
-    "slot": "2026-12-04T23:00:00+01:00",
+    "slot": "2026-12-11T23:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/fi-wrap/actions/workflows/fi-giornaliero.yml"
+    "url": "https://github.com/guado77/fi-wrap/actions/workflows/fi-giornaliero.yml",
+    "forzato": "2026-12-12T19:33:20.521262+00:00"
    },
    "desk/update-wrap.yml": {
     "nomi": [
@@ -3364,12 +3114,13 @@
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-05T02:55:17+00:00",
     "esito": "mancata",
-    "slot": "2026-12-04T23:15:00+01:00",
+    "slot": "2026-12-11T23:15:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/desk/actions/workflows/update-wrap.yml"
+    "url": "https://github.com/guado77/desk/actions/workflows/update-wrap.yml",
+    "forzato": "2026-12-12T19:33:20.521262+00:00"
    },
    "Blas-Weekly-Wrap/blas-weekly.yml": {
     "nomi": [
@@ -3385,7 +3136,8 @@
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/Blas-Weekly-Wrap/actions/workflows/blas-weekly.yml"
+    "url": "https://github.com/guado77/Blas-Weekly-Wrap/actions/workflows/blas-weekly.yml",
+    "forzato": "2026-12-12T19:33:20.521262+00:00"
    },
    "fi-wrap/fi-wrap.yml": {
     "nomi": [
@@ -3395,8 +3147,8 @@
     "workflow": "fi-wrap.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-11-25T10:15:04+00:00",
-    "esito": "attesa",
-    "slot": "2026-12-05T12:00:00+01:00",
+    "esito": "mancata",
+    "slot": "2026-12-12T12:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3405,7 +3157,8 @@
      "url": "https://github.com/guado77/fi-wrap/actions/runs/47194762546",
      "passo": "Genera e pubblica"
     },
-    "url": "https://github.com/guado77/fi-wrap/actions/workflows/fi-wrap.yml"
+    "url": "https://github.com/guado77/fi-wrap/actions/workflows/fi-wrap.yml",
+    "forzato": "2026-12-12T19:33:20.521262+00:00"
    },
    "macro-wrap-bot/macro_wrap_settimanale.yaml": {
     "nomi": [
@@ -3425,7 +3178,8 @@
      "url": "https://github.com/guado77/macro-wrap-bot/actions/runs/47194768428",
      "passo": "Genera e invia (settimanale)"
     },
-    "url": "https://github.com/guado77/macro-wrap-bot/actions/workflows/macro_wrap_settimanale.yaml"
+    "url": "https://github.com/guado77/macro-wrap-bot/actions/workflows/macro_wrap_settimanale.yaml",
+    "forzato": "2026-12-12T19:33:20.521262+00:00"
    },
    "FED-Wrap/fed_wrap_settimanale.yaml": {
     "nomi": [
@@ -3445,7 +3199,8 @@
      "url": "https://github.com/guado77/FED-Wrap/actions/runs/47194774606",
      "passo": "Genera e invia"
     },
-    "url": "https://github.com/guado77/FED-Wrap/actions/workflows/fed_wrap_settimanale.yaml"
+    "url": "https://github.com/guado77/FED-Wrap/actions/workflows/fed_wrap_settimanale.yaml",
+    "forzato": "2026-12-12T19:33:20.521262+00:00"
    },
    "Bis-Wrap/bis_wrap_settimanale.yaml": {
     "nomi": [
@@ -3465,7 +3220,8 @@
      "url": "https://github.com/guado77/Bis-Wrap/actions/runs/45557768763",
      "passo": "Genera e invia"
     },
-    "url": "https://github.com/guado77/Bis-Wrap/actions/workflows/bis_wrap_settimanale.yaml"
+    "url": "https://github.com/guado77/Bis-Wrap/actions/workflows/bis_wrap_settimanale.yaml",
+    "forzato": "2026-12-12T19:33:20.521262+00:00"
    },
    "wrap-monitor/consumi.yml": {
     "nomi": [
@@ -3495,13 +3251,14 @@
     "workflow": "cftc.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-05T01:36:35+00:00",
-    "esito": "ritardo",
-    "slot": "2026-12-04T21:40:00+01:00",
+    "esito": "nessuna_novita",
+    "slot": "2026-12-11T21:40:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/cftc.yml"
+    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/cftc.yml",
+    "forzato": "2026-12-12T19:33:20.521262+00:00"
    },
    "imf-spglobal-wrap_/dts.yml": {
     "nomi": [
@@ -3512,12 +3269,13 @@
     "stato_workflow": "active",
     "ultima_uscita": "2026-10-23T23:54:12+00:00",
     "esito": "nessuna_novita",
-    "slot": "2026-12-04T23:20:00+01:00",
+    "slot": "2026-12-11T23:20:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/dts.yml"
+    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/dts.yml",
+    "forzato": "2026-12-12T19:33:20.521262+00:00"
    },
    "imf-spglobal-wrap_/cbo.yml": {
     "nomi": [
@@ -3528,12 +3286,13 @@
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-05T03:41:40+00:00",
     "esito": "nessuna_novita",
-    "slot": "2026-12-04T21:20:00+01:00",
+    "slot": "2026-12-11T21:20:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/cbo.yml"
+    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/cbo.yml",
+    "forzato": "2026-12-12T19:33:20.521262+00:00"
    },
    "spr-monitor/wpsr.yml": {
     "nomi": [
@@ -3553,7 +3312,8 @@
      "url": "https://github.com/guado77/spr-monitor/actions/runs/47161632526",
      "passo": "Genera e invia"
     },
-    "url": "https://github.com/guado77/spr-monitor/actions/workflows/wpsr.yml"
+    "url": "https://github.com/guado77/spr-monitor/actions/workflows/wpsr.yml",
+    "forzato": "2026-12-12T19:33:20.521262+00:00"
    },
    "Bis-Wrap/bis_wrap_mensile.yaml": {
     "nomi": [
@@ -3563,8 +3323,8 @@
     "workflow": "bis_wrap_mensile.yaml",
     "stato_workflow": "active",
     "ultima_uscita": null,
-    "esito": "attesa",
-    "slot": "2026-12-05T10:00:00+01:00",
+    "esito": null,
+    "slot": null,
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3603,8 +3363,8 @@
     "workflow": "headline-wrap.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-03T20:20:35+00:00",
-    "esito": "mancata",
-    "slot": "2026-12-04T18:00:00+01:00",
+    "esito": null,
+    "slot": null,
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3613,28 +3373,54 @@
      "url": "https://github.com/guado77/market-wrap/actions/runs/45225010504",
      "passo": "Genera e pubblica il digest"
     },
-    "url": "https://github.com/guado77/market-wrap/actions/workflows/headline-wrap.yml"
+    "url": "https://github.com/guado77/market-wrap/actions/workflows/headline-wrap.yml",
+    "forzato": "2026-12-12T19:33:20.521262+00:00"
    }
   },
   "crediti": {
-   "esauriti": true,
-   "wrap": [
-    "ECB Wrap (schede)",
-    "EP Think Tank Wrap (schede)",
-    "Eurostat Wrap",
-    "Istat Wrap",
-    "Press corner Wrap",
-    "S&P Global Wrap (News Corner)"
-   ],
-   "dal": "2026-12-04T20:08:44+00:00"
+   "esauriti": false,
+   "wrap": [],
+   "dal": null
   },
-  "forzati": []
+  "forzati": [
+   "Bis-Wrap/bis_wrap_quotidiano.yaml",
+   "Bis-Wrap/bis_wrap_settimanale.yaml",
+   "Blas-Weekly-Wrap/blas-weekly.yml",
+   "FED-Wrap/fed_wrap_quotidiano.yaml",
+   "FED-Wrap/fed_wrap_settimanale.yaml",
+   "basis-trade-wrap/basis.yml",
+   "bloomberg-wrap/bloomberg-wrap.yml",
+   "desk/update-wrap.yml",
+   "fi-wrap/fi-giornaliero.yml",
+   "fi-wrap/fi-wrap.yml",
+   "gmail-wrap/gmail-wrap.yml",
+   "hicp-wrap/aggiorna.yml",
+   "imf-spglobal-wrap_/analysis-corner.yml",
+   "imf-spglobal-wrap_/cbo.yml",
+   "imf-spglobal-wrap_/cftc.yml",
+   "imf-spglobal-wrap_/dts.yml",
+   "imf-spglobal-wrap_/ecb.yml",
+   "imf-spglobal-wrap_/ep.yml",
+   "imf-spglobal-wrap_/estat.yml",
+   "imf-spglobal-wrap_/imf.yml",
+   "imf-spglobal-wrap_/istat.yml",
+   "imf-spglobal-wrap_/pc.yml",
+   "imf-spglobal-wrap_/spg.yml",
+   "imf-spglobal-wrap_/zh.yml",
+   "macro-wrap-bot/macro_wrap.yaml",
+   "macro-wrap-bot/macro_wrap_settimanale.yaml",
+   "market-wrap/headline-wrap.yml",
+   "market-wrap/market-wrap.yml",
+   "oil-wrap/oil-wrap.yml",
+   "spr-monitor/wpsr.yml",
+   "tvol-wrap/tvol.yml"
+  ]
  },
  "edizione": {
-  "nome": "extra",
-  "giorno": "2026-11-29",
-  "quando": "2026-11-29T21:25:12Z",
-  "aggiornati": 19,
+  "nome": "sera",
+  "giorno": "2026-12-12",
+  "quando": "2026-12-12T21:02:43Z",
+  "aggiornati": 3,
   "mancanti": 0,
   "completa": false
  }
