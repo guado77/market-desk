@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T21:00:38Z",
+ "generated_at": "2026-12-13T21:12:25Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -950,7 +950,7 @@
      "date": "2026-12-13T20:11:39Z",
      "url": null,
      "credit": "Bloomberg",
-     "private": null,
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Feds_Kashkari_Says_Officials_Will_Work_to_Bring_Down_Inflation_-_Bloomberg.pdf",
      "search": "https://www.bloomberg.com/search?query=Fed%E2%80%99s%20Kashkari%20Says%20Officials%20Will%20Work%20to%20Bring%20Down%20Inflation"
     },
     {
@@ -958,7 +958,7 @@
      "date": "2026-12-13T20:11:39Z",
      "url": null,
      "credit": "Bloomberg",
-     "private": null,
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/US_Wont_Bow_to_China_Threats_Over_Chip_Curbs_Trade_Chief_Says_-_Bloomberg.pdf",
      "search": "https://www.bloomberg.com/search?query=US%20Won%E2%80%99t%20Bow%20to%20China%20Threats%20Over%20Chip%20Curbs%2C%20Trade%20Chief%20Says"
     },
     {
@@ -966,7 +966,7 @@
      "date": "2026-12-13T13:09:22Z",
      "url": null,
      "credit": "Bloomberg",
-     "private": null,
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/ECB_BOE_BOJ_Rate_Hikes_to_Complete_G-7_Sweep_in_Finale_of_2026_-_Bloomberg.pdf",
      "search": "https://www.bloomberg.com/search?query=ECB%2C%20BOE%2C%20BOJ%20Rate%20Hikes%20to%20Complete%20G-7%20Sweep%20in%20Finale%20of%202026"
     },
     {
@@ -974,7 +974,7 @@
      "date": "2026-12-13T13:09:22Z",
      "url": null,
      "credit": "Bloomberg",
-     "private": null,
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Europes_Turbulent_Week_in_Power_Markets_Is_a_Warning_for_Winter_-_Bloomberg.pdf",
      "search": "https://www.bloomberg.com/search?query=Europe%E2%80%99s%20Turbulent%20Week%20in%20Power%20Markets%20Is%20a%20Warning%20for%20Winter"
     },
     {
@@ -982,7 +982,7 @@
      "date": "2026-12-13T13:09:22Z",
      "url": null,
      "credit": "Bloomberg",
-     "private": null,
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Ukraines_European_Allies_See_NATO_Entry_as_Best_Security_Option_-_Bloomberg.pdf",
      "search": "https://www.bloomberg.com/search?query=Ukraine%E2%80%99s%20European%20Allies%20See%20NATO%20Entry%20as%20Best%20Security%20Option"
     },
     {
@@ -2664,7 +2664,7 @@
   ]
  },
  "monitor": {
-  "generato": "2026-12-13T09:17:14.928737+00:00",
+  "generato": "2026-12-13T09:06:53.679821+00:00",
   "workflow": {
    "market-wrap/market-wrap.yml": {
     "nomi": [
@@ -3361,9 +3361,9 @@
  "edizione": {
   "nome": "mattina",
   "giorno": "2026-12-13",
-  "quando": "2026-12-13T07:34:18Z",
-  "aggiornati": 20,
-  "mancanti": 0,
+  "quando": "2026-12-13T21:12:25Z",
+  "aggiornati": 28,
+  "mancanti": 2,
   "completa": false
  }
 }
