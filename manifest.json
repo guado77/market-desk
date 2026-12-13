@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T07:34:18Z",
+ "generated_at": "2026-12-13T21:00:38Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -946,6 +946,46 @@
    "papers": [],
    "headlines": [
     {
+     "title": "Fed’s Kashkari Says Officials Will Work to Bring Down Inflation",
+     "date": "2026-12-13T20:11:39Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": null,
+     "search": "https://www.bloomberg.com/search?query=Fed%E2%80%99s%20Kashkari%20Says%20Officials%20Will%20Work%20to%20Bring%20Down%20Inflation"
+    },
+    {
+     "title": "US Won’t Bow to China Threats Over Chip Curbs, Trade Chief Says",
+     "date": "2026-12-13T20:11:39Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": null,
+     "search": "https://www.bloomberg.com/search?query=US%20Won%E2%80%99t%20Bow%20to%20China%20Threats%20Over%20Chip%20Curbs%2C%20Trade%20Chief%20Says"
+    },
+    {
+     "title": "ECB, BOE, BOJ Rate Hikes to Complete G-7 Sweep in Finale of 2026",
+     "date": "2026-12-13T13:09:22Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": null,
+     "search": "https://www.bloomberg.com/search?query=ECB%2C%20BOE%2C%20BOJ%20Rate%20Hikes%20to%20Complete%20G-7%20Sweep%20in%20Finale%20of%202026"
+    },
+    {
+     "title": "Europe’s Turbulent Week in Power Markets Is a Warning for Winter",
+     "date": "2026-12-13T13:09:22Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": null,
+     "search": "https://www.bloomberg.com/search?query=Europe%E2%80%99s%20Turbulent%20Week%20in%20Power%20Markets%20Is%20a%20Warning%20for%20Winter"
+    },
+    {
+     "title": "Ukraine’s European Allies See NATO Entry as Best Security Option",
+     "date": "2026-12-13T13:09:22Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": null,
+     "search": "https://www.bloomberg.com/search?query=Ukraine%E2%80%99s%20European%20Allies%20See%20NATO%20Entry%20as%20Best%20Security%20Option"
+    },
+    {
      "title": "Belgian Prime Minister Bart de Wever Set to Resign, Media Report",
      "date": "2026-12-12T20:10:33Z",
      "url": null,
@@ -1064,51 +1104,11 @@
      "credit": "Bloomberg",
      "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Xis_Politburo_Purge_in_China_Is_More_Than_Political_-_Bloomberg.pdf",
      "search": "https://www.bloomberg.com/search?query=Xi%E2%80%99s%20Politburo%20Purge%20in%20China%20Is%20More%20Than%20Political"
-    },
-    {
-     "title": "OPEC+ to Keep Quotas Flat With Audit Fight Rumbling On",
-     "date": "2026-11-29T13:07:16Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/OPEC_to_Keep_Quotas_Flat_With_Audit_Fight_Rumbling_On_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=OPEC%2B%20to%20Keep%20Quotas%20Flat%20With%20Audit%20Fight%20Rumbling%20On"
-    },
-    {
-     "title": "Steady US Job Growth Set to Keep the Fed's Focus on Inflation",
-     "date": "2026-11-29T13:07:16Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Steady_US_Job_Growth_Set_to_Keep_the_Fed_s_Focus_on_Inflation_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=Steady%20US%20Job%20Growth%20Set%20to%20Keep%20the%20Fed%27s%20Focus%20on%20Inflation"
-    },
-    {
-     "title": "Argentina Fails With Bid to Halt UK Oil Project Off Falklands",
-     "date": "2026-11-28T13:08:13Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Argentina_Fails_With_Bid_to_Halt_UK_Oil_Project_Off_Falklands_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=Argentina%20Fails%20With%20Bid%20to%20Halt%20UK%20Oil%20Project%20Off%20Falklands"
-    },
-    {
-     "title": "France Outlook Cut to Negative by S&P in Pre-Election Warning",
-     "date": "2026-11-28T13:08:13Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/France_Outlook_Cut_to_Negative_by_S_P_in_Pre-Election_Warning_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=France%20Outlook%20Cut%20to%20Negative%20by%20S%26P%20in%20Pre-Election%20Warning"
-    },
-    {
-     "title": "Jailed Brazil Beach Soccer Star Drawn Into Russia-US Spy Dispute",
-     "date": "2026-11-28T13:08:13Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Jailed_Brazil_Beach_Soccer_Star_Drawn_Into_Russia-US_Spy_Dispute_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=Jailed%20Brazil%20Beach%20Soccer%20Star%20Drawn%20Into%20Russia-US%20Spy%20Dispute"
     }
    ],
    "error": null,
    "hero": null,
-   "updated": "2026-12-12T20:10:33Z"
+   "updated": "2026-12-13T20:11:39Z"
   },
   {
    "id": "spg",
@@ -1420,6 +1420,17 @@
    "credit": null,
    "files": [
     {
+     "name": "serale-2026-12-12.pdf",
+     "name_orig": "serale-2026-12-12.pdf",
+     "path": "assets/ecb/serale-2026-12-12.pdf",
+     "type": "pdf",
+     "date": "2026-12-13T08:28:33Z",
+     "size": 270378,
+     "sha": "3756ada82152949d651b779192f89e942ed9d07c",
+     "source": "artifact:ecb-wrap/serale/serale-2026-12-12.pdf",
+     "artifact": 16664049236
+    },
+    {
      "name": "serale-2026-11-29.pdf",
      "name_orig": "serale-2026-11-29.pdf",
      "path": "assets/ecb/serale-2026-11-29.pdf",
@@ -1428,7 +1439,7 @@
      "size": 290798,
      "sha": "3040f0e313a953c4301de0e6c2f3c7e4a64fdfb7",
      "source": "artifact:ecb-wrap/serale/serale-2026-11-29.pdf",
-     "artifact": 16634199718
+     "artifact": 16664049236
     },
     {
      "name": "serale-2026-11-28.pdf",
@@ -1439,25 +1450,14 @@
      "size": 290219,
      "sha": "0da0d97c5b1fe6705c3f527164876d87c45311cc",
      "source": "artifact:ecb-wrap/serale/serale-2026-11-28.pdf",
-     "artifact": 16634199718
-    },
-    {
-     "name": "serale-2026-11-27.pdf",
-     "name_orig": "serale-2026-11-27.pdf",
-     "path": "assets/ecb/serale-2026-11-27.pdf",
-     "type": "pdf",
-     "date": "2026-11-27T11:00:00Z",
-     "size": 306584,
-     "sha": "0138acb853dd34939d8a351fdd6241898521c3fc",
-     "source": "artifact:ecb-wrap/serale/serale-2026-11-27.pdf",
-     "artifact": 16634199718
+     "artifact": 16664049236
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-11-29T11:00:00Z"
+   "updated": "2026-12-13T08:28:33Z"
   },
   {
    "id": "ep-think-tank",
@@ -1472,11 +1472,11 @@
      "name_orig": "serale-2026-12-12.pdf",
      "path": "assets/ep-think-tank/serale-2026-12-12.pdf",
      "type": "pdf",
-     "date": "2026-12-13T06:11:30Z",
+     "date": "2026-12-13T08:53:12Z",
      "size": 270378,
      "sha": "3756ada82152949d651b779192f89e942ed9d07c",
      "source": "artifact:ep-wrap/serale/serale-2026-12-12.pdf",
-     "artifact": 16659771674
+     "artifact": 16665229447
     },
     {
      "name": "serale-2026-11-29.pdf",
@@ -1487,7 +1487,7 @@
      "size": 290798,
      "sha": "3040f0e313a953c4301de0e6c2f3c7e4a64fdfb7",
      "source": "artifact:ep-wrap/serale/serale-2026-11-29.pdf",
-     "artifact": 16659771674
+     "artifact": 16665229447
     },
     {
      "name": "serale-2026-11-28.pdf",
@@ -1498,14 +1498,14 @@
      "size": 290219,
      "sha": "0da0d97c5b1fe6705c3f527164876d87c45311cc",
      "source": "artifact:ep-wrap/serale/serale-2026-11-28.pdf",
-     "artifact": 16659771674
+     "artifact": 16665229447
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-13T06:11:30Z"
+   "updated": "2026-12-13T08:53:12Z"
   },
   {
    "id": "eurostat",
@@ -1616,11 +1616,11 @@
      "name_orig": "serale-2026-12-12.pdf",
      "path": "assets/press-corner/serale-2026-12-12.pdf",
      "type": "pdf",
-     "date": "2026-12-13T06:11:34Z",
+     "date": "2026-12-13T08:10:12Z",
      "size": 270378,
      "sha": "3756ada82152949d651b779192f89e942ed9d07c",
      "source": "artifact:pc-wrap/serale/serale-2026-12-12.pdf",
-     "artifact": 16660300321
+     "artifact": 16664680183
     },
     {
      "name": "serale-2026-11-29.pdf",
@@ -1631,7 +1631,7 @@
      "size": 290798,
      "sha": "3040f0e313a953c4301de0e6c2f3c7e4a64fdfb7",
      "source": "artifact:pc-wrap/serale/serale-2026-11-29.pdf",
-     "artifact": 16660300321
+     "artifact": 16664680183
     },
     {
      "name": "serale-2026-11-28.pdf",
@@ -1642,14 +1642,14 @@
      "size": 290219,
      "sha": "0da0d97c5b1fe6705c3f527164876d87c45311cc",
      "source": "artifact:pc-wrap/serale/serale-2026-11-28.pdf",
-     "artifact": 16660300321
+     "artifact": 16664680183
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-13T06:11:34Z"
+   "updated": "2026-12-13T08:10:12Z"
   },
   {
    "id": "zerohedge",
@@ -1721,241 +1721,87 @@
    ],
    "papers": [
     {
-     "title": "fed feds notes common pattern us tariffs exports canada mexico",
-     "path": "assets/fed/2026-11-09-fed-feds-notes-common-pattern-us-tariffs-exports-canada-mexico.pdf",
+     "title": "A Common Pattern behind Diverging Fortunes U.S. Tariffs and Exports from Canada and Mexico",
+     "path": "assets/fed/A_Common_Pattern_behind_Diverging_Fortunes_U.S._Tariffs_and_Exports_from_Canada_and_Mexico.pdf",
      "url": null,
      "fonte": null,
      "authors": null,
      "pubdate": "2026-12-13",
      "date": "2026-12-13T11:00:00Z",
-     "size": 450620,
-     "sha": "715e7cd6fb0843f56b8c1aa9624a33f871f6345a",
-     "source": "dati/pdf/ingresso/2026-11-09-fed-feds-notes-common-pattern-us-tariffs-exports-canada-mexico.pdf",
-     "name_orig": "2026-11-09-fed-feds-notes-common-pattern-us-tariffs-exports-canada-mexico.pdf",
+     "size": 580020,
+     "sha": "e410a6c3cc59632e7f009557c029a2cdcfa408c4",
+     "source": "dati/pdf/ingresso/A Common Pattern behind Diverging Fortunes U.S. Tariffs and Exports from Canada and Mexico.pdf",
+     "name_orig": "A Common Pattern behind Diverging Fortunes U.S. Tariffs and Exports from Canada and Mexico.pdf",
      "credit": "Federal Reserve"
     },
     {
-     "title": "fed feds notes effect of oil prices on core inflation",
-     "path": "assets/fed/2026-11-09-fed-feds-notes-effect-of-oil-prices-on-core-inflation.pdf",
+     "title": "Gas Prices, Refinery Bottlenecks and Geopolitics",
+     "path": "assets/fed/Gas_Prices_Refinery_Bottlenecks_and_Geopolitics.pdf",
      "url": null,
      "fonte": null,
      "authors": null,
      "pubdate": "2026-12-13",
      "date": "2026-12-13T11:00:00Z",
-     "size": 499785,
-     "sha": "57086c82b6c428fa030ca08e7a29308f3f13639f",
-     "source": "dati/pdf/ingresso/2026-11-09-fed-feds-notes-effect-of-oil-prices-on-core-inflation.pdf",
-     "name_orig": "2026-11-09-fed-feds-notes-effect-of-oil-prices-on-core-inflation.pdf",
+     "size": 2592790,
+     "sha": "c8915330ba656dbdd99dff181069f64421a6014e",
+     "source": "dati/pdf/ingresso/Gas Prices, Refinery Bottlenecks and Geopolitics.pdf",
+     "name_orig": "Gas Prices, Refinery Bottlenecks and Geopolitics.pdf",
      "credit": "Federal Reserve"
     },
     {
-     "title": "fed feds notes gold reserve relocations us dollar reserves",
-     "path": "assets/fed/2026-11-09-fed-feds-notes-gold-reserve-relocations-us-dollar-reserves.pdf",
+     "title": "Gold Reserve Relocations Are They Always Bad News for U.S. Dollar Reserves",
+     "path": "assets/fed/Gold_Reserve_Relocations_Are_They_Always_Bad_News_for_U.S._Dollar_Reserves.pdf",
      "url": null,
      "fonte": null,
      "authors": null,
      "pubdate": "2026-12-13",
      "date": "2026-12-13T11:00:00Z",
-     "size": 249708,
-     "sha": "4a60ed9e4e68e60da02f46ea7b097f3251198d7a",
-     "source": "dati/pdf/ingresso/2026-11-09-fed-feds-notes-gold-reserve-relocations-us-dollar-reserves.pdf",
-     "name_orig": "2026-11-09-fed-feds-notes-gold-reserve-relocations-us-dollar-reserves.pdf",
+     "size": 394921,
+     "sha": "e2e6cfe391db32918aa38bb0c06c8a11aa18f19b",
+     "source": "dati/pdf/ingresso/Gold Reserve Relocations Are They Always Bad News for U.S. Dollar Reserves.pdf",
+     "name_orig": "Gold Reserve Relocations Are They Always Bad News for U.S. Dollar Reserves.pdf",
      "credit": "Federal Reserve"
     },
     {
-     "title": "fed feds notes us private credit vehicles structure balance sheets",
-     "path": "assets/fed/2026-11-09-fed-feds-notes-us-private-credit-vehicles-structure-balance-sheets.pdf",
+     "title": "Research Update R star Estimates",
+     "path": "assets/fed/Research_Update_R-star_Estimates.pdf",
      "url": null,
      "fonte": null,
      "authors": null,
      "pubdate": "2026-12-13",
      "date": "2026-12-13T11:00:00Z",
-     "size": 674268,
-     "sha": "d2174a61e5da850d61e8e22d277a090df4f40632",
-     "source": "dati/pdf/ingresso/2026-11-09-fed-feds-notes-us-private-credit-vehicles-structure-balance-sheets.pdf",
-     "name_orig": "2026-11-09-fed-feds-notes-us-private-credit-vehicles-structure-balance-sheets.pdf",
+     "size": 1206067,
+     "sha": "f5d1f95de69a716c814be0a461f219ecfddb8a19",
+     "source": "dati/pdf/ingresso/Research Update R-star Estimates.pdf",
+     "name_orig": "Research Update R-star Estimates.pdf",
      "credit": "Federal Reserve"
     },
     {
-     "title": "fed ifdp1449 trade deflection us tariffs import prices",
-     "path": "assets/fed/2026-11-10-fed-ifdp1449-trade-deflection-us-tariffs-import-prices.pdf",
+     "title": "The Effect of Oil Prices on Core Inflation Recent Evidence from the Advanced Economies",
+     "path": "assets/fed/The_Effect_of_Oil_Prices_on_Core_Inflation_Recent_Evidence_from_the_Advanced_Economies.pdf",
      "url": null,
      "fonte": null,
      "authors": null,
      "pubdate": "2026-12-13",
      "date": "2026-12-13T11:00:00Z",
-     "size": 2632864,
-     "sha": "c7fd317166be1c45e9455860eb7b9c2b2c0f6820",
-     "source": "dati/pdf/ingresso/2026-11-10-fed-ifdp1449-trade-deflection-us-tariffs-import-prices.pdf",
-     "name_orig": "2026-11-10-fed-ifdp1449-trade-deflection-us-tariffs-import-prices.pdf",
+     "size": 611568,
+     "sha": "eafea4af2bee5ee2ceaca8b4259c54db821af615",
+     "source": "dati/pdf/ingresso/The Effect of Oil Prices on Core Inflation Recent Evidence from the Advanced Economies.pdf",
+     "name_orig": "The Effect of Oil Prices on Core Inflation Recent Evidence from the Advanced Economies.pdf",
      "credit": "Federal Reserve"
     },
     {
-     "title": "fed ifdp1450 who built the service economy",
-     "path": "assets/fed/2026-11-10-fed-ifdp1450-who-built-the-service-economy.pdf",
+     "title": "U.S. Private Credit Vehicles Institutional Structure and Aggregate Balance Sheets",
+     "path": "assets/fed/U.S._Private_Credit_Vehicles_Institutional_Structure_and_Aggregate_Balance_Sheets.pdf",
      "url": null,
      "fonte": null,
      "authors": null,
      "pubdate": "2026-12-13",
      "date": "2026-12-13T11:00:00Z",
-     "size": 4716378,
-     "sha": "de456bf63ec64e49c237b278bf54d5f28afba11f",
-     "source": "dati/pdf/ingresso/2026-11-10-fed-ifdp1450-who-built-the-service-economy.pdf",
-     "name_orig": "2026-11-10-fed-ifdp1450-who-built-the-service-economy.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "fed feds notes europes natural gas outlook winter 2026 2027",
-     "path": "assets/fed/2026-11-20-fed-feds-notes-europes-natural-gas-outlook-winter-2026-2027.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": "2026-12-13",
-     "date": "2026-12-13T11:00:00Z",
-     "size": 1130210,
-     "sha": "514f9aace2e76ed50bbbfc151d2e2f981c3cd803",
-     "source": "dati/pdf/ingresso/2026-11-20-fed-feds-notes-europes-natural-gas-outlook-winter-2026-2027.pdf",
-     "name_orig": "2026-11-20-fed-feds-notes-europes-natural-gas-outlook-winter-2026-2027.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "fed feds notes increasing international interdependence global supply chains",
-     "path": "assets/fed/2026-11-20-fed-feds-notes-increasing-international-interdependence-global-supply-chains.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": "2026-12-13",
-     "date": "2026-12-13T11:00:00Z",
-     "size": 1395527,
-     "sha": "9e92d980c72bf06c2cf3c1a745a84c815c694bbe",
-     "source": "dati/pdf/ingresso/2026-11-20-fed-feds-notes-increasing-international-interdependence-global-supply-chains.pdf",
-     "name_orig": "2026-11-20-fed-feds-notes-increasing-international-interdependence-global-supply-chains.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "fed feds notes when productivity booms do interest rates rise",
-     "path": "assets/fed/2026-11-20-fed-feds-notes-when-productivity-booms-do-interest-rates-rise.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": "2026-12-13",
-     "date": "2026-12-13T11:00:00Z",
-     "size": 483922,
-     "sha": "cb9b53d03fbfae5f07488cc71188f01cfd77b07b",
-     "source": "dati/pdf/ingresso/2026-11-20-fed-feds-notes-when-productivity-booms-do-interest-rates-rise.pdf",
-     "name_orig": "2026-11-20-fed-feds-notes-when-productivity-booms-do-interest-rates-rise.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "fed feds notes global trade resilient despite trade policy uncertainty",
-     "path": "assets/fed/2026-11-24-fed-feds-notes-global-trade-resilient-despite-trade-policy-uncertainty.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": "2026-12-13",
-     "date": "2026-12-13T11:00:00Z",
-     "size": 534676,
-     "sha": "5238a0538581e40573a8b4e9f0f4d5133b046326",
-     "source": "dati/pdf/ingresso/2026-11-24-fed-feds-notes-global-trade-resilient-despite-trade-policy-uncertainty.pdf",
-     "name_orig": "2026-11-24-fed-feds-notes-global-trade-resilient-despite-trade-policy-uncertainty.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "fed feds notes surprising stability hedge fund repo haircuts",
-     "path": "assets/fed/2026-11-25-fed-feds-notes-surprising-stability-hedge-fund-repo-haircuts.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": "2026-12-13",
-     "date": "2026-12-13T11:00:00Z",
-     "size": 304856,
-     "sha": "4147871af46c600c4fe1d03a3544d1b7486d40e2",
-     "source": "dati/pdf/ingresso/2026-11-25-fed-feds-notes-surprising-stability-hedge-fund-repo-haircuts.pdf",
-     "name_orig": "2026-11-25-fed-feds-notes-surprising-stability-hedge-fund-repo-haircuts.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "fed cook continuous improvement financial stability analysis",
-     "path": "assets/fed/2026-12-11-fed-cook-continuous-improvement-financial-stability-analysis.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": "2026-12-13",
-     "date": "2026-12-13T11:00:00Z",
-     "size": 209726,
-     "sha": "b372b4216bc7b47362f73ecefe5dad6297581e4c",
-     "source": "dati/pdf/ingresso/2026-12-11-fed-cook-continuous-improvement-financial-stability-analysis.pdf",
-     "name_orig": "2026-12-11-fed-cook-continuous-improvement-financial-stability-analysis.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "fed enforcement actions former employees bancfirst bank of hawaii frost bank",
-     "path": "assets/fed/2026-12-11-fed-enforcement-actions-former-employees-bancfirst-bank-of-hawaii-frost-bank.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": "2026-12-13",
-     "date": "2026-12-13T11:00:00Z",
-     "size": 34351,
-     "sha": "234103918fc1f86bd65a1cf6ac9e1e3638f8bff8",
-     "source": "dati/pdf/ingresso/2026-12-11-fed-enforcement-actions-former-employees-bancfirst-bank-of-hawaii-frost-bank.pdf",
-     "name_orig": "2026-12-11-fed-enforcement-actions-former-employees-bancfirst-bank-of-hawaii-frost-bank.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "nyfed lse new york fed dsge model forecast december 2026",
-     "path": "assets/fed/2026-12-11-nyfed-lse-new-york-fed-dsge-model-forecast-december-2026.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": "2026-12-13",
-     "date": "2026-12-13T11:00:00Z",
-     "size": 521379,
-     "sha": "75c88ed43d7dfa55fe6149fbd61ef36616b3a1f4",
-     "source": "dati/pdf/ingresso/2026-12-11-nyfed-lse-new-york-fed-dsge-model-forecast-december-2026.pdf",
-     "name_orig": "2026-12-11-nyfed-lse-new-york-fed-dsge-model-forecast-december-2026.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "nyfed sr1216 leverage beyond risk reported debt issuance premium",
-     "path": "assets/fed/2026-12-11-nyfed-sr1216-leverage-beyond-risk-reported-debt-issuance-premium.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": "2026-12-13",
-     "date": "2026-12-13T11:00:00Z",
-     "size": 977740,
-     "sha": "42672ed158982c97c1f2ee015a53dee30b2afd53",
-     "source": "dati/pdf/ingresso/2026-12-11-nyfed-sr1216-leverage-beyond-risk-reported-debt-issuance-premium.pdf",
-     "name_orig": "2026-12-11-nyfed-sr1216-leverage-beyond-risk-reported-debt-issuance-premium.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "nyfed sr1217 the language of prices firms price setting passthrough",
-     "path": "assets/fed/2026-12-11-nyfed-sr1217-the-language-of-prices-firms-price-setting-passthrough.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": "2026-12-13",
-     "date": "2026-12-13T11:00:00Z",
-     "size": 1516880,
-     "sha": "f9a7724660af20ce41f80d26b007ecd28adb11f9",
-     "source": "dati/pdf/ingresso/2026-12-11-nyfed-sr1217-the-language-of-prices-firms-price-setting-passthrough.pdf",
-     "name_orig": "2026-12-11-nyfed-sr1217-the-language-of-prices-firms-price-setting-passthrough.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "richmondfed eb26 40 gas prices refinery bottlenecks geopolitics",
-     "path": "assets/fed/2026-12-11-richmondfed-eb26-40-gas-prices-refinery-bottlenecks-geopolitics.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": "2026-12-13",
-     "date": "2026-12-13T11:00:00Z",
-     "size": 921338,
-     "sha": "cd28101d8afecb42d7a7fd472b581d8aeb80c32a",
-     "source": "dati/pdf/ingresso/2026-12-11-richmondfed-eb26-40-gas-prices-refinery-bottlenecks-geopolitics.pdf",
-     "name_orig": "2026-12-11-richmondfed-eb26-40-gas-prices-refinery-bottlenecks-geopolitics.pdf",
+     "size": 1229295,
+     "sha": "5cd453e33082b3b42d7e080fa67342967291ae43",
+     "source": "dati/pdf/ingresso/U.S. Private Credit Vehicles Institutional Structure and Aggregate Balance Sheets.pdf",
+     "name_orig": "U.S. Private Credit Vehicles Institutional Structure and Aggregate Balance Sheets.pdf",
      "credit": "Federal Reserve"
     },
     {
@@ -1998,6 +1844,160 @@
      "sha": "46d717d5c3b6b85a514692ebedef8ec8bd9046c9",
      "source": "dati/pdf/elaborati/Liberty Street Economics As Corporate Bond Markets Grow, Is Bank Lending Shrinking.pdf",
      "name_orig": "Liberty Street Economics As Corporate Bond Markets Grow, Is Bank Lending Shrinking.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "Beige Book: GLP-1s Affecting Demand for Poultry, Alcohol - Federal Reserve Bank of Atlanta",
+     "path": "assets/fed/2026-10-14-atlantafed-beige-book-glp-1s-demand-poultry-alcohol.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": "",
+     "pubdate": "2026-10-20",
+     "date": "2026-10-20T10:00:00Z",
+     "size": 5428338,
+     "sha": "97b779159171a837b1dad13157af402636f2cf6e",
+     "source": "dati/pdf/elaborati/2026-10-14-atlantafed-beige-book-glp-1s-demand-poultry-alcohol.pdf",
+     "name_orig": "2026-10-14-atlantafed-beige-book-glp-1s-demand-poultry-alcohol.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "Does Improved Jobs Growth Signal a Labor Market Turnaround? It's Complicated. - Federal Reserve Bank of Atlanta",
+     "path": "assets/fed/2026-10-15-atlantafed-is-us-labor-market-turning-around-its-complicated.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": "",
+     "pubdate": "2026-10-20",
+     "date": "2026-10-20T10:00:00Z",
+     "size": 7087849,
+     "sha": "6a97105082558162a624706cefd68262f6ffbbf3",
+     "source": "dati/pdf/elaborati/2026-10-15-atlantafed-is-us-labor-market-turning-around-its-complicated.pdf",
+     "name_orig": "2026-10-15-atlantafed-is-us-labor-market-turning-around-its-complicated.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "Not Your Grandpa's Farm: High Tech Boosts Output, Stewards Resources - Federal Reserve Bank of Atlanta",
+     "path": "assets/fed/2026-10-15-atlantafed-not-your-grandpas-farm-high-tech-boosts-output.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": "",
+     "pubdate": "2026-10-20",
+     "date": "2026-10-20T10:00:00Z",
+     "size": 16989495,
+     "sha": "82a7eec9fc4fa37c033fde5202c0a4d3b94de5a5",
+     "source": "dati/pdf/elaborati/2026-10-15-atlantafed-not-your-grandpas-farm-high-tech-boosts-output.pdf",
+     "name_orig": "2026-10-15-atlantafed-not-your-grandpas-farm-high-tech-boosts-output.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "The Wisdom of the Crowd? Firm Expectations, Disagreement, and Real GDP Forecast Accuracy",
+     "path": "assets/fed/2026-10-15-atlantafed-wp2026-17-wisdom-of-the-crowd-gdp-forecast-accuracy.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": "Brent Meyer, Emil Mihaylov, Michael A. Navarrete, and Daniel Weitz",
+     "pubdate": "2026-10-20",
+     "date": "2026-10-20T10:00:00Z",
+     "size": 1706825,
+     "sha": "0f57bb2ab8b9845962c88e14a84752e9d2ff4d6b",
+     "source": "dati/pdf/elaborati/2026-10-15-atlantafed-wp2026-17-wisdom-of-the-crowd-gdp-forecast-accuracy.pdf",
+     "name_orig": "2026-10-15-atlantafed-wp2026-17-wisdom-of-the-crowd-gdp-forecast-accuracy.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "The Affordability Paradox: Why Cheaper Homes are Harder to Finance",
+     "path": "assets/fed/2026-10-07-stlouisfed-affordability-paradox-cheaper-homes-harder-to-finance.pdf",
+     "url": "https://www.stlouisfed.org/on-the-economy/2026/oct/affordability-paradox-why-cheaper-homes-are-harder-to-finance",
+     "fonte": "FED St. Louis - On the Economy",
+     "authors": "",
+     "pubdate": "2026-10-07",
+     "date": "2026-10-08T10:00:00Z",
+     "size": 363420,
+     "sha": "1447bea7187b9f186c5cf567bc4881e03f00fd36",
+     "source": "dati/pdf/elaborati/2026-10-07-stlouisfed-affordability-paradox-cheaper-homes-harder-to-finance.pdf",
+     "name_orig": "2026-10-07-stlouisfed-affordability-paradox-cheaper-homes-harder-to-finance.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "Rising Labor Market Anxiety and Declining Quits - Federal Reserve Bank of Atlanta",
+     "path": "assets/fed/2026-10-06-atlantafed-macroblog-labor-market-anxiety-declining-quits.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": "",
+     "pubdate": "2026-10-07",
+     "date": "2026-10-07T10:00:00Z",
+     "size": 782397,
+     "sha": "8981e4b20aaadec4bfb25a42dfc90fa46e23afdc",
+     "source": "dati/pdf/elaborati/2026-10-06-atlantafed-macroblog-labor-market-anxiety-declining-quits.pdf",
+     "name_orig": "2026-10-06-atlantafed-macroblog-labor-market-anxiety-declining-quits.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "Productivity the key to raising living standards - Dallasfed.org",
+     "path": "assets/fed/2026-10-06-dallasfed-productivity-key-raising-living-standards.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": "",
+     "pubdate": "2026-10-07",
+     "date": "2026-10-07T10:00:00Z",
+     "size": 486760,
+     "sha": "96d6d00106e0a99f1def7afd20dc9456377820df",
+     "source": "dati/pdf/elaborati/2026-10-06-dallasfed-productivity-key-raising-living-standards.pdf",
+     "name_orig": "2026-10-06-dallasfed-productivity-key-raising-living-standards.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "Tariffs increased in 2025; why did U.S. imports grow? - Dallasfed.org",
+     "path": "assets/fed/2026-10-06-dallasfed-tariffs-increased-2025-why-us-imports-grew.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": "",
+     "pubdate": "2026-10-07",
+     "date": "2026-10-07T10:00:00Z",
+     "size": 407025,
+     "sha": "014e2b08725b1a9ffb35bf79e4f9fd8f8705b511",
+     "source": "dati/pdf/elaborati/2026-10-06-dallasfed-tariffs-increased-2025-why-us-imports-grew.pdf",
+     "name_orig": "2026-10-06-dallasfed-tariffs-increased-2025-why-us-imports-grew.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "Speech by Vice Chair for Supervision Bowman on modernizing regulation and supervision",
+     "path": "assets/fed/2026-10-06-fed-bowman-modernizing-regulatory-supervisory-landscape.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": "Federal Reserve Board",
+     "pubdate": "2026-10-07",
+     "date": "2026-10-07T10:00:00Z",
+     "size": 166516,
+     "sha": "8aec6d75a784e88afaef563fb5010aa356621798",
+     "source": "dati/pdf/elaborati/2026-10-06-fed-bowman-modernizing-regulatory-supervisory-landscape.pdf",
+     "name_orig": "2026-10-06-fed-bowman-modernizing-regulatory-supervisory-landscape.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "Global Supply Chain Pressure Index (GSCPI) - FEDERAL RESERVE BANK of NEW YORK",
+     "path": "assets/fed/2026-10-06-nyfed-global-supply-chain-pressure-index-september-2026.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": "",
+     "pubdate": "2026-10-07",
+     "date": "2026-10-07T10:00:00Z",
+     "size": 1227676,
+     "sha": "7f404a87131d634b4e89e69c8ecbf2924b7289aa",
+     "source": "dati/pdf/elaborati/2026-10-06-nyfed-global-supply-chain-pressure-index-september-2026.pdf",
+     "name_orig": "2026-10-06-nyfed-global-supply-chain-pressure-index-september-2026.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "How Fast Do Tariffs Pass Through into Consumer Prices? - Liberty Street Economics",
+     "path": "assets/fed/2026-10-06-nyfed-lse-how-fast-tariffs-pass-through-consumer-prices.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": "",
+     "pubdate": "2026-10-07",
+     "date": "2026-10-07T10:00:00Z",
+     "size": 2023367,
+     "sha": "75e80b7fc797ac55dba9d56dbe2863ceb2c1a021",
+     "source": "dati/pdf/elaborati/2026-10-06-nyfed-lse-how-fast-tariffs-pass-through-consumer-prices.pdf",
+     "name_orig": "2026-10-06-nyfed-lse-how-fast-tariffs-pass-through-consumer-prices.pdf",
      "credit": "Federal Reserve"
     }
    ],
@@ -2617,8 +2617,6 @@
  },
  "artifacts_seen": {
   "empty": [
-   14062909279,
-   14074553096,
    14264821807,
    14272650831,
    14280563370,
@@ -2666,7 +2664,7 @@
   ]
  },
  "monitor": {
-  "generato": "2026-12-13T06:09:54.842538+00:00",
+  "generato": "2026-12-13T09:17:14.928737+00:00",
   "workflow": {
    "market-wrap/market-wrap.yml": {
     "nomi": [
@@ -2707,9 +2705,9 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "imf.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-12T19:38:53+00:00",
-    "esito": "nessuna_novita",
-    "slot": "2026-12-12T07:20:00+01:00",
+    "ultima_uscita": "2026-12-13T06:59:36+00:00",
+    "esito": "ok",
+    "slot": "2026-12-13T07:20:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
@@ -2724,18 +2722,17 @@
     "workflow": "gmail-wrap.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-11-25T10:09:43+00:00",
-    "esito": "mancata",
-    "slot": "2026-12-12T22:00:00+01:00",
+    "esito": "attesa",
+    "slot": "2026-12-13T08:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": {
-     "quando": "2026-12-12T19:34:05+00:00",
-     "url": "https://github.com/guado77/gmail-wrap/actions/runs/49016861298",
+     "quando": "2026-12-13T09:04:13+00:00",
+     "url": "https://github.com/guado77/gmail-wrap/actions/runs/49090502006",
      "passo": "Genera e invia il digest"
     },
-    "url": "https://github.com/guado77/gmail-wrap/actions/workflows/gmail-wrap.yml",
-    "forzato": "2026-12-13T06:09:54.842538+00:00"
+    "url": "https://github.com/guado77/gmail-wrap/actions/workflows/gmail-wrap.yml"
    },
    "chat-wrap/chat-wrap.yml": {
     "nomi": [
@@ -2744,9 +2741,9 @@
     "repo": "chat-wrap",
     "workflow": "chat-wrap.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-05T00:58:49+00:00",
-    "esito": "mancata",
-    "slot": "2026-12-12T20:00:00+01:00",
+    "ultima_uscita": "2026-12-13T07:25:58+00:00",
+    "esito": "ok",
+    "slot": "2026-12-13T08:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -2761,8 +2758,8 @@
     "workflow": "fed_wrap_quotidiano.yaml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-12T19:35:05+00:00",
-    "esito": "nessuna_novita",
-    "slot": "2026-12-12T08:00:00+01:00",
+    "esito": "attesa",
+    "slot": "2026-12-13T08:00:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
@@ -2777,8 +2774,8 @@
     "workflow": "bis_wrap_quotidiano.yaml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-12T19:35:03+00:00",
-    "esito": "nessuna_novita",
-    "slot": "2026-12-12T08:30:00+01:00",
+    "esito": "attesa",
+    "slot": "2026-12-13T08:30:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
@@ -2793,15 +2790,15 @@
     "repo": "tvol-wrap",
     "workflow": "tvol.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-12T19:34:22+00:00",
+    "ultima_uscita": "2026-12-13T07:00:51+00:00",
     "esito": "ritardo",
     "slot": "2026-12-12T18:30:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": {
-     "quando": "2026-12-12T19:38:57+00:00",
-     "url": "https://github.com/guado77/tvol-wrap/actions/runs/49016869225",
+     "quando": "2026-12-13T07:05:37+00:00",
+     "url": "https://github.com/guado77/tvol-wrap/actions/runs/49079503975",
      "passo": "aggiorna lo storico"
     },
     "url": "https://github.com/guado77/tvol-wrap/actions/workflows/tvol.yml"
@@ -2820,12 +2817,11 @@
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": {
-     "quando": "2026-12-12T19:34:39+00:00",
-     "url": "https://github.com/guado77/oil-wrap/actions/runs/49016871555",
+     "quando": "2026-12-13T06:11:22+00:00",
+     "url": "https://github.com/guado77/oil-wrap/actions/runs/49075297859",
      "passo": "Genera e invia"
     },
-    "url": "https://github.com/guado77/oil-wrap/actions/workflows/oil-wrap.yml",
-    "forzato": "2026-12-13T06:09:54.842538+00:00"
+    "url": "https://github.com/guado77/oil-wrap/actions/workflows/oil-wrap.yml"
    },
    "pun-wrap/pun-wrap.yml": {
     "nomi": [
@@ -2874,15 +2870,14 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "zh.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-12T19:35:29+00:00",
+    "ultima_uscita": "2026-12-13T06:12:03+00:00",
     "esito": "mancata",
     "slot": "2026-12-12T23:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/zh.yml",
-    "forzato": "2026-12-13T06:09:54.842538+00:00"
+    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/zh.yml"
    },
    "imf-spglobal-wrap_/spg.yml": {
     "nomi": [
@@ -2898,13 +2893,12 @@
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": {
-     "quando": "2026-12-12T19:35:07+00:00",
-     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/runs/49016877232",
+     "quando": "2026-12-13T06:11:51+00:00",
+     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/runs/49075301674",
      "passo": "Genera e invia"
     },
     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/spg.yml",
-    "causa": "crediti_api",
-    "forzato": "2026-12-13T06:09:54.842538+00:00"
+    "causa": "crediti_api"
    },
    "ice-evening-wrap/wrap.yml": {
     "nomi": [
@@ -2929,7 +2923,7 @@
     "repo": "bloomberg-wrap",
     "workflow": "bloomberg-wrap.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-12T19:36:44+00:00",
+    "ultima_uscita": "2026-12-13T06:13:13+00:00",
     "esito": "nessuna_novita",
     "slot": "2026-12-12T22:15:00+01:00",
     "condizionale": true,
@@ -2940,8 +2934,7 @@
      "url": "https://github.com/guado77/bloomberg-wrap/actions/runs/42744552244",
      "passo": "Run actions/checkout@v4"
     },
-    "url": "https://github.com/guado77/bloomberg-wrap/actions/workflows/bloomberg-wrap.yml",
-    "forzato": "2026-12-13T06:09:54.842538+00:00"
+    "url": "https://github.com/guado77/bloomberg-wrap/actions/workflows/bloomberg-wrap.yml"
    },
    "imf-spglobal-wrap_/ecb.yml": {
     "nomi": [
@@ -2950,7 +2943,7 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "ecb.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-12T19:34:47+00:00",
+    "ultima_uscita": "2026-12-13T08:28:31+00:00",
     "esito": "ok",
     "slot": "2026-12-12T21:07:00+01:00",
     "condizionale": true,
@@ -2970,7 +2963,7 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "ep.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-12T19:34:41+00:00",
+    "ultima_uscita": "2026-12-13T08:53:09+00:00",
     "esito": "nessuna_novita",
     "slot": "2026-12-12T21:37:00+01:00",
     "condizionale": true,
@@ -2981,8 +2974,7 @@
      "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/runs/47468657275",
      "passo": "Genera e invia"
     },
-    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/ep.yml",
-    "forzato": "2026-12-13T06:09:54.842538+00:00"
+    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/ep.yml"
    },
    "imf-spglobal-wrap_/estat.yml": {
     "nomi": [
@@ -3011,7 +3003,7 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "pc.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-03T07:04:11+00:00",
+    "ultima_uscita": "2026-12-13T08:10:11+00:00",
     "esito": "nessuna_novita",
     "slot": "2026-12-12T20:37:00+01:00",
     "condizionale": true,
@@ -3022,9 +3014,7 @@
      "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/runs/49016886755",
      "passo": "Genera e invia"
     },
-    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/pc.yml",
-    "causa": "crediti_api",
-    "forzato": "2026-12-13T06:09:54.842538+00:00"
+    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/pc.yml"
    },
    "imf-spglobal-wrap_/istat.yml": {
     "nomi": [
@@ -3033,7 +3023,7 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "istat.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-03T07:04:07+00:00",
+    "ultima_uscita": "2026-12-13T06:11:30+00:00",
     "esito": null,
     "slot": null,
     "condizionale": true,
@@ -3044,9 +3034,7 @@
      "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/runs/49016888658",
      "passo": "Genera e invia"
     },
-    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/istat.yml",
-    "causa": "crediti_api",
-    "forzato": "2026-12-13T06:09:54.842538+00:00"
+    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/istat.yml"
    },
    "macro-wrap-bot/macro_wrap.yaml": {
     "nomi": [
@@ -3055,15 +3043,14 @@
     "repo": "macro-wrap-bot",
     "workflow": "macro_wrap.yaml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-12T19:34:26+00:00",
+    "ultima_uscita": "2026-12-13T06:11:08+00:00",
     "esito": "nessuna_novita",
     "slot": "2026-12-12T21:45:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/macro-wrap-bot/actions/workflows/macro_wrap.yaml",
-    "forzato": "2026-12-13T06:09:54.842538+00:00"
+    "url": "https://github.com/guado77/macro-wrap-bot/actions/workflows/macro_wrap.yaml"
    },
    "imf-spglobal-wrap_/analysis-corner.yml": {
     "nomi": [
@@ -3143,12 +3130,11 @@
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": {
-     "quando": "2026-12-12T19:35:53+00:00",
-     "url": "https://github.com/guado77/fi-wrap/actions/runs/49016902369",
+     "quando": "2026-12-13T06:11:44+00:00",
+     "url": "https://github.com/guado77/fi-wrap/actions/runs/49075312794",
      "passo": "Genera e pubblica"
     },
-    "url": "https://github.com/guado77/fi-wrap/actions/workflows/fi-wrap.yml",
-    "forzato": "2026-12-13T06:09:54.842538+00:00"
+    "url": "https://github.com/guado77/fi-wrap/actions/workflows/fi-wrap.yml"
    },
    "macro-wrap-bot/macro_wrap_settimanale.yaml": {
     "nomi": [
@@ -3164,12 +3150,11 @@
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": {
-     "quando": "2026-12-12T19:41:26+00:00",
-     "url": "https://github.com/guado77/macro-wrap-bot/actions/runs/49016904190",
+     "quando": "2026-12-13T06:17:17+00:00",
+     "url": "https://github.com/guado77/macro-wrap-bot/actions/runs/49075314437",
      "passo": "Genera e invia (settimanale)"
     },
-    "url": "https://github.com/guado77/macro-wrap-bot/actions/workflows/macro_wrap_settimanale.yaml",
-    "forzato": "2026-12-13T06:09:54.842538+00:00"
+    "url": "https://github.com/guado77/macro-wrap-bot/actions/workflows/macro_wrap_settimanale.yaml"
    },
    "FED-Wrap/fed_wrap_settimanale.yaml": {
     "nomi": [
@@ -3179,19 +3164,18 @@
     "workflow": "fed_wrap_settimanale.yaml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-11-25T10:35:47+00:00",
-    "esito": null,
-    "slot": null,
+    "esito": "attesa",
+    "slot": "2026-12-13T09:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": {
-     "quando": "2026-12-12T19:35:46+00:00",
-     "url": "https://github.com/guado77/FED-Wrap/actions/runs/49016906184",
+     "quando": "2026-12-13T06:12:15+00:00",
+     "url": "https://github.com/guado77/FED-Wrap/actions/runs/49075316298",
      "passo": "Genera e invia"
     },
     "url": "https://github.com/guado77/FED-Wrap/actions/workflows/fed_wrap_settimanale.yaml",
-    "causa": "crediti_api",
-    "forzato": "2026-12-13T06:09:54.842538+00:00"
+    "causa": "crediti_api"
    },
    "Bis-Wrap/bis_wrap_settimanale.yaml": {
     "nomi": [
@@ -3207,13 +3191,12 @@
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": {
-     "quando": "2026-12-12T19:36:26+00:00",
-     "url": "https://github.com/guado77/Bis-Wrap/actions/runs/49016908099",
+     "quando": "2026-12-13T06:12:56+00:00",
+     "url": "https://github.com/guado77/Bis-Wrap/actions/runs/49075318050",
      "passo": "Genera e invia"
     },
     "url": "https://github.com/guado77/Bis-Wrap/actions/workflows/bis_wrap_settimanale.yaml",
-    "causa": "crediti_api",
-    "forzato": "2026-12-13T06:09:54.842538+00:00"
+    "causa": "crediti_api"
    },
    "wrap-monitor/consumi.yml": {
     "nomi": [
@@ -3265,8 +3248,7 @@
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/dts.yml",
-    "forzato": "2026-12-13T06:09:54.842538+00:00"
+    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/dts.yml"
    },
    "imf-spglobal-wrap_/cbo.yml": {
     "nomi": [
@@ -3370,28 +3352,11 @@
    "wrap": [
     "BIS Wrap settimanale",
     "Fed Wrap settimanale",
-    "Istat Wrap",
-    "Press corner Wrap",
     "S&P Global Wrap (News Corner)"
    ],
-   "dal": "2026-12-12T19:35:00+00:00"
+   "dal": "2026-12-13T06:11:51+00:00"
   },
-  "forzati": [
-   "Bis-Wrap/bis_wrap_settimanale.yaml",
-   "FED-Wrap/fed_wrap_settimanale.yaml",
-   "bloomberg-wrap/bloomberg-wrap.yml",
-   "fi-wrap/fi-wrap.yml",
-   "gmail-wrap/gmail-wrap.yml",
-   "imf-spglobal-wrap_/dts.yml",
-   "imf-spglobal-wrap_/ep.yml",
-   "imf-spglobal-wrap_/istat.yml",
-   "imf-spglobal-wrap_/pc.yml",
-   "imf-spglobal-wrap_/spg.yml",
-   "imf-spglobal-wrap_/zh.yml",
-   "macro-wrap-bot/macro_wrap.yaml",
-   "macro-wrap-bot/macro_wrap_settimanale.yaml",
-   "oil-wrap/oil-wrap.yml"
-  ]
+  "forzati": []
  },
  "edizione": {
   "nome": "mattina",
