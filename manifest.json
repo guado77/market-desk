@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T09:25:12Z",
+ "generated_at": "2026-12-14T21:22:52Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -12,6 +12,17 @@
    "credit": null,
    "files": [
     {
+     "name": "wrap_morning_20261214_1042.png",
+     "name_orig": "wrap_morning_20261214_1042.png",
+     "path": "assets/market-wrap/wrap_morning_20261214_1042.png",
+     "type": "png",
+     "date": "2026-12-14T09:43:28Z",
+     "size": 250164,
+     "sha": "20af0439899c330464c175161db4ae28d063749b",
+     "source": "artifact:market-wrap-morning/wrap_morning_20261214_1042.png",
+     "artifact": 16737245292
+    },
+    {
      "name": "wrap_evening_20261212_2034.png",
      "name_orig": "wrap_evening_20261212_2034.png",
      "path": "assets/market-wrap/wrap_evening_20261212_2034.png",
@@ -21,6 +32,17 @@
      "sha": "df501ea980d4a0dc8fff744a94e6ff25d25d2b89",
      "source": "artifact:market-wrap-evening/wrap_evening_20261212_2034.png",
      "artifact": 16634712832
+    },
+    {
+     "name": "market-wrap-2026-12-14-1042.pdf",
+     "name_orig": "market-wrap-2026-12-14-1042.pdf",
+     "path": "assets/market-wrap/market-wrap-2026-12-14-1042.pdf",
+     "type": "pdf",
+     "date": "2026-12-14T09:43:28Z",
+     "size": 1037150,
+     "sha": "c1a028ff25e0593ec954efc24e150a31fa0793db",
+     "source": "artifact:market-wrap-morning/market-wrap-2026-12-14-1042.pdf",
+     "artifact": 16737245292
     },
     {
      "name": "market-wrap-2026-12-12-2034.pdf",
@@ -37,8 +59,8 @@
    "papers": [],
    "headlines": [],
    "error": null,
-   "hero": "assets/market-wrap/wrap_evening_20261212_2034.png",
-   "updated": "2026-12-12T19:35:41Z"
+   "hero": "assets/market-wrap/wrap_morning_20261214_1042.png",
+   "updated": "2026-12-14T09:43:28Z"
   },
   {
    "id": "headline-wrap",
@@ -946,6 +968,70 @@
    "papers": [],
    "headlines": [
     {
+     "title": "ECB Endorses De Cos to Take Over From Lagarde as President",
+     "date": "2026-12-14T20:06:59Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/ECB_Endorses_De_Cos_to_Take_Over_From_Lagarde_as_President_-_Bloomberg.pdf",
+     "search": "https://www.bloomberg.com/search?query=ECB%20Endorses%20De%20Cos%20to%20Take%20Over%20From%20Lagarde%20as%20President"
+    },
+    {
+     "title": "Finland's Stubb Says Putin, Zelenskyy Must Meet for War to End",
+     "date": "2026-12-14T20:06:59Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Finland_s_Stubb_Says_Putin_Zelenskyy_Must_Meet_for_War_to_End_-_Bloomberg.pdf",
+     "search": "https://www.bloomberg.com/search?query=Finland%27s%20Stubb%20Says%20Putin%2C%20Zelenskyy%20Must%20Meet%20for%20War%20to%20End"
+    },
+    {
+     "title": "Indian Inflation, Record Trade Deficit Keep RBI Under Pressure",
+     "date": "2026-12-14T20:06:59Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Indian_Inflation_Record_Trade_Deficit_Keep_RBI_Under_Pressure_-_Bloomberg.pdf",
+     "search": "https://www.bloomberg.com/search?query=Indian%20Inflation%2C%20Record%20Trade%20Deficit%20Keep%20RBI%20Under%20Pressure"
+    },
+    {
+     "title": "Nvidia's Huang Plans to Attend Dinner With Trump at G20 Summit",
+     "date": "2026-12-14T20:06:59Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Nvidia_s_Huang_Plans_to_Attend_Dinner_With_Trump_at_G20_Summit_-_Bloomberg.pdf",
+     "search": "https://www.bloomberg.com/search?query=Nvidia%27s%20Huang%20Plans%20to%20Attend%20Dinner%20With%20Trump%20at%20G20%20Summit"
+    },
+    {
+     "title": "Putin's Defense of War on Ukraine Sparks Heated Pushback at G20",
+     "date": "2026-12-14T20:06:59Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Putin_s_Defense_of_War_on_Ukraine_Sparks_Heated_Pushback_at_G20_-_Bloomberg.pdf",
+     "search": "https://www.bloomberg.com/search?query=Putin%27s%20Defense%20of%20War%20on%20Ukraine%20Sparks%20Heated%20Pushback%20at%20G20"
+    },
+    {
+     "title": "Saudis Tell OPEC That Crude Production Retreated 12% Last Month",
+     "date": "2026-12-14T20:06:59Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Saudis_Tell_OPEC_That_Crude_Production_Retreated_12_Last_Month_-_Bloomberg.pdf",
+     "search": "https://www.bloomberg.com/search?query=Saudis%20Tell%20OPEC%20That%20Crude%20Production%20Retreated%2012%25%20Last%20Month"
+    },
+    {
+     "title": "Trump Says US Hopes for Deal to Send Oil to China for Refining",
+     "date": "2026-12-14T20:06:59Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Trump_Says_US_Hopes_for_Deal_to_Send_Oil_to_China_for_Refining_-_Bloomberg.pdf",
+     "search": "https://www.bloomberg.com/search?query=Trump%20Says%20US%20Hopes%20for%20Deal%20to%20Send%20Oil%20to%20China%20for%20Refining"
+    },
+    {
+     "title": "Venezuela Oil Production Hits a Multi-Year High, Rodríguez Says",
+     "date": "2026-12-14T20:06:59Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Venezuela_Oil_Production_Hits_a_Multi-Year_High_Rodriguez_Says_-_Bloomberg.pdf",
+     "search": "https://www.bloomberg.com/search?query=Venezuela%20Oil%20Production%20Hits%20a%20Multi-Year%20High%2C%20Rodr%C3%ADguez%20Says"
+    },
+    {
      "title": "Fed’s Kashkari Says Officials Will Work to Bring Down Inflation",
      "date": "2026-12-13T20:11:39Z",
      "url": null,
@@ -1040,75 +1126,11 @@
      "credit": "Bloomberg",
      "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Senate_Passes_Bill_to_Avert_Shutdown_Delaying_Fight_on_Iran_War_-_Bloomberg.pdf",
      "search": "https://www.bloomberg.com/search?query=Senate%20Passes%20Bill%20to%20Avert%20Shutdown%2C%20Delaying%20Fight%20on%20Iran%20War"
-    },
-    {
-     "title": "Trump Bets Blockade Will Make Iran Buckle But Allies Skeptical",
-     "date": "2026-12-12T20:10:33Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Trump_Bets_Blockade_Will_Make_Iran_Buckle_But_Allies_Skeptical_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=Trump%20Bets%20Blockade%20Will%20Make%20Iran%20Buckle%20But%20Allies%20Skeptical"
-    },
-    {
-     "title": "Trump and Xi to Dine After G20 as US Officials Downplay Tension",
-     "date": "2026-12-12T20:10:33Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Trump_and_Xi_to_Dine_After_G20_as_US_Officials_Downplay_Tension_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=Trump%20and%20Xi%20to%20Dine%20After%20G20%20as%20US%20Officials%20Downplay%20Tension"
-    },
-    {
-     "title": "US to Open Texas Port for Mexican Cattle Despite Screwworm Cases",
-     "date": "2026-12-12T20:10:33Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/US_to_Open_Texas_Port_for_Mexican_Cattle_Despite_Screwworm_Cases_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=US%20to%20Open%20Texas%20Port%20for%20Mexican%20Cattle%20Despite%20Screwworm%20Cases"
-    },
-    {
-     "title": "Ireland Floats Plan to Bridge EU Divide on Carbon Market Reform",
-     "date": "2026-11-29T20:09:37Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Ireland_Floats_Plan_to_Bridge_EU_Divide_on_Carbon_Market_Reform_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=Ireland%20Floats%20Plan%20to%20Bridge%20EU%20Divide%20on%20Carbon%20Market%20Reform"
-    },
-    {
-     "title": "OPEC+ Delays Decisions on Output, Capacity at Key Meeting",
-     "date": "2026-11-29T20:09:37Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/OPEC_Delays_Decisions_on_Output_Capacity_at_Key_Meeting_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=OPEC%2B%20Delays%20Decisions%20on%20Output%2C%20Capacity%20at%20Key%20Meeting"
-    },
-    {
-     "title": "OPEC+ Extends Output Capacity Review Into 2027, Delegates Say",
-     "date": "2026-11-29T20:09:37Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/OPEC_Extends_Output_Capacity_Review_Into_2027_Delegates_Say_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=OPEC%2B%20Extends%20Output%20Capacity%20Review%20Into%202027%2C%20Delegates%20Say"
-    },
-    {
-     "title": "Satellites Show Saudi Oil Loadings in Gulf Pick Up After Lull",
-     "date": "2026-11-29T20:09:37Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Satellites_Show_Saudi_Oil_Loadings_in_Gulf_Pick_Up_After_Lull_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=Satellites%20Show%20Saudi%20Oil%20Loadings%20in%20Gulf%20Pick%20Up%20After%20Lull"
-    },
-    {
-     "title": "Xi’s Politburo Purge in China Is More Than Political",
-     "date": "2026-11-29T20:09:37Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Xis_Politburo_Purge_in_China_Is_More_Than_Political_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=Xi%E2%80%99s%20Politburo%20Purge%20in%20China%20Is%20More%20Than%20Political"
     }
    ],
    "error": null,
    "hero": null,
-   "updated": "2026-12-13T20:11:39Z"
+   "updated": "2026-12-14T20:06:59Z"
   },
   {
    "id": "spg",
@@ -1120,6 +1142,13 @@
    "files": [],
    "papers": [],
    "headlines": [
+    {
+     "title": "Indias power and renewables market Electricity demand rises on monsoon deficit",
+     "date": "2026-12-14T12:35:45Z",
+     "url": null,
+     "credit": "S&P Global",
+     "private": "https://github.com/guado77/market-desk-private/blob/main/spg/Indias_power_and_renewables_market_Electricity_demand_rises_on_monsoon_deficit.pdf"
+    },
     {
      "title": "Pension Risk Transfer The Industrialization of Asset Origination",
      "date": "2026-12-03T13:31:02Z",
@@ -1252,18 +1281,11 @@
      "url": null,
      "credit": "S&P Global",
      "private": "https://github.com/guado77/market-desk-private/blob/main/spg/Global_Economic_Outlook_October_2026.pdf"
-    },
-    {
-     "title": "Global PMI signals solid factory output growth in October but price growth accelerates amid shortages",
-     "date": "2026-11-25T11:00:00Z",
-     "url": null,
-     "credit": "S&P Global",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/spg/Global_PMI_signals_solid_factory_output_growth_in_October_but_price_growth_accelerates_amid_shortages.pdf"
     }
    ],
    "error": null,
    "hero": null,
-   "updated": "2026-12-03T13:31:02Z"
+   "updated": "2026-12-14T12:35:45Z"
   },
   {
    "id": "analysis-corner",
@@ -2056,6 +2078,104 @@
      "credit": "BIS"
     },
     {
+     "title": "speech bdf beau closing remarks quantum transition",
+     "path": "assets/bis/2026-12-11-speech-bdf-beau-closing-remarks-quantum-transition.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-11T11:00:00Z",
+     "size": 75890,
+     "sha": "6a7e95cb3e43e54c1e6a702f9814b684dfae6ad2",
+     "source": "dati/pdf/ingresso/2026-12-11-speech-bdf-beau-closing-remarks-quantum-transition.pdf",
+     "name_orig": "2026-12-11-speech-bdf-beau-closing-remarks-quantum-transition.pdf",
+     "credit": "BIS"
+    },
+    {
+     "title": "speech bdf beau innovation payments and finance",
+     "path": "assets/bis/2026-12-11-speech-bdf-beau-innovation-payments-and-finance.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-11T11:00:00Z",
+     "size": 81296,
+     "sha": "44acbf0eb57fd8720d4284066bbca95e65b82057",
+     "source": "dati/pdf/ingresso/2026-12-11-speech-bdf-beau-innovation-payments-and-finance.pdf",
+     "name_orig": "2026-12-11-speech-bdf-beau-innovation-payments-and-finance.pdf",
+     "credit": "BIS"
+    },
+    {
+     "title": "speech boa sejko launch ipsa albania instant payments system",
+     "path": "assets/bis/2026-12-11-speech-boa-sejko-launch-ipsa-albania-instant-payments-system.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-11T11:00:00Z",
+     "size": 76927,
+     "sha": "0a7bff1108ca0cfe0cc50864ab8515d6df243969",
+     "source": "dati/pdf/ingresso/2026-12-11-speech-boa-sejko-launch-ipsa-albania-instant-payments-system.pdf",
+     "name_orig": "2026-12-11-speech-boa-sejko-launch-ipsa-albania-instant-payments-system.pdf",
+     "credit": "BIS"
+    },
+    {
+     "title": "speech ecb vujcic ai opportunity euro area and ecb annex",
+     "path": "assets/bis/2026-12-11-speech-ecb-vujcic-ai-opportunity-euro-area-and-ecb-annex.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-11T11:00:00Z",
+     "size": 395327,
+     "sha": "aab23287bbb3ed461e26decf1729ad54129d512d",
+     "source": "dati/pdf/ingresso/2026-12-11-speech-ecb-vujcic-ai-opportunity-euro-area-and-ecb-annex.pdf",
+     "name_orig": "2026-12-11-speech-ecb-vujcic-ai-opportunity-euro-area-and-ecb-annex.pdf",
+     "credit": "BIS"
+    },
+    {
+     "title": "speech ecb vujcic ai opportunity euro area and ecb",
+     "path": "assets/bis/2026-12-11-speech-ecb-vujcic-ai-opportunity-euro-area-and-ecb.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-11T11:00:00Z",
+     "size": 165992,
+     "sha": "600c0a8f9f9c133060b9c9f833834ea996e30d3c",
+     "source": "dati/pdf/ingresso/2026-12-11-speech-ecb-vujcic-ai-opportunity-euro-area-and-ecb.pdf",
+     "name_orig": "2026-12-11-speech-ecb-vujcic-ai-opportunity-euro-area-and-ecb.pdf",
+     "credit": "BIS"
+    },
+    {
+     "title": "bcbs consultation targeted review principles sound liquidity risk management and supervision",
+     "path": "assets/bis/2026-12-08-bcbs-consultation-targeted-review-principles-sound-liquidity-risk-management-and-supervision.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-08T11:00:00Z",
+     "size": 497750,
+     "sha": "4e4f76229597d52be107c20252afb0d13cd7c781",
+     "source": "dati/pdf/ingresso/2026-12-08-bcbs-consultation-targeted-review-principles-sound-liquidity-risk-management-and-supervision.pdf",
+     "name_orig": "2026-12-08-bcbs-consultation-targeted-review-principles-sound-liquidity-risk-management-and-supervision.pdf",
+     "credit": "BIS"
+    },
+    {
+     "title": "bcbs press release targeted review principles sound liquidity risk management and supervision",
+     "path": "assets/bis/2026-12-08-bcbs-press-release-targeted-review-principles-sound-liquidity-risk-management-and-supervision.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-08T11:00:00Z",
+     "size": 50888,
+     "sha": "b9278b8c29af86addbd3d74d372f280b8fb1041e",
+     "source": "dati/pdf/ingresso/2026-12-08-bcbs-press-release-targeted-review-principles-sound-liquidity-risk-management-and-supervision.pdf",
+     "name_orig": "2026-12-08-bcbs-press-release-targeted-review-principles-sound-liquidity-risk-management-and-supervision.pdf",
+     "credit": "BIS"
+    },
+    {
      "title": "Economic activity, prices, and monetary policy in Japan",
      "path": "assets/bis/2026-11-19-speech-boj-asada-economic-activity-prices-monetary-policy-japan.pdf",
      "url": "https://www.bis.org/speeches/20260916-economic-activity-prices-and-monetary-policy-japan",
@@ -2207,104 +2327,6 @@
      "sha": "2df02cc0e13595f8a8433aa860f479e2efdf1fc9",
      "source": "dati/pdf/elaborati/2026-10-19-speech-hkma-yue-opening-remarks-beyond-cycle-chinese-economy.pdf",
      "name_orig": "2026-10-19-speech-hkma-yue-opening-remarks-beyond-cycle-chinese-economy.pdf",
-     "credit": "BIS"
-    },
-    {
-     "title": "Building trusted foundations for digital finance | Bank for International Settlements",
-     "path": "assets/bis/2026-10-19-speech-mas-chia-building-trusted-foundations-digital-finance.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-20",
-     "date": "2026-10-20T10:00:00Z",
-     "size": 457384,
-     "sha": "7c413ea5eff2923b0d989142569b92bbe5bc20fb",
-     "source": "dati/pdf/elaborati/2026-10-19-speech-mas-chia-building-trusted-foundations-digital-finance.pdf",
-     "name_orig": "2026-10-19-speech-mas-chia-building-trusted-foundations-digital-finance.pdf",
-     "credit": "BIS"
-    },
-    {
-     "title": "Are stablecoins and bank deposits substitutes?",
-     "path": "assets/bis/2026-10-13-wp1382-stablecoins-bank-deposits-substitutes.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "Rashad Ahmed and Inaki Aldasoro",
-     "pubdate": "2026-10-19",
-     "date": "2026-10-19T10:00:00Z",
-     "size": 371187,
-     "sha": "740c4010a37f058d994d22ff8e27727c6c4fc91a",
-     "source": "dati/pdf/elaborati/2026-10-13-wp1382-stablecoins-bank-deposits-substitutes.pdf",
-     "name_orig": "2026-10-13-wp1382-stablecoins-bank-deposits-substitutes.pdf",
-     "credit": "BIS"
-    },
-    {
-     "title": "Money and the architecture of trust",
-     "path": "assets/bis/2026-10-14-paper-175-money-architecture-trust.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "I�aki Aldasoro",
-     "pubdate": "2026-10-19",
-     "date": "2026-10-19T10:00:00Z",
-     "size": 837337,
-     "sha": "c61a356402853edb0bea4052b0488ef422d67e6a",
-     "source": "dati/pdf/elaborati/2026-10-14-paper-175-money-architecture-trust.pdf",
-     "name_orig": "2026-10-14-paper-175-money-architecture-trust.pdf",
-     "credit": "BIS"
-    },
-    {
-     "title": "Offshore forwards and exchange rate transmission in emerging markets",
-     "path": "assets/bis/2026-10-16-wp1383-offshore-forwards-exchange-rate-transmission-emerging-markets.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "Gerardo Ferrara, Andreas Schrimpf, Ganesh Viswanath-Natraj and Zijie Wang",
-     "pubdate": "2026-10-19",
-     "date": "2026-10-19T10:00:00Z",
-     "size": 1114266,
-     "sha": "9fb005743be05ccd53fcbecb1642b60eabfaf790",
-     "source": "dati/pdf/elaborati/2026-10-16-wp1383-offshore-forwards-exchange-rate-transmission-emerging-markets.pdf",
-     "name_orig": "2026-10-16-wp1383-offshore-forwards-exchange-rate-transmission-emerging-markets.pdf",
-     "credit": "BIS"
-    },
-    {
-     "title": "Basel Committee finalises measures to address window-dressing in the G-SIB framework and consults on G-SIB methodology review | Bank for International Settlements",
-     "path": "assets/bis/Basel_Committee_finalises_measures_to_address_window-dressing_in_the_G-SIB_framework_and_consults_on_G-SIB_met_xafhp2iapff.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-19",
-     "date": "2026-10-19T10:00:00Z",
-     "size": 345510,
-     "sha": "40f7603f76d074a8b1d3f000951cd4f1da6567b4",
-     "source": "dati/pdf/elaborati/Basel Committee finalises measures to address window-dressing in the G-SIB framework and consults on G-SIB met (xafhp2iapff).pdf",
-     "name_orig": "Basel Committee finalises measures to address window-dressing in the G-SIB framework and consults on G-SIB met (xafhp2iapff).pdf",
-     "credit": "BIS"
-    },
-    {
-     "title": "Cross-border payments as a necessity for Africa's resilience and economic transformation | Bank for International Settlements",
-     "path": "assets/bis/Cross-border_payments_as_a_necessity_for_Africa_s_resilience_and_economic_transformation.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-19",
-     "date": "2026-10-19T10:00:00Z",
-     "size": 473128,
-     "sha": "fbe82fd07034593aa5251ae649c24716f45c553d",
-     "source": "dati/pdf/elaborati/Cross-border payments as a necessity for Africa's resilience and economic transformation.pdf",
-     "name_orig": "Cross-border payments as a necessity for Africa's resilience and economic transformation.pdf",
-     "credit": "BIS"
-    },
-    {
-     "title": "Global standard-setting bodies publish final report on guidance for FMIs on general business risks and general business losses | Bank for International Settlements",
-     "path": "assets/bis/Global_standard-setting_bodies_publish_final_report_on_guidance_for_FMIs_on_general_business_risks_and_general_business_losses.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-19",
-     "date": "2026-10-19T10:00:00Z",
-     "size": 365404,
-     "sha": "86b4703494c9726d9236a284a73089835e215d00",
-     "source": "dati/pdf/elaborati/Global standard-setting bodies publish final report on guidance for FMIs on general business risks and general business losses.pdf",
-     "name_orig": "Global standard-setting bodies publish final report on guidance for FMIs on general business risks and general business losses.pdf",
      "credit": "BIS"
     }
    ],
@@ -3365,9 +3387,9 @@
   ]
  },
  "edizione": {
-  "nome": "sera",
-  "giorno": "2026-12-13",
-  "quando": "2026-12-14T07:33:19Z",
+  "nome": "mattina",
+  "giorno": "2026-12-14",
+  "quando": "2026-12-14T21:22:52Z",
   "aggiornati": 22,
   "mancanti": 6,
   "completa": false
