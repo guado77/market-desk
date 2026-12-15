@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T07:32:21Z",
+ "generated_at": "2026-12-15T21:07:15Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -163,6 +163,17 @@
    "credit": null,
    "files": [
     {
+     "name": "card-2026-12-15-1526Z.png",
+     "name_orig": "card-2026-12-15-1526Z.png",
+     "path": "assets/desk/card-2026-12-15-1526Z.png",
+     "type": "png",
+     "date": "2026-12-15T15:26:00Z",
+     "size": 139037,
+     "sha": "6ec782105ab8e4073bc4e4e080f386274b7537a9",
+     "source": "out/card-2026-12-15-1526Z.png",
+     "artifact": null
+    },
+    {
      "name": "card-2026-12-15-0604Z.png",
      "name_orig": "card-2026-12-15-0604Z.png",
      "path": "assets/desk/card-2026-12-15-0604Z.png",
@@ -207,25 +218,13 @@
      "source": "out/card-2026-12-04-1039Z.png",
      "artifact": null,
      "vecchio": true
-    },
-    {
-     "name": "card-2026-12-03-2059Z.png",
-     "name_orig": "card-2026-12-03-2059Z.png",
-     "path": "assets/desk/card-2026-12-03-2059Z.png",
-     "type": "png",
-     "date": "2026-12-03T20:59:00Z",
-     "size": 138217,
-     "sha": "03bb897a8bac9d2febb8ae189c96952b2e88f326",
-     "source": "out/card-2026-12-03-2059Z.png",
-     "artifact": null,
-     "vecchio": true
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
-   "hero": "assets/desk/card-2026-12-15-0604Z.png",
-   "updated": "2026-12-15T06:04:00Z"
+   "hero": "assets/desk/card-2026-12-15-1526Z.png",
+   "updated": "2026-12-15T15:26:00Z"
   },
   {
    "id": "tvol-wrap",
@@ -544,55 +543,55 @@
    "credit": null,
    "files": [
     {
-     "name": "market_wrap_analisi.png",
-     "name_orig": "market_wrap_analisi.png",
-     "path": "assets/pun-wrap/market_wrap_analisi.png",
+     "name": "market_wrap_fondamentali.png",
+     "name_orig": "market_wrap_fondamentali.png",
+     "path": "assets/pun-wrap/market_wrap_fondamentali.png",
      "type": "png",
-     "date": "2026-12-15T04:01:42Z",
-     "size": 706798,
-     "sha": "5c5856c37c62d84a19195df4ebd71e5b839d4a92",
-     "source": "artifact:pun-wrap-immagini/market_wrap_analisi.png",
-     "artifact": 16840804053
+     "date": "2026-12-15T15:43:35Z",
+     "size": 81488,
+     "sha": "9bf05c61dc954716b2edbc24ac700cd23b549886",
+     "source": "artifact:pun-wrap-immagini/market_wrap_fondamentali.png",
+     "artifact": 16897449386
     },
     {
      "name": "market_wrap_bolletta.png",
      "name_orig": "market_wrap_bolletta.png",
      "path": "assets/pun-wrap/market_wrap_bolletta.png",
      "type": "png",
-     "date": "2026-12-15T04:01:42Z",
-     "size": 159863,
-     "sha": "1c14c8fc0d249c0135f3d64a123e05371524af6e",
+     "date": "2026-12-15T15:43:35Z",
+     "size": 160142,
+     "sha": "dc1d4c17a32dc4223afd9ef14994827444700dbc",
      "source": "artifact:pun-wrap-immagini/market_wrap_bolletta.png",
-     "artifact": 16840804053
+     "artifact": 16897449386
+    },
+    {
+     "name": "market_wrap_analisi.png",
+     "name_orig": "market_wrap_analisi.png",
+     "path": "assets/pun-wrap/market_wrap_analisi.png",
+     "type": "png",
+     "date": "2026-12-15T15:43:35Z",
+     "size": 710132,
+     "sha": "f27f4352ded55c99589d076823c9f2bb4c949b08",
+     "source": "artifact:pun-wrap-immagini/market_wrap_analisi.png",
+     "artifact": 16897449386
     },
     {
      "name": "market_wrap_gme.png",
      "name_orig": "market_wrap_gme.png",
      "path": "assets/pun-wrap/market_wrap_gme.png",
      "type": "png",
-     "date": "2026-12-15T04:01:42Z",
-     "size": 496242,
-     "sha": "bb82cf5d4fbf74b389c4f397e1c076b93e22a3a3",
+     "date": "2026-12-15T15:43:35Z",
+     "size": 522282,
+     "sha": "54c59611abf84f082ee40387d0ce2094b3724727",
      "source": "artifact:pun-wrap-immagini/market_wrap_gme.png",
-     "artifact": 16840804053
-    },
-    {
-     "name": "market_wrap_fondamentali.png",
-     "name_orig": "market_wrap_fondamentali.png",
-     "path": "assets/pun-wrap/market_wrap_fondamentali.png",
-     "type": "png",
-     "date": "2026-12-12T10:53:08Z",
-     "size": 82440,
-     "sha": "e520e9ab55fed78a6cfd9dc141ce1427403916c3",
-     "source": "artifact:pun-wrap-immagini/market_wrap_fondamentali.png",
-     "artifact": 16613390811
+     "artifact": 16897449386
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": "assets/pun-wrap/market_wrap_analisi.png",
-   "updated": "2026-12-15T04:01:42Z"
+   "updated": "2026-12-15T15:43:35Z"
   },
   {
    "id": "pun-diagnosi",
@@ -989,6 +988,86 @@
    "papers": [],
    "headlines": [
     {
+     "title": "AI Boom Turns the US Currency Into ‘Technodollar’ With New Risks",
+     "date": "2026-12-15T13:06:54Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/AI_Boom_Turns_the_US_Currency_Into_Technodollar_With_New_Risks_-_Bloomberg.pdf",
+     "search": "https://www.bloomberg.com/search?query=AI%20Boom%20Turns%20the%20US%20Currency%20Into%20%E2%80%98Technodollar%E2%80%99%20With%20New%20Risks"
+    },
+    {
+     "title": "BP to Reinstate Buybacks When Gearing Falls to Targeted Range",
+     "date": "2026-12-15T13:06:54Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/BP_to_Reinstate_Buybacks_When_Gearing_Falls_to_Targeted_Range_-_Bloomberg.pdf",
+     "search": "https://www.bloomberg.com/search?query=BP%20to%20Reinstate%20Buybacks%20When%20Gearing%20Falls%20to%20Targeted%20Range"
+    },
+    {
+     "title": "German Investor Outlook Hits Lowest Since June as Reforms Stall",
+     "date": "2026-12-15T13:06:54Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/German_Investor_Outlook_Hits_Lowest_Since_June_as_Reforms_Stall_-_Bloomberg.pdf",
+     "search": "https://www.bloomberg.com/search?query=German%20Investor%20Outlook%20Hits%20Lowest%20Since%20June%20as%20Reforms%20Stall"
+    },
+    {
+     "title": "Radiant World Founder Blames Glencore for ‘Unusual’ Document Trail",
+     "date": "2026-12-15T13:06:54Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Radiant_World_Founder_Blames_Glencore_for_Unusual_Document_Trail_-_Bloomberg.pdf",
+     "search": "https://www.bloomberg.com/search?query=Radiant%20World%20Founder%20Blames%20Glencore%20for%20%E2%80%98Unusual%E2%80%99%20Document%20Trail"
+    },
+    {
+     "title": "Russia Resumes Crude Shipments to Syria After Halting in Summer",
+     "date": "2026-12-15T13:06:54Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Russia_Resumes_Crude_Shipments_to_Syria_After_Halting_in_Summer_-_Bloomberg.pdf",
+     "search": "https://www.bloomberg.com/search?query=Russia%20Resumes%20Crude%20Shipments%20to%20Syria%20After%20Halting%20in%20Summer"
+    },
+    {
+     "title": "Spies Across Europe See Russia Wanting Chaos Without Wider War",
+     "date": "2026-12-15T13:06:54Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Spies_Across_Europe_See_Russia_Wanting_Chaos_Without_Wider_War_-_Bloomberg.pdf",
+     "search": "https://www.bloomberg.com/search?query=Spies%20Across%20Europe%20See%20Russia%20Wanting%20Chaos%20Without%20Wider%20War"
+    },
+    {
+     "title": "Tanker Rates on Key Route Hit Three-Month Low Despite Attacks",
+     "date": "2026-12-15T13:06:54Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Tanker_Rates_on_Key_Route_Hit_Three-Month_Low_Despite_Attacks_-_Bloomberg.pdf",
+     "search": "https://www.bloomberg.com/search?query=Tanker%20Rates%20on%20Key%20Route%20Hit%20Three-Month%20Low%20Despite%20Attacks"
+    },
+    {
+     "title": "Tankers Head Back to Oil-Transfer Hubs Near Hormuz Despite Risks",
+     "date": "2026-12-15T13:06:54Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Tankers_Head_Back_to_Oil-Transfer_Hubs_Near_Hormuz_Despite_Risks_-_Bloomberg.pdf",
+     "search": "https://www.bloomberg.com/search?query=Tankers%20Head%20Back%20to%20Oil-Transfer%20Hubs%20Near%20Hormuz%20Despite%20Risks"
+    },
+    {
+     "title": "Top Australian Pension Weighs London FX Desk to Boost Returns",
+     "date": "2026-12-15T13:06:54Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Top_Australian_Pension_Weighs_London_FX_Desk_to_Boost_Returns_-_Bloomberg.pdf",
+     "search": "https://www.bloomberg.com/search?query=Top%20Australian%20Pension%20Weighs%20London%20FX%20Desk%20to%20Boost%20Returns"
+    },
+    {
+     "title": "Trump Wraps Debut G20 Day After Putting China’s Xi in Spotlight",
+     "date": "2026-12-15T13:06:54Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Trump_Wraps_Debut_G20_Day_After_Putting_Chinas_Xi_in_Spotlight_-_Bloomberg.pdf",
+     "search": "https://www.bloomberg.com/search?query=Trump%20Wraps%20Debut%20G20%20Day%20After%20Putting%20China%E2%80%99s%20Xi%20in%20Spotlight"
+    },
+    {
      "title": "ECB Endorses De Cos to Take Over From Lagarde as President",
      "date": "2026-12-14T20:06:59Z",
      "url": null,
@@ -1067,91 +1146,11 @@
      "credit": "Bloomberg",
      "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/US_Wont_Bow_to_China_Threats_Over_Chip_Curbs_Trade_Chief_Says_-_Bloomberg.pdf",
      "search": "https://www.bloomberg.com/search?query=US%20Won%E2%80%99t%20Bow%20to%20China%20Threats%20Over%20Chip%20Curbs%2C%20Trade%20Chief%20Says"
-    },
-    {
-     "title": "ECB, BOE, BOJ Rate Hikes to Complete G-7 Sweep in Finale of 2026",
-     "date": "2026-12-13T13:09:22Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/ECB_BOE_BOJ_Rate_Hikes_to_Complete_G-7_Sweep_in_Finale_of_2026_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=ECB%2C%20BOE%2C%20BOJ%20Rate%20Hikes%20to%20Complete%20G-7%20Sweep%20in%20Finale%20of%202026"
-    },
-    {
-     "title": "Europe’s Turbulent Week in Power Markets Is a Warning for Winter",
-     "date": "2026-12-13T13:09:22Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Europes_Turbulent_Week_in_Power_Markets_Is_a_Warning_for_Winter_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=Europe%E2%80%99s%20Turbulent%20Week%20in%20Power%20Markets%20Is%20a%20Warning%20for%20Winter"
-    },
-    {
-     "title": "Ukraine’s European Allies See NATO Entry as Best Security Option",
-     "date": "2026-12-13T13:09:22Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Ukraines_European_Allies_See_NATO_Entry_as_Best_Security_Option_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=Ukraine%E2%80%99s%20European%20Allies%20See%20NATO%20Entry%20as%20Best%20Security%20Option"
-    },
-    {
-     "title": "Belgian Prime Minister Bart de Wever Set to Resign, Media Report",
-     "date": "2026-12-12T20:10:33Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Belgian_Prime_Minister_Bart_de_Wever_Set_to_Resign_Media_Report_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=Belgian%20Prime%20Minister%20Bart%20de%20Wever%20Set%20to%20Resign%2C%20Media%20Report"
-    },
-    {
-     "title": "EU Member States Have Failed to Reach Agreement on Carbon Reform",
-     "date": "2026-12-12T20:10:33Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/EU_Member_States_Have_Failed_to_Reach_Agreement_on_Carbon_Reform_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=EU%20Member%20States%20Have%20Failed%20to%20Reach%20Agreement%20on%20Carbon%20Reform"
-    },
-    {
-     "title": "Fed Raises Rates, Signals Additional Tightening in 2027",
-     "date": "2026-12-12T20:10:33Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Fed_Raises_Rates_Signals_Additional_Tightening_in_2027_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=Fed%20Raises%20Rates%2C%20Signals%20Additional%20Tightening%20in%202027"
-    },
-    {
-     "title": "German Lawmakers Approve Renewable Bill After Last-Minute Tweaks",
-     "date": "2026-12-12T20:10:33Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/German_Lawmakers_Approve_Renewable_Bill_After_Last-Minute_Tweaks_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=German%20Lawmakers%20Approve%20Renewable%20Bill%20After%20Last-Minute%20Tweaks"
-    },
-    {
-     "title": "Lula Puts Xi, Canada and Mexico on Agenda at Trump's G20",
-     "date": "2026-12-12T20:10:33Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Lula_Puts_Xi_Canada_and_Mexico_on_Agenda_at_Trump_s_G20_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=Lula%20Puts%20Xi%2C%20Canada%20and%20Mexico%20on%20Agenda%20at%20Trump%27s%20G20"
-    },
-    {
-     "title": "NYC Real Estate Dynasty Loses Luxury Towers to Lender as Refinancing Costs Climb",
-     "date": "2026-12-12T20:10:33Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/NYC_Real_Estate_Dynasty_Loses_Luxury_Towers_to_Lender_as_Refinancing_Costs_Climb_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=NYC%20Real%20Estate%20Dynasty%20Loses%20Luxury%20Towers%20to%20Lender%20as%20Refinancing%20Costs%20Climb"
-    },
-    {
-     "title": "Senate Passes Bill to Avert Shutdown, Delaying Fight on Iran War",
-     "date": "2026-12-12T20:10:33Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Senate_Passes_Bill_to_Avert_Shutdown_Delaying_Fight_on_Iran_War_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=Senate%20Passes%20Bill%20to%20Avert%20Shutdown%2C%20Delaying%20Fight%20on%20Iran%20War"
     }
    ],
    "error": null,
    "hero": null,
-   "updated": "2026-12-14T20:06:59Z"
+   "updated": "2026-12-15T13:06:54Z"
   },
   {
    "id": "spg",
@@ -1163,6 +1162,27 @@
    "files": [],
    "papers": [],
    "headlines": [
+    {
+     "title": "Broadcast TV political ad revenue hits record highs through Q3 2026",
+     "date": "2026-12-15T12:32:53Z",
+     "url": null,
+     "credit": "S&P Global",
+     "private": "https://github.com/guado77/market-desk-private/blob/main/spg/Broadcast_TV_political_ad_revenue_hits_record_highs_through_Q3_2026.pdf"
+    },
+    {
+     "title": "Global PMI signals weakest inflation since February, but seller pricing power keeps price elevated",
+     "date": "2026-12-15T12:32:53Z",
+     "url": null,
+     "credit": "S&P Global",
+     "private": "https://github.com/guado77/market-desk-private/blob/main/spg/Global_PMI_signals_weakest_inflation_since_February_but_seller_pricing_power_keeps_price_elevated.pdf"
+    },
+    {
+     "title": "Nan Ya Plastics earnings to surge in 2026 on AI-driven electronics demand",
+     "date": "2026-12-15T12:32:53Z",
+     "url": null,
+     "credit": "S&P Global",
+     "private": "https://github.com/guado77/market-desk-private/blob/main/spg/Nan_Ya_Plastics_earnings_to_surge_in_2026_on_AI-driven_electronics_demand.pdf"
+    },
     {
      "title": "Indias power and renewables market Electricity demand rises on monsoon deficit",
      "date": "2026-12-14T12:35:45Z",
@@ -1281,32 +1301,11 @@
      "url": null,
      "credit": "S&P Global",
      "private": "https://github.com/guado77/market-desk-private/blob/main/spg/FiberConnect_APAC_2026_Fiber_and_AI_intertwined_powering_next-gen_connectivity.pdf"
-    },
-    {
-     "title": "FutureNet Asia 2026 Can AI unlock the next wave of telco value",
-     "date": "2026-11-25T11:00:00Z",
-     "url": null,
-     "credit": "S&P Global",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/spg/FutureNet_Asia_2026_Can_AI_unlock_the_next_wave_of_telco_value.pdf"
-    },
-    {
-     "title": "FutureNet Asia 2026 From AI experimentation to autonomous network operations",
-     "date": "2026-11-25T11:00:00Z",
-     "url": null,
-     "credit": "S&P Global",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/spg/FutureNet_Asia_2026_From_AI_experimentation_to_autonomous_network_operations.pdf"
-    },
-    {
-     "title": "Global Economic Outlook October 2026",
-     "date": "2026-11-25T11:00:00Z",
-     "url": null,
-     "credit": "S&P Global",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/spg/Global_Economic_Outlook_October_2026.pdf"
     }
    ],
    "error": null,
    "hero": null,
-   "updated": "2026-12-14T12:35:45Z"
+   "updated": "2026-12-15T12:32:53Z"
   },
   {
    "id": "analysis-corner",
@@ -1321,11 +1320,11 @@
      "name_orig": "serale-2026-12-14.pdf",
      "path": "assets/analysis-corner/serale-2026-12-14.pdf",
      "type": "pdf",
-     "date": "2026-12-15T06:05:04Z",
+     "date": "2026-12-15T15:58:32Z",
      "size": 276089,
      "sha": "f71f85ef1be1cc1dd5d4214686963953275613bd",
      "source": "artifact:analysis-corner/serale/serale-2026-12-14.pdf",
-     "artifact": 16849891404
+     "artifact": 16901456183
     },
     {
      "name": "serale-2026-12-13.pdf",
@@ -1336,7 +1335,7 @@
      "size": 270496,
      "sha": "1182bc608f3d23a8231f6bd023b056c1a2f23291",
      "source": "artifact:analysis-corner/serale/serale-2026-12-13.pdf",
-     "artifact": 16849891404
+     "artifact": 16901456183
     },
     {
      "name": "serale-2026-12-12.pdf",
@@ -1347,14 +1346,14 @@
      "size": 270378,
      "sha": "3756ada82152949d651b779192f89e942ed9d07c",
      "source": "artifact:analysis-corner/serale/serale-2026-12-12.pdf",
-     "artifact": 16849891404
+     "artifact": 16901456183
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-15T06:05:04Z"
+   "updated": "2026-12-15T15:58:32Z"
   },
   {
    "id": "cbo",
@@ -1467,11 +1466,11 @@
      "name_orig": "serale-2026-12-14.pdf",
      "path": "assets/ecb/serale-2026-12-14.pdf",
      "type": "pdf",
-     "date": "2026-12-15T06:05:14Z",
+     "date": "2026-12-15T14:57:45Z",
      "size": 276089,
      "sha": "f71f85ef1be1cc1dd5d4214686963953275613bd",
      "source": "artifact:ecb-wrap/serale/serale-2026-12-14.pdf",
-     "artifact": 16849457079
+     "artifact": 16894691690
     },
     {
      "name": "serale-2026-12-13.pdf",
@@ -1489,18 +1488,18 @@
      "name_orig": "serale-2026-12-12.pdf",
      "path": "assets/ecb/serale-2026-12-12.pdf",
      "type": "pdf",
-     "date": "2026-12-13T08:28:33Z",
+     "date": "2026-12-12T11:00:00Z",
      "size": 270378,
      "sha": "3756ada82152949d651b779192f89e942ed9d07c",
      "source": "artifact:ecb-wrap/serale/serale-2026-12-12.pdf",
-     "artifact": 16664049236
+     "artifact": 16894691690
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-15T06:05:14Z"
+   "updated": "2026-12-15T14:57:45Z"
   },
   {
    "id": "ep-think-tank",
@@ -1515,11 +1514,11 @@
      "name_orig": "serale-2026-12-14.pdf",
      "path": "assets/ep-think-tank/serale-2026-12-14.pdf",
      "type": "pdf",
-     "date": "2026-12-15T06:05:07Z",
+     "date": "2026-12-15T15:06:02Z",
      "size": 276089,
      "sha": "f71f85ef1be1cc1dd5d4214686963953275613bd",
      "source": "artifact:ep-wrap/serale/serale-2026-12-14.pdf",
-     "artifact": 16849891419
+     "artifact": 16894792910
     },
     {
      "name": "serale-2026-12-13.pdf",
@@ -1537,18 +1536,18 @@
      "name_orig": "serale-2026-12-12.pdf",
      "path": "assets/ep-think-tank/serale-2026-12-12.pdf",
      "type": "pdf",
-     "date": "2026-12-13T08:53:12Z",
+     "date": "2026-12-12T11:00:00Z",
      "size": 270378,
      "sha": "3756ada82152949d651b779192f89e942ed9d07c",
      "source": "artifact:ep-wrap/serale/serale-2026-12-12.pdf",
-     "artifact": 16665229447
+     "artifact": 16894792910
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-15T06:05:07Z"
+   "updated": "2026-12-15T15:06:02Z"
   },
   {
    "id": "eurostat",
@@ -1563,11 +1562,11 @@
      "name_orig": "serale-2026-12-14.pdf",
      "path": "assets/eurostat/serale-2026-12-14.pdf",
      "type": "pdf",
-     "date": "2026-12-15T06:05:03Z",
+     "date": "2026-12-15T14:39:38Z",
      "size": 276089,
      "sha": "f71f85ef1be1cc1dd5d4214686963953275613bd",
      "source": "artifact:estat-wrap/serale/serale-2026-12-14.pdf",
-     "artifact": 16850145713
+     "artifact": 16890594603
     },
     {
      "name": "serale-2026-12-13.pdf",
@@ -1578,7 +1577,7 @@
      "size": 270496,
      "sha": "1182bc608f3d23a8231f6bd023b056c1a2f23291",
      "source": "artifact:estat-wrap/serale/serale-2026-12-13.pdf",
-     "artifact": 16850145713
+     "artifact": 16890594603
     },
     {
      "name": "serale-2026-12-12.pdf",
@@ -1589,14 +1588,14 @@
      "size": 270378,
      "sha": "3756ada82152949d651b779192f89e942ed9d07c",
      "source": "artifact:estat-wrap/serale/serale-2026-12-12.pdf",
-     "artifact": 16850145713
+     "artifact": 16890594603
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-15T06:05:03Z"
+   "updated": "2026-12-15T14:39:38Z"
   },
   {
    "id": "istat",
@@ -1611,11 +1610,11 @@
      "name_orig": "serale-2026-12-14.pdf",
      "path": "assets/istat/serale-2026-12-14.pdf",
      "type": "pdf",
-     "date": "2026-12-15T06:05:06Z",
+     "date": "2026-12-15T09:24:16Z",
      "size": 276089,
      "sha": "f71f85ef1be1cc1dd5d4214686963953275613bd",
      "source": "artifact:istat-wrap/serale/serale-2026-12-14.pdf",
-     "artifact": 16848263802
+     "artifact": 16861959061
     },
     {
      "name": "serale-2026-12-13.pdf",
@@ -1626,7 +1625,7 @@
      "size": 270496,
      "sha": "1182bc608f3d23a8231f6bd023b056c1a2f23291",
      "source": "artifact:istat-wrap/serale/serale-2026-12-13.pdf",
-     "artifact": 16848263802
+     "artifact": 16861959061
     },
     {
      "name": "serale-2026-12-12.pdf",
@@ -1644,7 +1643,7 @@
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-15T06:05:06Z"
+   "updated": "2026-12-15T09:24:16Z"
   },
   {
    "id": "press-corner",
@@ -1659,11 +1658,11 @@
      "name_orig": "serale-2026-12-14.pdf",
      "path": "assets/press-corner/serale-2026-12-14.pdf",
      "type": "pdf",
-     "date": "2026-12-15T06:05:07Z",
+     "date": "2026-12-15T14:48:59Z",
      "size": 276089,
      "sha": "f71f85ef1be1cc1dd5d4214686963953275613bd",
      "source": "artifact:pc-wrap/serale/serale-2026-12-14.pdf",
-     "artifact": 16849781882
+     "artifact": 16894510822
     },
     {
      "name": "serale-2026-12-13.pdf",
@@ -1681,18 +1680,18 @@
      "name_orig": "serale-2026-12-12.pdf",
      "path": "assets/press-corner/serale-2026-12-12.pdf",
      "type": "pdf",
-     "date": "2026-12-13T08:10:12Z",
+     "date": "2026-12-12T11:00:00Z",
      "size": 270378,
      "sha": "3756ada82152949d651b779192f89e942ed9d07c",
      "source": "artifact:pc-wrap/serale/serale-2026-12-12.pdf",
-     "artifact": 16664680183
+     "artifact": 16894510822
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-15T06:05:07Z"
+   "updated": "2026-12-15T14:48:59Z"
   },
   {
    "id": "zerohedge",
@@ -1707,11 +1706,11 @@
      "name_orig": "serale-2026-12-14.pdf",
      "path": "assets/zerohedge/serale-2026-12-14.pdf",
      "type": "pdf",
-     "date": "2026-12-15T06:05:02Z",
+     "date": "2026-12-15T16:00:16Z",
      "size": 276089,
      "sha": "f71f85ef1be1cc1dd5d4214686963953275613bd",
      "source": "artifact:zh-wrap/serale/serale-2026-12-14.pdf",
-     "artifact": 16848872295
+     "artifact": 16900837189
     },
     {
      "name": "serale-2026-12-13.pdf",
@@ -1740,7 +1739,7 @@
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-15T06:05:02Z"
+   "updated": "2026-12-15T16:00:16Z"
   },
   {
    "id": "fed",
@@ -2701,15 +2700,26 @@
    16474198743,
    16512672378,
    16589180472,
+   16613390811,
    16634199718,
+   16634284246,
    16635057248,
    16635086736,
    16635416102,
    16659771674,
    16660300321,
    16661278639,
+   16662808231,
+   16663702687,
+   16663859207,
+   16664049236,
+   16664680183,
+   16665229447,
    16707367350,
-   16819815093
+   16819815093,
+   16840804053,
+   16855114157,
+   16871535549
   ]
  },
  "monitor": {
@@ -3432,7 +3442,7 @@
  "edizione": {
   "nome": "mattina",
   "giorno": "2026-12-15",
-  "quando": "2026-12-15T07:32:21Z",
+  "quando": "2026-12-15T21:07:15Z",
   "aggiornati": 12,
   "mancanti": 6,
   "completa": false
