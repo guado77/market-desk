@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T13:57:33Z",
+ "generated_at": "2026-12-16T21:08:00Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1209,14 +1209,14 @@
      "date": "2026-12-16T12:36:28Z",
      "url": null,
      "credit": "S&P Global",
-     "private": null
+     "private": "https://github.com/guado77/market-desk-private/blob/main/spg/The_Trust_Paradox_AI_And_Decentralization_Reinforce_The_Need_For_Trusted_Institutions.pdf"
     },
     {
      "title": "What if power demand from data centers underwhelms",
      "date": "2026-12-16T12:36:28Z",
      "url": null,
      "credit": "S&P Global",
-     "private": null
+     "private": "https://github.com/guado77/market-desk-private/blob/main/spg/What_if_power_demand_from_data_centers_underwhelms.pdf"
     },
     {
      "title": "Broadcast TV political ad revenue hits record highs through Q3 2026",
@@ -1652,11 +1652,11 @@
      "name_orig": "serale-2026-12-15.pdf",
      "path": "assets/istat/serale-2026-12-15.pdf",
      "type": "pdf",
-     "date": "2026-12-16T05:31:08Z",
+     "date": "2026-12-16T20:44:08Z",
      "size": 282590,
      "sha": "241989cf2dd6a6bf84dfe9dccf11c37147d2ba18",
      "source": "artifact:istat-wrap/serale/serale-2026-12-15.pdf",
-     "artifact": 16965957837
+     "artifact": 17046577964
     },
     {
      "name": "serale-2026-12-14.pdf",
@@ -1678,14 +1678,14 @@
      "size": 270496,
      "sha": "1182bc608f3d23a8231f6bd023b056c1a2f23291",
      "source": "artifact:istat-wrap/serale/serale-2026-12-13.pdf",
-     "artifact": 16965957837
+     "artifact": 17046577964
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-16T05:31:08Z"
+   "updated": "2026-12-16T20:44:08Z"
   },
   {
    "id": "press-corner",
@@ -2701,8 +2701,6 @@
  },
  "artifacts_seen": {
   "empty": [
-   14264821807,
-   14272650831,
    14280563370,
    14362997303,
    14363578882,
@@ -2750,8 +2748,10 @@
    16635057248,
    16635086736,
    16635151438,
+   16635205921,
    16635416102,
    16659771674,
+   16660160707,
    16660300321,
    16660425119,
    16661278639,
@@ -2773,13 +2773,16 @@
    16733317183,
    16819815093,
    16840804053,
+   16848263802,
    16855114157,
    16871535549,
    16897449386,
    16950483537,
    16957422639,
    16965165239,
-   16971460284
+   16971460284,
+   17021415139,
+   17042483136
   ]
  },
  "monitor": {
@@ -3474,8 +3477,8 @@
  "edizione": {
   "nome": "mattina",
   "giorno": "2026-12-16",
-  "quando": "2026-12-16T07:40:28Z",
-  "aggiornati": 15,
+  "quando": "2026-12-16T21:08:00Z",
+  "aggiornati": 22,
   "mancanti": 6,
   "completa": false
  }
