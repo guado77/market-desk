@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T02:21:17Z",
+ "generated_at": "2026-12-17T08:42:04Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1532,11 +1532,11 @@
      "name_orig": "serale-2026-12-16.pdf",
      "path": "assets/ep-think-tank/serale-2026-12-16.pdf",
      "type": "pdf",
-     "date": "2026-12-17T01:36:10Z",
+     "date": "2026-12-17T06:04:01Z",
      "size": 289697,
      "sha": "2db25b7dcd1f9999480cd9a7d4be6d0db2da2a20",
      "source": "artifact:ep-wrap/serale/serale-2026-12-16.pdf",
-     "artifact": 17068124886
+     "artifact": 17085653079
     },
     {
      "name": "serale-2026-12-15.pdf",
@@ -1554,18 +1554,18 @@
      "name_orig": "serale-2026-12-14.pdf",
      "path": "assets/ep-think-tank/serale-2026-12-14.pdf",
      "type": "pdf",
-     "date": "2026-12-15T15:06:02Z",
+     "date": "2026-12-14T11:00:00Z",
      "size": 276089,
      "sha": "f71f85ef1be1cc1dd5d4214686963953275613bd",
      "source": "artifact:ep-wrap/serale/serale-2026-12-14.pdf",
-     "artifact": 16894792910
+     "artifact": 17085653079
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-17T01:36:10Z"
+   "updated": "2026-12-17T06:04:01Z"
   },
   {
    "id": "eurostat",
@@ -1580,11 +1580,11 @@
      "name_orig": "serale-2026-12-16.pdf",
      "path": "assets/eurostat/serale-2026-12-16.pdf",
      "type": "pdf",
-     "date": "2026-12-17T00:53:24Z",
+     "date": "2026-12-17T06:04:00Z",
      "size": 289697,
      "sha": "2db25b7dcd1f9999480cd9a7d4be6d0db2da2a20",
      "source": "artifact:estat-wrap/serale/serale-2026-12-16.pdf",
-     "artifact": 17066921821
+     "artifact": 17085717853
     },
     {
      "name": "serale-2026-12-15.pdf",
@@ -1602,18 +1602,18 @@
      "name_orig": "serale-2026-12-14.pdf",
      "path": "assets/eurostat/serale-2026-12-14.pdf",
      "type": "pdf",
-     "date": "2026-12-15T14:39:38Z",
+     "date": "2026-12-14T11:00:00Z",
      "size": 276089,
      "sha": "f71f85ef1be1cc1dd5d4214686963953275613bd",
      "source": "artifact:estat-wrap/serale/serale-2026-12-14.pdf",
-     "artifact": 16890594603
+     "artifact": 17085717853
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-17T00:53:24Z"
+   "updated": "2026-12-17T06:04:00Z"
   },
   {
    "id": "istat",
@@ -1623,6 +1623,17 @@
    "desc": "Uscite Istat.",
    "credit": null,
    "files": [
+    {
+     "name": "serale-2026-12-16.pdf",
+     "name_orig": "serale-2026-12-16.pdf",
+     "path": "assets/istat/serale-2026-12-16.pdf",
+     "type": "pdf",
+     "date": "2026-12-17T06:04:02Z",
+     "size": 289697,
+     "sha": "2db25b7dcd1f9999480cd9a7d4be6d0db2da2a20",
+     "source": "artifact:istat-wrap/serale/serale-2026-12-16.pdf",
+     "artifact": 17084869323
+    },
     {
      "name": "serale-2026-12-15.pdf",
      "name_orig": "serale-2026-12-15.pdf",
@@ -1644,24 +1655,13 @@
      "sha": "f71f85ef1be1cc1dd5d4214686963953275613bd",
      "source": "artifact:istat-wrap/serale/serale-2026-12-14.pdf",
      "artifact": 16861959061
-    },
-    {
-     "name": "serale-2026-12-13.pdf",
-     "name_orig": "serale-2026-12-13.pdf",
-     "path": "assets/istat/serale-2026-12-13.pdf",
-     "type": "pdf",
-     "date": "2026-12-13T11:00:00Z",
-     "size": 270496,
-     "sha": "1182bc608f3d23a8231f6bd023b056c1a2f23291",
-     "source": "artifact:istat-wrap/serale/serale-2026-12-13.pdf",
-     "artifact": 17046577964
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-16T20:44:08Z"
+   "updated": "2026-12-17T06:04:02Z"
   },
   {
    "id": "press-corner",
@@ -1676,11 +1676,11 @@
      "name_orig": "serale-2026-12-16.pdf",
      "path": "assets/press-corner/serale-2026-12-16.pdf",
      "type": "pdf",
-     "date": "2026-12-17T01:02:02Z",
+     "date": "2026-12-17T06:04:38Z",
      "size": 289697,
      "sha": "2db25b7dcd1f9999480cd9a7d4be6d0db2da2a20",
      "source": "artifact:pc-wrap/serale/serale-2026-12-16.pdf",
-     "artifact": 17066134392
+     "artifact": 17086086181
     },
     {
      "name": "serale-2026-12-15.pdf",
@@ -1698,18 +1698,18 @@
      "name_orig": "serale-2026-12-14.pdf",
      "path": "assets/press-corner/serale-2026-12-14.pdf",
      "type": "pdf",
-     "date": "2026-12-15T14:48:59Z",
+     "date": "2026-12-14T11:00:00Z",
      "size": 276089,
      "sha": "f71f85ef1be1cc1dd5d4214686963953275613bd",
      "source": "artifact:pc-wrap/serale/serale-2026-12-14.pdf",
-     "artifact": 16894510822
+     "artifact": 17086086181
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-17T01:02:02Z"
+   "updated": "2026-12-17T06:04:38Z"
   },
   {
    "id": "zerohedge",
@@ -1780,6 +1780,20 @@
     }
    ],
    "papers": [
+    {
+     "title": "Liberty Street Economics AI Exposure and the Rise of Labor Market Pessimism",
+     "path": "assets/fed/Liberty_Street_Economics_AI_Exposure_and_the_Rise_of_Labor_Market_Pessimism.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-17T07:12:01Z",
+     "size": 1593425,
+     "sha": "8d1bd9d2da4de5b497d88334b7da8d758e9a92d9",
+     "source": "dati/pdf/ingresso/Liberty Street Economics AI Exposure and the Rise of Labor Market Pessimism.pdf",
+     "name_orig": "Liberty Street Economics AI Exposure and the Rise of Labor Market Pessimism.pdf",
+     "credit": "Federal Reserve"
+    },
     {
      "title": "atlantafed partners update nashville rental affordability mismatch",
      "path": "assets/fed/2026-12-14-atlantafed-partners-update-nashville-rental-affordability-mismatch.pdf",
@@ -2045,26 +2059,12 @@
      "source": "dati/pdf/ingresso/Liberty Street Economics When Flood Insurance Prices Reflect Risk, Who Stays Covered.pdf",
      "name_orig": "Liberty Street Economics When Flood Insurance Prices Reflect Risk, Who Stays Covered.pdf",
      "credit": "Federal Reserve"
-    },
-    {
-     "title": "Liberty Street Economics A Novel Way to Recover the Equity Term Structure",
-     "path": "assets/fed/Liberty_Street_Economics_A_Novel_Way_to_Recover_the_Equity_Term_Structure.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": null,
-     "date": "2026-12-16T06:43:02Z",
-     "size": 870276,
-     "sha": "b17a40e1eb0011c5f30dbce034a98705467da228",
-     "source": "dati/pdf/ingresso/Liberty Street Economics A Novel Way to Recover the Equity Term Structure.pdf",
-     "name_orig": "Liberty Street Economics A Novel Way to Recover the Equity Term Structure.pdf",
-     "credit": "Federal Reserve"
     }
    ],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-16T11:00:00Z"
+   "updated": "2026-12-17T07:12:01Z"
   },
   {
    "id": "bis",
@@ -2087,6 +2087,62 @@
     }
    ],
    "papers": [
+    {
+     "title": "Opening remarks   16th workshop on exchange rates",
+     "path": "assets/bis/Opening_remarks_-_16th_workshop_on_exchange_rates.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-17T07:13:56Z",
+     "size": 75972,
+     "sha": "19532ba37db6542fea9d23c72cea374a25f14e66",
+     "source": "dati/pdf/ingresso/Opening remarks - 16th workshop on exchange rates.pdf",
+     "name_orig": "Opening remarks - 16th workshop on exchange rates.pdf",
+     "credit": "BIS"
+    },
+    {
+     "title": "Strengthening investor confidence   foreign exchange reform and Papua New Guinea's Response to FATF grey listing",
+     "path": "assets/bis/Strengthening_investor_confidence_-_foreign_exchange_reform_and_Papua_New_Guinea_s_Response_to_FATF_grey-listing.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-17T07:13:48Z",
+     "size": 82620,
+     "sha": "9bb4c336e5a8df386e1aa9e4908297c3f114bd81",
+     "source": "dati/pdf/ingresso/Strengthening investor confidence - foreign exchange reform and Papua New Guinea's Response to FATF grey-listing.pdf",
+     "name_orig": "Strengthening investor confidence - foreign exchange reform and Papua New Guinea's Response to FATF grey-listing.pdf",
+     "credit": "BIS"
+    },
+    {
+     "title": "Basel Committee finds Hong Kong SAR compliant with the Basel III credit and operational risk weighted asset st (f79pivwibdy)",
+     "path": "assets/bis/Basel_Committee_finds_Hong_Kong_SAR_compliant_with_the_Basel_III_credit_and_operational_risk_weighted_asset_st_f79pivwibdy.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-17T07:13:35Z",
+     "size": 299276,
+     "sha": "08344491fe2b5b4c77556a2e240de569a18c900a",
+     "source": "dati/pdf/ingresso/Basel Committee finds Hong Kong SAR compliant with the Basel III credit and operational risk weighted asset st (f79pivwibdy).pdf",
+     "name_orig": "Basel Committee finds Hong Kong SAR compliant with the Basel III credit and operational risk weighted asset st (f79pivwibdy).pdf",
+     "credit": "BIS"
+    },
+    {
+     "title": "Who is funding the AI build out and who bears the risk (b0jgxq6b5ut)",
+     "path": "assets/bis/Who_is_funding_the_AI_build-out_and_who_bears_the_risk_b0jgxq6b5ut.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-17T07:13:04Z",
+     "size": 944238,
+     "sha": "e827ec635dc3f737d113b7925fe87e24afb7523c",
+     "source": "dati/pdf/ingresso/Who is funding the AI build-out and who bears the risk (b0jgxq6b5ut).pdf",
+     "name_orig": "Who is funding the AI build-out and who bears the risk (b0jgxq6b5ut).pdf",
+     "credit": "BIS"
+    },
     {
      "title": "Monetary Policy Decision",
      "path": "assets/bis/2026-12-15-speech-boc-macklem-monetary-policy-decision.pdf",
@@ -2310,68 +2366,12 @@
      "source": "dati/pdf/ingresso/2026-12-15-speech-sbp-ahmad-keynote-standard-chartered-annual-global-research-briefing.pdf",
      "name_orig": "2026-12-15-speech-sbp-ahmad-keynote-standard-chartered-annual-global-research-briefing.pdf",
      "credit": "BIS"
-    },
-    {
-     "title": "bulletin 143 who funding ai build out and who bears risk",
-     "path": "assets/bis/2026-12-16-bulletin-143-who-funding-ai-build-out-and-who-bears-risk.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": null,
-     "date": "2026-12-16T11:00:00Z",
-     "size": 944238,
-     "sha": "e827ec635dc3f737d113b7925fe87e24afb7523c",
-     "source": "dati/pdf/ingresso/2026-12-16-bulletin-143-who-funding-ai-build-out-and-who-bears-risk.pdf",
-     "name_orig": "2026-12-16-bulletin-143-who-funding-ai-build-out-and-who-bears-risk.pdf",
-     "credit": "BIS"
-    },
-    {
-     "title": "speech bpng genia strengthening investor confidence fx reform fatf grey listing",
-     "path": "assets/bis/2026-12-16-speech-bpng-genia-strengthening-investor-confidence-fx-reform-fatf-grey-listing.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": null,
-     "date": "2026-12-16T11:00:00Z",
-     "size": 82620,
-     "sha": "9bb4c336e5a8df386e1aa9e4908297c3f114bd81",
-     "source": "dati/pdf/ingresso/2026-12-16-speech-bpng-genia-strengthening-investor-confidence-fx-reform-fatf-grey-listing.pdf",
-     "name_orig": "2026-12-16-speech-bpng-genia-strengthening-investor-confidence-fx-reform-fatf-grey-listing.pdf",
-     "credit": "BIS"
-    },
-    {
-     "title": "speech cbe mnisi 2026 financial stability review launch",
-     "path": "assets/bis/2026-12-16-speech-cbe-mnisi-2026-financial-stability-review-launch.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": null,
-     "date": "2026-12-16T11:00:00Z",
-     "size": 88150,
-     "sha": "a978d4535453c5954ac761095f600d1dd38d620e",
-     "source": "dati/pdf/ingresso/2026-12-16-speech-cbe-mnisi-2026-financial-stability-review-launch.pdf",
-     "name_orig": "2026-12-16-speech-cbe-mnisi-2026-financial-stability-review-launch.pdf",
-     "credit": "BIS"
-    },
-    {
-     "title": "speech fed bowman supervision and regulation",
-     "path": "assets/bis/2026-12-16-speech-fed-bowman-supervision-and-regulation.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": null,
-     "date": "2026-12-16T11:00:00Z",
-     "size": 84107,
-     "sha": "cba2c2f71a519d4c1ba64337fb98c930ad6c1ace",
-     "source": "dati/pdf/ingresso/2026-12-16-speech-fed-bowman-supervision-and-regulation.pdf",
-     "name_orig": "2026-12-16-speech-fed-bowman-supervision-and-regulation.pdf",
-     "credit": "BIS"
     }
    ],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-16T11:00:00Z"
+   "updated": "2026-12-17T07:13:56Z"
   },
   {
    "id": "imf",
@@ -2757,11 +2757,15 @@
    16849891419,
    16850145713,
    16855114157,
+   16857441311,
    16871535549,
    16887950545,
    16890514953,
+   16890594603,
    16891221833,
    16894505890,
+   16894510822,
+   16894792910,
    16897449386,
    16897575350,
    16950483537,
@@ -2775,7 +2779,7 @@
   ]
  },
  "monitor": {
-  "generato": "2026-12-17T01:54:43.509817+00:00",
+  "generato": "2026-12-17T06:00:52.259224+00:00",
   "workflow": {
    "market-wrap/market-wrap.yml": {
     "nomi": [
@@ -2784,15 +2788,14 @@
     "repo": "market-wrap",
     "workflow": "market-wrap.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-16T09:39:41+00:00",
-    "esito": "mancata",
-    "slot": "2026-12-16T22:30:00+01:00",
+    "ultima_uscita": "2026-12-17T01:56:49+00:00",
+    "esito": "attesa",
+    "slot": "2026-12-17T06:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/market-wrap/actions/workflows/market-wrap.yml",
-    "rilanciato": "2026-12-17T01:54:43.509817+00:00"
+    "url": "https://github.com/guado77/market-wrap/actions/workflows/market-wrap.yml"
    },
    "basis-trade-wrap/basis.yml": {
     "nomi": [
@@ -2982,7 +2985,7 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "zh.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-17T01:46:18+00:00",
+    "ultima_uscita": "2026-12-17T02:11:02+00:00",
     "esito": "ritardo",
     "slot": "2026-12-16T23:00:00+01:00",
     "condizionale": false,
@@ -3075,7 +3078,7 @@
     "workflow": "ep.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-16T09:19:51+00:00",
-    "esito": "attesa",
+    "esito": "nessuna_novita",
     "slot": "2026-12-16T21:37:00+01:00",
     "condizionale": true,
     "manuale": null,
@@ -3086,7 +3089,8 @@
      "passo": "Genera e invia"
     },
     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/ep.yml",
-    "causa": "crediti_api"
+    "causa": "crediti_api",
+    "forzato": "2026-12-17T06:00:52.259224+00:00"
    },
    "imf-spglobal-wrap_/estat.yml": {
     "nomi": [
@@ -3107,7 +3111,8 @@
      "passo": "Genera e invia"
     },
     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/estat.yml",
-    "causa": "crediti_api"
+    "causa": "crediti_api",
+    "forzato": "2026-12-17T06:00:52.259224+00:00"
    },
    "imf-spglobal-wrap_/pc.yml": {
     "nomi": [
@@ -3128,7 +3133,8 @@
      "passo": "Genera e invia"
     },
     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/pc.yml",
-    "causa": "crediti_api"
+    "causa": "crediti_api",
+    "forzato": "2026-12-17T06:00:52.259224+00:00"
    },
    "imf-spglobal-wrap_/istat.yml": {
     "nomi": [
@@ -3149,7 +3155,8 @@
      "passo": "Genera e invia"
     },
     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/istat.yml",
-    "causa": "crediti_api"
+    "causa": "crediti_api",
+    "forzato": "2026-12-17T06:00:52.259224+00:00"
    },
    "macro-wrap-bot/macro_wrap.yaml": {
     "nomi": [
@@ -3159,13 +3166,14 @@
     "workflow": "macro_wrap.yaml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-16T06:06:24+00:00",
-    "esito": "attesa",
+    "esito": "nessuna_novita",
     "slot": "2026-12-16T21:45:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/macro-wrap-bot/actions/workflows/macro_wrap.yaml"
+    "url": "https://github.com/guado77/macro-wrap-bot/actions/workflows/macro_wrap.yaml",
+    "forzato": "2026-12-17T06:00:52.259224+00:00"
    },
    "imf-spglobal-wrap_/analysis-corner.yml": {
     "nomi": [
@@ -3174,7 +3182,7 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "analysis-corner.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-17T01:44:33+00:00",
+    "ultima_uscita": "2026-12-17T02:07:38+00:00",
     "esito": "ritardo",
     "slot": "2026-12-16T23:00:00+01:00",
     "condizionale": true,
@@ -3361,7 +3369,8 @@
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/dts.yml"
+    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/dts.yml",
+    "forzato": "2026-12-17T06:00:52.259224+00:00"
    },
    "imf-spglobal-wrap_/cbo.yml": {
     "nomi": [
@@ -3370,7 +3379,7 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "cbo.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-17T00:59:01+00:00",
+    "ultima_uscita": "2026-12-17T02:27:42+00:00",
     "esito": "ritardo",
     "slot": "2026-12-16T21:20:00+01:00",
     "condizionale": true,
@@ -3470,7 +3479,14 @@
    ],
    "dal": "2026-12-16T20:44:11+00:00"
   },
-  "forzati": []
+  "forzati": [
+   "imf-spglobal-wrap_/dts.yml",
+   "imf-spglobal-wrap_/ep.yml",
+   "imf-spglobal-wrap_/estat.yml",
+   "imf-spglobal-wrap_/istat.yml",
+   "imf-spglobal-wrap_/pc.yml",
+   "macro-wrap-bot/macro_wrap.yaml"
+  ]
  },
  "edizione": {
   "nome": "mattina",
