@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T15:33:02Z",
+ "generated_at": "2026-12-17T19:52:40Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1628,11 +1628,11 @@
      "name_orig": "serale-2026-12-16.pdf",
      "path": "assets/istat/serale-2026-12-16.pdf",
      "type": "pdf",
-     "date": "2026-12-17T06:04:02Z",
+     "date": "2026-12-17T17:36:29Z",
      "size": 289697,
      "sha": "2db25b7dcd1f9999480cd9a7d4be6d0db2da2a20",
      "source": "artifact:istat-wrap/serale/serale-2026-12-16.pdf",
-     "artifact": 17084869323
+     "artifact": 17146180235
     },
     {
      "name": "serale-2026-12-15.pdf",
@@ -1650,18 +1650,18 @@
      "name_orig": "serale-2026-12-14.pdf",
      "path": "assets/istat/serale-2026-12-14.pdf",
      "type": "pdf",
-     "date": "2026-12-15T09:24:16Z",
+     "date": "2026-12-14T11:00:00Z",
      "size": 276089,
      "sha": "f71f85ef1be1cc1dd5d4214686963953275613bd",
      "source": "artifact:istat-wrap/serale/serale-2026-12-14.pdf",
-     "artifact": 16861959061
+     "artifact": 17146180235
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-17T06:04:02Z"
+   "updated": "2026-12-17T17:36:29Z"
   },
   {
    "id": "press-corner",
@@ -1724,11 +1724,11 @@
      "name_orig": "serale-2026-12-16.pdf",
      "path": "assets/zerohedge/serale-2026-12-16.pdf",
      "type": "pdf",
-     "date": "2026-12-17T02:11:04Z",
+     "date": "2026-12-17T17:53:55Z",
      "size": 289697,
      "sha": "2db25b7dcd1f9999480cd9a7d4be6d0db2da2a20",
      "source": "artifact:zh-wrap/serale/serale-2026-12-16.pdf",
-     "artifact": 17071757986
+     "artifact": 17146422348
     },
     {
      "name": "serale-2026-12-15.pdf",
@@ -1757,7 +1757,7 @@
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-17T02:11:04Z"
+   "updated": "2026-12-17T17:53:55Z"
   },
   {
    "id": "fed",
@@ -2677,7 +2677,6 @@
  },
  "artifacts_seen": {
   "empty": [
-   14362997303,
    14363578882,
    14374221359,
    14461932726,
@@ -2750,6 +2749,7 @@
    16819815093,
    16840804053,
    16848263802,
+   16848872295,
    16849128257,
    16849457079,
    16849781882,
@@ -2758,6 +2758,7 @@
    16850145713,
    16855114157,
    16857441311,
+   16861959061,
    16871535549,
    16887950545,
    16890514953,
@@ -2768,8 +2769,10 @@
    16894792910,
    16897449386,
    16897575350,
+   16898160634,
    16950483537,
    16957422639,
+   16963594152,
    16965165239,
    16971460284,
    16982246479,
@@ -2778,7 +2781,10 @@
    17053711263,
    17061955104,
    17070056968,
-   17110103688
+   17110103688,
+   17142995129,
+   17150302137,
+   17151592084
   ]
  },
  "monitor": {
