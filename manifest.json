@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:39:35Z",
+ "generated_at": "2026-12-18T19:54:49Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1695,11 +1695,11 @@
      "name_orig": "serale-2026-12-17.pdf",
      "path": "assets/istat/serale-2026-12-17.pdf",
      "type": "pdf",
-     "date": "2026-12-18T06:07:57Z",
+     "date": "2026-12-18T17:18:45Z",
      "size": 293097,
      "sha": "287a710f6240ef3caca021c590c882103fd4139d",
      "source": "artifact:istat-wrap/serale/serale-2026-12-17.pdf",
-     "artifact": 17199024408
+     "artifact": 17249398499
     },
     {
      "name": "serale-2026-12-16.pdf",
@@ -1717,18 +1717,18 @@
      "name_orig": "serale-2026-12-15.pdf",
      "path": "assets/istat/serale-2026-12-15.pdf",
      "type": "pdf",
-     "date": "2026-12-16T20:44:08Z",
+     "date": "2026-12-15T11:00:00Z",
      "size": 282590,
      "sha": "241989cf2dd6a6bf84dfe9dccf11c37147d2ba18",
      "source": "artifact:istat-wrap/serale/serale-2026-12-15.pdf",
-     "artifact": 17046577964
+     "artifact": 17249398499
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-18T06:07:57Z"
+   "updated": "2026-12-18T17:18:45Z"
   },
   {
    "id": "press-corner",
@@ -1791,11 +1791,11 @@
      "name_orig": "serale-2026-12-17.pdf",
      "path": "assets/zerohedge/serale-2026-12-17.pdf",
      "type": "pdf",
-     "date": "2026-12-18T01:21:37Z",
+     "date": "2026-12-18T17:40:46Z",
      "size": 293097,
      "sha": "287a710f6240ef3caca021c590c882103fd4139d",
      "source": "artifact:zh-wrap/serale/serale-2026-12-17.pdf",
-     "artifact": 17183333888
+     "artifact": 17250024746
     },
     {
      "name": "serale-2026-12-16.pdf",
@@ -1817,14 +1817,14 @@
      "size": 282590,
      "sha": "241989cf2dd6a6bf84dfe9dccf11c37147d2ba18",
      "source": "artifact:zh-wrap/serale/serale-2026-12-15.pdf",
-     "artifact": 17183333888
+     "artifact": 17250024746
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-18T01:21:37Z"
+   "updated": "2026-12-18T17:40:46Z"
   },
   {
    "id": "fed",
@@ -2744,7 +2744,6 @@
  },
  "artifacts_seen": {
   "empty": [
-   14461932726,
    14472398367,
    14567340827,
    14578500919,
@@ -2861,9 +2860,13 @@
    17021415139,
    17042362948,
    17042483136,
+   17046577964,
    17053711263,
    17061955104,
    17070056968,
+   17070247298,
+   17071757986,
+   17084869323,
    17110103688,
    17125769083,
    17142995129,
@@ -2871,7 +2874,10 @@
    17151592084,
    17178641722,
    17182310226,
-   17221952624
+   17221952624,
+   17246240770,
+   17252874652,
+   17255181131
   ]
  },
  "monitor": {
