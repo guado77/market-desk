@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T23:13:55Z",
+ "generated_at": "2026-12-18T02:20:00Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -11,6 +11,17 @@
    "desc": "Wrap cross-asset del mattino e della sera.",
    "credit": null,
    "files": [
+    {
+     "name": "wrap_evening_20261218_0046.png",
+     "name_orig": "wrap_evening_20261218_0046.png",
+     "path": "assets/market-wrap/wrap_evening_20261218_0046.png",
+     "type": "png",
+     "date": "2026-12-17T23:48:04Z",
+     "size": 237784,
+     "sha": "73466bd259a35d0870a741ca67d94bde72be43a8",
+     "source": "artifact:market-wrap-evening/wrap_evening_20261218_0046.png",
+     "artifact": 17175789835
+    },
     {
      "name": "wrap_morning_20261217_1535.png",
      "name_orig": "wrap_morning_20261217_1535.png",
@@ -56,15 +67,15 @@
      "artifact": 16945625968
     },
     {
-     "name": "wrap_evening_20261215_0501.png",
-     "name_orig": "wrap_evening_20261215_0501.png",
-     "path": "assets/market-wrap/wrap_evening_20261215_0501.png",
-     "type": "png",
-     "date": "2026-12-15T04:02:12Z",
-     "size": 244376,
-     "sha": "1578679594d3636fdf2f38971e58c40505ee72b4",
-     "source": "artifact:market-wrap-evening/wrap_evening_20261215_0501.png",
-     "artifact": 16840978082
+     "name": "market-wrap-2026-12-18-0046.pdf",
+     "name_orig": "market-wrap-2026-12-18-0046.pdf",
+     "path": "assets/market-wrap/market-wrap-2026-12-18-0046.pdf",
+     "type": "pdf",
+     "date": "2026-12-17T23:48:04Z",
+     "size": 1023540,
+     "sha": "e1a9af9553b8cb8a6355de1dd65249af0a0e81e3",
+     "source": "artifact:market-wrap-evening/market-wrap-2026-12-18-0046.pdf",
+     "artifact": 17175789835
     },
     {
      "name": "market-wrap-2026-12-17-1535.pdf",
@@ -109,24 +120,13 @@
      "sha": "9dc920f4770368c605401daf68af87d276aa7905",
      "source": "artifact:market-wrap-evening/market-wrap-2026-12-16-0057.pdf",
      "artifact": 16945625968
-    },
-    {
-     "name": "market-wrap-2026-12-15-0501.pdf",
-     "name_orig": "market-wrap-2026-12-15-0501.pdf",
-     "path": "assets/market-wrap/market-wrap-2026-12-15-0501.pdf",
-     "type": "pdf",
-     "date": "2026-12-15T04:02:12Z",
-     "size": 1022482,
-     "sha": "df216b93d69265d7529d39cac249c7cc497a3618",
-     "source": "artifact:market-wrap-evening/market-wrap-2026-12-15-0501.pdf",
-     "artifact": 16840978082
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
-   "hero": "assets/market-wrap/wrap_morning_20261217_1535.png",
-   "updated": "2026-12-17T14:36:30Z"
+   "hero": "assets/market-wrap/wrap_evening_20261218_0046.png",
+   "updated": "2026-12-17T23:48:04Z"
   },
   {
    "id": "headline-wrap",
@@ -207,6 +207,17 @@
    "credit": null,
    "files": [
     {
+     "name": "card-2026-12-18-0036Z.png",
+     "name_orig": "card-2026-12-18-0036Z.png",
+     "path": "assets/desk/card-2026-12-18-0036Z.png",
+     "type": "png",
+     "date": "2026-12-18T00:36:00Z",
+     "size": 138981,
+     "sha": "98a41ce7ffbae6ca18afba1e092f6184e68e7743",
+     "source": "out/card-2026-12-18-0036Z.png",
+     "artifact": null
+    },
+    {
      "name": "card-2026-12-17-0147Z.png",
      "name_orig": "card-2026-12-17-0147Z.png",
      "path": "assets/desk/card-2026-12-17-0147Z.png",
@@ -249,24 +260,13 @@
      "sha": "6ec782105ab8e4073bc4e4e080f386274b7537a9",
      "source": "out/card-2026-12-15-1526Z.png",
      "artifact": null
-    },
-    {
-     "name": "card-2026-12-15-0604Z.png",
-     "name_orig": "card-2026-12-15-0604Z.png",
-     "path": "assets/desk/card-2026-12-15-0604Z.png",
-     "type": "png",
-     "date": "2026-12-15T06:04:00Z",
-     "size": 138387,
-     "sha": "78cd63eaca7a7dd4813d48e480f82d32e8f6e619",
-     "source": "out/card-2026-12-15-0604Z.png",
-     "artifact": null
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
-   "hero": "assets/desk/card-2026-12-17-0147Z.png",
-   "updated": "2026-12-17T01:47:00Z"
+   "hero": "assets/desk/card-2026-12-18-0036Z.png",
+   "updated": "2026-12-18T00:36:00Z"
   },
   {
    "id": "tvol-wrap",
@@ -589,22 +589,33 @@
      "name_orig": "market_wrap_analisi.png",
      "path": "assets/pun-wrap/market_wrap_analisi.png",
      "type": "png",
-     "date": "2026-12-17T14:36:11Z",
-     "size": 709107,
-     "sha": "526fbaf9d322472003737655ecfa960f902ab5a3",
+     "date": "2026-12-18T00:06:52Z",
+     "size": 706937,
+     "sha": "bedb64e59fc2927e53f0a2eba2ec4ee02238653d",
      "source": "artifact:pun-wrap-immagini/market_wrap_analisi.png",
-     "artifact": 17125769083
+     "artifact": 17178641722
     },
     {
      "name": "market_wrap_bolletta.png",
      "name_orig": "market_wrap_bolletta.png",
      "path": "assets/pun-wrap/market_wrap_bolletta.png",
      "type": "png",
-     "date": "2026-12-17T14:36:11Z",
-     "size": 160055,
-     "sha": "e5f9a9ea55794db529a3615eaa8d29cfa368b21a",
+     "date": "2026-12-18T00:06:52Z",
+     "size": 159653,
+     "sha": "3bbcb4c34da532ca51d1d1ead83dee6c262e177e",
      "source": "artifact:pun-wrap-immagini/market_wrap_bolletta.png",
-     "artifact": 17125769083
+     "artifact": 17178641722
+    },
+    {
+     "name": "market_wrap_gme.png",
+     "name_orig": "market_wrap_gme.png",
+     "path": "assets/pun-wrap/market_wrap_gme.png",
+     "type": "png",
+     "date": "2026-12-18T00:06:52Z",
+     "size": 492681,
+     "sha": "4fbebd941f667c53a56218e5428d8ccd7d33a48b",
+     "source": "artifact:pun-wrap-immagini/market_wrap_gme.png",
+     "artifact": 17178641722
     },
     {
      "name": "market_wrap_fondamentali.png",
@@ -616,24 +627,13 @@
      "sha": "d2670735a42df76f474016982401a5aa8280f9a9",
      "source": "artifact:pun-wrap-immagini/market_wrap_fondamentali.png",
      "artifact": 17125769083
-    },
-    {
-     "name": "market_wrap_gme.png",
-     "name_orig": "market_wrap_gme.png",
-     "path": "assets/pun-wrap/market_wrap_gme.png",
-     "type": "png",
-     "date": "2026-12-17T14:36:11Z",
-     "size": 517826,
-     "sha": "4c384dcca94a09bd5e060f45ff4b0cc2b97104cb",
-     "source": "artifact:pun-wrap-immagini/market_wrap_gme.png",
-     "artifact": 17125769083
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": "assets/pun-wrap/market_wrap_analisi.png",
-   "updated": "2026-12-17T14:36:11Z"
+   "updated": "2026-12-18T00:06:52Z"
   },
   {
    "id": "pun-diagnosi",
@@ -1334,6 +1334,17 @@
    "credit": null,
    "files": [
     {
+     "name": "serale-2026-12-17.pdf",
+     "name_orig": "serale-2026-12-17.pdf",
+     "path": "assets/analysis-corner/serale-2026-12-17.pdf",
+     "type": "pdf",
+     "date": "2026-12-18T01:18:56Z",
+     "size": 293097,
+     "sha": "287a710f6240ef3caca021c590c882103fd4139d",
+     "source": "artifact:analysis-corner/serale/serale-2026-12-17.pdf",
+     "artifact": 17183038909
+    },
+    {
      "name": "serale-2026-12-16.pdf",
      "name_orig": "serale-2026-12-16.pdf",
      "path": "assets/analysis-corner/serale-2026-12-16.pdf",
@@ -1354,24 +1365,13 @@
      "sha": "241989cf2dd6a6bf84dfe9dccf11c37147d2ba18",
      "source": "artifact:analysis-corner/serale/serale-2026-12-15.pdf",
      "artifact": 16983107161
-    },
-    {
-     "name": "serale-2026-12-14.pdf",
-     "name_orig": "serale-2026-12-14.pdf",
-     "path": "assets/analysis-corner/serale-2026-12-14.pdf",
-     "type": "pdf",
-     "date": "2026-12-15T15:58:32Z",
-     "size": 276089,
-     "sha": "f71f85ef1be1cc1dd5d4214686963953275613bd",
-     "source": "artifact:analysis-corner/serale/serale-2026-12-14.pdf",
-     "artifact": 16901456183
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-17T02:07:41Z"
+   "updated": "2026-12-18T01:18:56Z"
   },
   {
    "id": "cbo",
@@ -1547,6 +1547,17 @@
    "credit": null,
    "files": [
     {
+     "name": "serale-2026-12-17.pdf",
+     "name_orig": "serale-2026-12-17.pdf",
+     "path": "assets/ecb/serale-2026-12-17.pdf",
+     "type": "pdf",
+     "date": "2026-12-17T23:30:01Z",
+     "size": 293097,
+     "sha": "287a710f6240ef3caca021c590c882103fd4139d",
+     "source": "artifact:ecb-wrap/serale/serale-2026-12-17.pdf",
+     "artifact": 17177030470
+    },
+    {
      "name": "serale-2026-12-16.pdf",
      "name_orig": "serale-2026-12-16.pdf",
      "path": "assets/ecb/serale-2026-12-16.pdf",
@@ -1555,17 +1566,6 @@
      "size": 289697,
      "sha": "2db25b7dcd1f9999480cd9a7d4be6d0db2da2a20",
      "source": "artifact:ecb-wrap/serale/serale-2026-12-16.pdf",
-     "artifact": 17171924080
-    },
-    {
-     "name": "serale-2026-12-17.pdf",
-     "name_orig": "serale-2026-12-17.pdf",
-     "path": "assets/ecb/serale-2026-12-17.pdf",
-     "type": "pdf",
-     "date": "2026-12-17T22:46:12Z",
-     "size": 293097,
-     "sha": "287a710f6240ef3caca021c590c882103fd4139d",
-     "source": "artifact:ecb-wrap/serale/serale-2026-12-17.pdf",
      "artifact": 17171924080
     },
     {
@@ -1584,7 +1584,7 @@
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-17T22:46:12Z"
+   "updated": "2026-12-17T23:30:01Z"
   },
   {
    "id": "ep-think-tank",
@@ -1599,11 +1599,11 @@
      "name_orig": "serale-2026-12-17.pdf",
      "path": "assets/ep-think-tank/serale-2026-12-17.pdf",
      "type": "pdf",
-     "date": "2026-12-17T23:02:49Z",
+     "date": "2026-12-17T23:51:11Z",
      "size": 293097,
      "sha": "287a710f6240ef3caca021c590c882103fd4139d",
      "source": "artifact:ep-wrap/serale/serale-2026-12-17.pdf",
-     "artifact": 17174896017
+     "artifact": 17177731578
     },
     {
      "name": "serale-2026-12-16.pdf",
@@ -1632,7 +1632,7 @@
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-17T23:02:49Z"
+   "updated": "2026-12-17T23:51:11Z"
   },
   {
    "id": "eurostat",
@@ -1787,6 +1787,17 @@
    "credit": null,
    "files": [
     {
+     "name": "serale-2026-12-17.pdf",
+     "name_orig": "serale-2026-12-17.pdf",
+     "path": "assets/zerohedge/serale-2026-12-17.pdf",
+     "type": "pdf",
+     "date": "2026-12-18T01:21:37Z",
+     "size": 293097,
+     "sha": "287a710f6240ef3caca021c590c882103fd4139d",
+     "source": "artifact:zh-wrap/serale/serale-2026-12-17.pdf",
+     "artifact": 17183333888
+    },
+    {
      "name": "serale-2026-12-16.pdf",
      "name_orig": "serale-2026-12-16.pdf",
      "path": "assets/zerohedge/serale-2026-12-16.pdf",
@@ -1802,29 +1813,18 @@
      "name_orig": "serale-2026-12-15.pdf",
      "path": "assets/zerohedge/serale-2026-12-15.pdf",
      "type": "pdf",
-     "date": "2026-12-16T05:00:29Z",
+     "date": "2026-12-15T11:00:00Z",
      "size": 282590,
      "sha": "241989cf2dd6a6bf84dfe9dccf11c37147d2ba18",
      "source": "artifact:zh-wrap/serale/serale-2026-12-15.pdf",
-     "artifact": 16964713866
-    },
-    {
-     "name": "serale-2026-12-14.pdf",
-     "name_orig": "serale-2026-12-14.pdf",
-     "path": "assets/zerohedge/serale-2026-12-14.pdf",
-     "type": "pdf",
-     "date": "2026-12-15T16:00:16Z",
-     "size": 276089,
-     "sha": "f71f85ef1be1cc1dd5d4214686963953275613bd",
-     "source": "artifact:zh-wrap/serale/serale-2026-12-14.pdf",
-     "artifact": 16900837189
+     "artifact": 17183333888
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-17T17:53:55Z"
+   "updated": "2026-12-18T01:21:37Z"
   },
   {
    "id": "fed",
@@ -2774,7 +2774,6 @@
    15748375742,
    15881521300,
    15891233137,
-   16474198743,
    16512672378,
    16589180472,
    16613390811,
@@ -2836,17 +2835,23 @@
    16897449386,
    16897575350,
    16898160634,
+   16900837189,
+   16901456183,
    16950483537,
    16957422639,
    16963594152,
+   16964713866,
    16965165239,
    16965957837,
    16967678553,
+   16968039516,
+   16968676174,
    16969115311,
    16969180608,
    16971460284,
    16977672661,
    16978699290,
+   16980023745,
    16982246479,
    17021415139,
    17042483136,
@@ -2856,11 +2861,12 @@
    17110103688,
    17142995129,
    17150302137,
-   17151592084
+   17151592084,
+   17182310226
   ]
  },
  "monitor": {
-  "generato": "2026-12-17T23:03:52.072242+00:00",
+  "generato": "2026-12-18T00:58:37.405753+00:00",
   "workflow": {
    "market-wrap/market-wrap.yml": {
     "nomi": [
@@ -2869,8 +2875,8 @@
     "repo": "market-wrap",
     "workflow": "market-wrap.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-17T14:36:27+00:00",
-    "esito": "attesa",
+    "ultima_uscita": "2026-12-17T23:48:00+00:00",
+    "esito": "ritardo",
     "slot": "2026-12-17T22:30:00+01:00",
     "condizionale": false,
     "manuale": null,
@@ -2885,8 +2891,8 @@
     "repo": "basis-trade-wrap",
     "workflow": "basis.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-17T01:26:34+00:00",
-    "esito": "attesa",
+    "ultima_uscita": "2026-12-17T23:40:08+00:00",
+    "esito": "ritardo",
     "slot": "2026-12-17T21:15:00+01:00",
     "condizionale": false,
     "manuale": null,
@@ -2901,7 +2907,7 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "imf.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-17T18:35:34+00:00",
+    "ultima_uscita": "2026-12-18T00:46:12+00:00",
     "esito": "ritardo",
     "slot": "2026-12-17T07:20:00+01:00",
     "condizionale": true,
@@ -3030,8 +3036,8 @@
     "repo": "pun-wrap",
     "workflow": "pun-wrap.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-17T14:36:09+00:00",
-    "esito": "attesa",
+    "ultima_uscita": "2026-12-18T00:06:49+00:00",
+    "esito": "ritardo",
     "slot": "2026-12-17T23:00:00+01:00",
     "condizionale": false,
     "manuale": null,
@@ -3070,8 +3076,8 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "zh.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-17T17:53:53+00:00",
-    "esito": "attesa",
+    "ultima_uscita": "2026-12-18T00:24:11+00:00",
+    "esito": "ritardo",
     "slot": "2026-12-17T23:00:00+01:00",
     "condizionale": false,
     "manuale": null,
@@ -3122,8 +3128,8 @@
     "repo": "bloomberg-wrap",
     "workflow": "bloomberg-wrap.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-17T01:50:40+00:00",
-    "esito": "attesa",
+    "ultima_uscita": "2026-12-18T00:41:16+00:00",
+    "esito": "ritardo",
     "slot": "2026-12-17T22:15:00+01:00",
     "condizionale": true,
     "manuale": null,
@@ -3149,8 +3155,8 @@
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": {
-     "quando": "2026-12-17T22:46:15+00:00",
-     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/runs/50176007284",
+     "quando": "2026-12-17T23:30:03+00:00",
+     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/runs/50183385680",
      "passo": "Genera e invia"
     },
     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/ecb.yml",
@@ -3170,8 +3176,8 @@
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": {
-     "quando": "2026-12-17T23:02:51+00:00",
-     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/runs/50178705340",
+     "quando": "2026-12-17T23:51:15+00:00",
+     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/runs/50186593720",
      "passo": "Genera e invia"
     },
     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/ep.yml",
@@ -3233,13 +3239,12 @@
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": {
-     "quando": "2026-12-17T17:36:33+00:00",
-     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/runs/50115358897",
+     "quando": "2026-12-17T23:06:29+00:00",
+     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/runs/50179501051",
      "passo": "Genera e invia"
     },
     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/istat.yml",
-    "causa": "crediti_api",
-    "forzato": "2026-12-17T23:03:52.072242+00:00"
+    "causa": "crediti_api"
    },
    "macro-wrap-bot/macro_wrap.yaml": {
     "nomi": [
@@ -3264,8 +3269,8 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "analysis-corner.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-17T02:07:38+00:00",
-    "esito": "attesa",
+    "ultima_uscita": "2026-12-18T00:14:40+00:00",
+    "esito": "ritardo",
     "slot": "2026-12-17T23:00:00+01:00",
     "condizionale": true,
     "manuale": null,
@@ -3280,8 +3285,8 @@
     "repo": "fi-wrap",
     "workflow": "fi-giornaliero.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-17T01:40:51+00:00",
-    "esito": "attesa",
+    "ultima_uscita": "2026-12-18T00:06:04+00:00",
+    "esito": "ritardo",
     "slot": "2026-12-17T23:00:00+01:00",
     "condizionale": false,
     "manuale": null,
@@ -3296,8 +3301,8 @@
     "repo": "desk",
     "workflow": "update-wrap.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-17T01:47:09+00:00",
-    "esito": "attesa",
+    "ultima_uscita": "2026-12-18T00:36:48+00:00",
+    "esito": "ritardo",
     "slot": "2026-12-17T23:15:00+01:00",
     "condizionale": false,
     "manuale": null,
@@ -3444,15 +3449,14 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "dts.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-10-23T23:54:12+00:00",
+    "ultima_uscita": "2026-12-17T23:07:18+00:00",
     "esito": null,
     "slot": null,
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/dts.yml",
-    "forzato": "2026-12-17T23:03:52.072242+00:00"
+    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/dts.yml"
    },
    "imf-spglobal-wrap_/cbo.yml": {
     "nomi": [
@@ -3537,7 +3541,7 @@
     "repo": "market-wrap",
     "workflow": "headline-wrap.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-17T12:52:49+00:00",
+    "ultima_uscita": "2026-12-17T23:05:49+00:00",
     "esito": "mancata",
     "slot": "2026-12-17T18:00:00+01:00",
     "condizionale": false,
@@ -3548,8 +3552,7 @@
      "url": "https://github.com/guado77/market-wrap/actions/runs/45225010504",
      "passo": "Genera e pubblica il digest"
     },
-    "url": "https://github.com/guado77/market-wrap/actions/workflows/headline-wrap.yml",
-    "forzato": "2026-12-17T23:03:52.072242+00:00"
+    "url": "https://github.com/guado77/market-wrap/actions/workflows/headline-wrap.yml"
    }
   },
   "crediti": {
@@ -3561,13 +3564,9 @@
     "Istat Wrap",
     "Press corner Wrap"
    ],
-   "dal": "2026-12-17T17:36:33+00:00"
+   "dal": "2026-12-17T22:45:45+00:00"
   },
-  "forzati": [
-   "imf-spglobal-wrap_/dts.yml",
-   "imf-spglobal-wrap_/istat.yml",
-   "market-wrap/headline-wrap.yml"
-  ]
+  "forzati": []
  },
  "edizione": {
   "nome": "mattina",
