@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T18:41:33Z",
+ "generated_at": "2026-12-19T21:43:26Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1014,6 +1014,22 @@
      "search": "https://www.bloomberg.com/search?query=Blackstone%20Mortgage%20Trust%20Foreclosing%20on%20Debt%20of%20NYC%E2%80%99s%20Terminal%20Warehouse"
     },
     {
+     "title": "Iraq lures exxon chevron with oil riches as opec relations sour",
+     "date": "2026-12-19T11:00:00Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": null,
+     "search": "https://www.bloomberg.com/search?query=Iraq%20lures%20exxon%20chevron%20with%20oil%20riches%20as%20opec%20relations%20sour"
+    },
+    {
+     "title": "Lutnick raised interesting questions about bessent and greer",
+     "date": "2026-12-19T11:00:00Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": null,
+     "search": "https://www.bloomberg.com/search?query=Lutnick%20raised%20interesting%20questions%20about%20bessent%20and%20greer"
+    },
+    {
      "title": "AI Boom Turns the US Currency Into ‘Technodollar’ With New Risks",
      "date": "2026-12-15T13:06:54Z",
      "url": null,
@@ -1148,22 +1164,6 @@
      "credit": "Bloomberg",
      "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Trump_Says_US_Hopes_for_Deal_to_Send_Oil_to_China_for_Refining_-_Bloomberg.pdf",
      "search": "https://www.bloomberg.com/search?query=Trump%20Says%20US%20Hopes%20for%20Deal%20to%20Send%20Oil%20to%20China%20for%20Refining"
-    },
-    {
-     "title": "Venezuela Oil Production Hits a Multi-Year High, Rodríguez Says",
-     "date": "2026-12-14T20:06:59Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Venezuela_Oil_Production_Hits_a_Multi-Year_High_Rodriguez_Says_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=Venezuela%20Oil%20Production%20Hits%20a%20Multi-Year%20High%2C%20Rodr%C3%ADguez%20Says"
-    },
-    {
-     "title": "Fed’s Kashkari Says Officials Will Work to Bring Down Inflation",
-     "date": "2026-12-13T20:11:39Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Feds_Kashkari_Says_Officials_Will_Work_to_Bring_Down_Inflation_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=Fed%E2%80%99s%20Kashkari%20Says%20Officials%20Will%20Work%20to%20Bring%20Down%20Inflation"
     }
    ],
    "error": null,
@@ -1743,11 +1743,22 @@
      "name_orig": "serale-2026-12-18.pdf",
      "path": "assets/press-corner/serale-2026-12-18.pdf",
      "type": "pdf",
-     "date": "2026-12-19T06:07:02Z",
+     "date": "2026-12-19T21:39:25Z",
      "size": 310520,
      "sha": "27473bcfbfa30e451f5e48d270888644bba53af7",
      "source": "artifact:pc-wrap/serale/serale-2026-12-18.pdf",
-     "artifact": 17294997340
+     "artifact": 17331169600
+    },
+    {
+     "name": "serale-2026-12-19.pdf",
+     "name_orig": "serale-2026-12-19.pdf",
+     "path": "assets/press-corner/serale-2026-12-19.pdf",
+     "type": "pdf",
+     "date": "2026-12-19T21:39:25Z",
+     "size": 303000,
+     "sha": "4096cac85fcd9d22db364c5732275947cb3af7ee",
+     "source": "artifact:pc-wrap/serale/serale-2026-12-19.pdf",
+     "artifact": 17331169600
     },
     {
      "name": "serale-2026-12-17.pdf",
@@ -1759,24 +1770,13 @@
      "sha": "287a710f6240ef3caca021c590c882103fd4139d",
      "source": "artifact:pc-wrap/serale/serale-2026-12-17.pdf",
      "artifact": 17271144278
-    },
-    {
-     "name": "serale-2026-12-16.pdf",
-     "name_orig": "serale-2026-12-16.pdf",
-     "path": "assets/press-corner/serale-2026-12-16.pdf",
-     "type": "pdf",
-     "date": "2026-12-17T22:27:04Z",
-     "size": 289697,
-     "sha": "2db25b7dcd1f9999480cd9a7d4be6d0db2da2a20",
-     "source": "artifact:pc-wrap/serale/serale-2026-12-16.pdf",
-     "artifact": 17171508062
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-19T06:07:02Z"
+   "updated": "2026-12-19T21:39:25Z"
   },
   {
    "id": "zerohedge",
@@ -2744,7 +2744,6 @@
  },
  "artifacts_seen": {
   "empty": [
-   14567340827,
    14578500919,
    14659456859,
    14670817189,
@@ -2774,9 +2773,7 @@
    15891233137,
    16634049837,
    16634199718,
-   16634284246,
    16634487978,
-   16634712832,
    16635057248,
    16635086736,
    16635151438,
@@ -2888,6 +2885,7 @@
    17146422348,
    17150302137,
    17151592084,
+   17171508062,
    17178641722,
    17178704778,
    17182310226,
