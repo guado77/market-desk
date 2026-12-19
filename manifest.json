@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T02:44:05Z",
+ "generated_at": "2026-12-19T08:16:07Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1551,11 +1551,11 @@
      "name_orig": "serale-2026-12-18.pdf",
      "path": "assets/ecb/serale-2026-12-18.pdf",
      "type": "pdf",
-     "date": "2026-12-18T23:31:19Z",
+     "date": "2026-12-19T06:07:01Z",
      "size": 310520,
      "sha": "27473bcfbfa30e451f5e48d270888644bba53af7",
      "source": "artifact:ecb-wrap/serale/serale-2026-12-18.pdf",
-     "artifact": 17277700073
+     "artifact": 17295146930
     },
     {
      "name": "serale-2026-12-17.pdf",
@@ -1584,7 +1584,7 @@
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-18T23:31:19Z"
+   "updated": "2026-12-19T06:07:01Z"
   },
   {
    "id": "ep-think-tank",
@@ -1599,11 +1599,11 @@
      "name_orig": "serale-2026-12-18.pdf",
      "path": "assets/ep-think-tank/serale-2026-12-18.pdf",
      "type": "pdf",
-     "date": "2026-12-18T23:53:16Z",
+     "date": "2026-12-19T06:07:00Z",
      "size": 310520,
      "sha": "27473bcfbfa30e451f5e48d270888644bba53af7",
      "source": "artifact:ep-wrap/serale/serale-2026-12-18.pdf",
-     "artifact": 17279250122
+     "artifact": 17295088481
     },
     {
      "name": "serale-2026-12-17.pdf",
@@ -1621,18 +1621,18 @@
      "name_orig": "serale-2026-12-16.pdf",
      "path": "assets/ep-think-tank/serale-2026-12-16.pdf",
      "type": "pdf",
-     "date": "2026-12-17T06:04:01Z",
+     "date": "2026-12-16T11:00:00Z",
      "size": 289697,
      "sha": "2db25b7dcd1f9999480cd9a7d4be6d0db2da2a20",
      "source": "artifact:ep-wrap/serale/serale-2026-12-16.pdf",
-     "artifact": 17085653079
+     "artifact": 17295088481
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-18T23:53:16Z"
+   "updated": "2026-12-19T06:07:00Z"
   },
   {
    "id": "eurostat",
@@ -1643,6 +1643,17 @@
    "credit": null,
    "files": [
     {
+     "name": "serale-2026-12-18.pdf",
+     "name_orig": "serale-2026-12-18.pdf",
+     "path": "assets/eurostat/serale-2026-12-18.pdf",
+     "type": "pdf",
+     "date": "2026-12-19T06:07:19Z",
+     "size": 310520,
+     "sha": "27473bcfbfa30e451f5e48d270888644bba53af7",
+     "source": "artifact:estat-wrap/serale/serale-2026-12-18.pdf",
+     "artifact": 17295521363
+    },
+    {
      "name": "serale-2026-12-17.pdf",
      "name_orig": "serale-2026-12-17.pdf",
      "path": "assets/eurostat/serale-2026-12-17.pdf",
@@ -1651,17 +1662,6 @@
      "size": 293097,
      "sha": "287a710f6240ef3caca021c590c882103fd4139d",
      "source": "artifact:estat-wrap/serale/serale-2026-12-17.pdf",
-     "artifact": 17273683904
-    },
-    {
-     "name": "serale-2026-12-18.pdf",
-     "name_orig": "serale-2026-12-18.pdf",
-     "path": "assets/eurostat/serale-2026-12-18.pdf",
-     "type": "pdf",
-     "date": "2026-12-18T22:42:42Z",
-     "size": 310520,
-     "sha": "27473bcfbfa30e451f5e48d270888644bba53af7",
-     "source": "artifact:estat-wrap/serale/serale-2026-12-18.pdf",
      "artifact": 17273683904
     },
     {
@@ -1680,7 +1680,7 @@
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-18T22:42:42Z"
+   "updated": "2026-12-19T06:07:19Z"
   },
   {
    "id": "istat",
@@ -1695,11 +1695,11 @@
      "name_orig": "serale-2026-12-18.pdf",
      "path": "assets/istat/serale-2026-12-18.pdf",
      "type": "pdf",
-     "date": "2026-12-18T23:07:23Z",
+     "date": "2026-12-19T06:07:01Z",
      "size": 310520,
      "sha": "27473bcfbfa30e451f5e48d270888644bba53af7",
      "source": "artifact:istat-wrap/serale/serale-2026-12-18.pdf",
-     "artifact": 17276190814
+     "artifact": 17295750310
     },
     {
      "name": "serale-2026-12-17.pdf",
@@ -1717,18 +1717,18 @@
      "name_orig": "serale-2026-12-16.pdf",
      "path": "assets/istat/serale-2026-12-16.pdf",
      "type": "pdf",
-     "date": "2026-12-17T17:36:29Z",
+     "date": "2026-12-16T11:00:00Z",
      "size": 289697,
      "sha": "2db25b7dcd1f9999480cd9a7d4be6d0db2da2a20",
      "source": "artifact:istat-wrap/serale/serale-2026-12-16.pdf",
-     "artifact": 17146180235
+     "artifact": 17295750310
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-18T23:07:23Z"
+   "updated": "2026-12-19T06:07:01Z"
   },
   {
    "id": "press-corner",
@@ -1743,11 +1743,11 @@
      "name_orig": "serale-2026-12-18.pdf",
      "path": "assets/press-corner/serale-2026-12-18.pdf",
      "type": "pdf",
-     "date": "2026-12-18T23:03:41Z",
+     "date": "2026-12-19T06:07:02Z",
      "size": 310520,
      "sha": "27473bcfbfa30e451f5e48d270888644bba53af7",
      "source": "artifact:pc-wrap/serale/serale-2026-12-18.pdf",
-     "artifact": 17274034516
+     "artifact": 17294997340
     },
     {
      "name": "serale-2026-12-17.pdf",
@@ -1776,7 +1776,7 @@
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-18T23:03:41Z"
+   "updated": "2026-12-19T06:07:02Z"
   },
   {
    "id": "zerohedge",
@@ -2450,6 +2450,76 @@
    "files": [],
    "papers": [
     {
+     "title": "AI Driven Insights into Bank Credit Conditions Evidence from Earnings Call Transcripts",
+     "path": "assets/imf/AI-Driven_Insights_into_Bank_Credit_Conditions_Evidence_from_Earnings_Call_Transcripts.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-19T05:31:31Z",
+     "size": 3377680,
+     "sha": "7bfa3676f317f4965def2bd560aa665594c0a344",
+     "source": "articoli/imf/AI-Driven Insights into Bank Credit Conditions Evidence from Earnings Call Transcripts.pdf",
+     "name_orig": "AI-Driven Insights into Bank Credit Conditions Evidence from Earnings Call Transcripts.pdf",
+     "credit": "IMF"
+    },
+    {
+     "title": "Firm Sourcing After a Border Closure Evidence from Rwanda Uganda",
+     "path": "assets/imf/Firm_Sourcing_After_a_Border_Closure_Evidence_from_Rwanda-Uganda.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-19T05:31:31Z",
+     "size": 2216031,
+     "sha": "6360658d14bda85fa88c88f6f51e8854a713ca31",
+     "source": "articoli/imf/Firm Sourcing After a Border Closure Evidence from Rwanda-Uganda.pdf",
+     "name_orig": "Firm Sourcing After a Border Closure Evidence from Rwanda-Uganda.pdf",
+     "credit": "IMF"
+    },
+    {
+     "title": "Interpretable Machine Learning for Macroeconomics and Finance Hidden Traps and Partial Solutions",
+     "path": "assets/imf/Interpretable_Machine_Learning_for_Macroeconomics_and_Finance_Hidden_Traps_and_Partial_Solutions.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-19T05:31:31Z",
+     "size": 2536199,
+     "sha": "8645e291730a012a7f720ef33581145938de3c39",
+     "source": "articoli/imf/Interpretable Machine Learning for Macroeconomics and Finance Hidden Traps and Partial Solutions.pdf",
+     "name_orig": "Interpretable Machine Learning for Macroeconomics and Finance Hidden Traps and Partial Solutions.pdf",
+     "credit": "IMF"
+    },
+    {
+     "title": "Powering AI Electricity and Data Center Investment in Europe",
+     "path": "assets/imf/Powering_AI_Electricity_and_Data_Center_Investment_in_Europe.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-19T05:31:31Z",
+     "size": 3539794,
+     "sha": "2c8570a75bf89e8464399d3169c6573e6228ad7b",
+     "source": "articoli/imf/Powering AI Electricity and Data Center Investment in Europe.pdf",
+     "name_orig": "Powering AI Electricity and Data Center Investment in Europe.pdf",
+     "credit": "IMF"
+    },
+    {
+     "title": "Pricing Artificial Intelligence Evidence from US and European Equity Markets",
+     "path": "assets/imf/Pricing_Artificial_Intelligence_Evidence_from_US_and_European_Equity_Markets.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-19T05:31:31Z",
+     "size": 1041684,
+     "sha": "948674d9b749465b5172fdf9b6103ab7445b90d5",
+     "source": "articoli/imf/Pricing Artificial Intelligence Evidence from US and European Equity Markets.pdf",
+     "name_orig": "Pricing Artificial Intelligence Evidence from US and European Equity Markets.pdf",
+     "credit": "IMF"
+    },
+    {
      "title": "Argentina Third Review Under the Extended Arrangement Under the Extended Fund Facility, Request for a Waiver of Nonobservance of a Performance Cri",
      "path": "assets/imf/Argentina_Third_Review_Under_the_Extended_Arrangement_Under_the_Extended_Fund_Facility_Request_for_a_Waiver_of_Nonobservance_of_a_Perfor.pdf",
      "url": null,
@@ -2658,82 +2728,12 @@
      "source": "articoli/imf/The Macroeconomic Impact of Refugee Flows in the Middle East and Central Asia.pdf",
      "name_orig": "The Macroeconomic Impact of Refugee Flows in the Middle East and Central Asia.pdf",
      "credit": "IMF"
-    },
-    {
-     "title": "AI Diffusion, Implementation Capacity, and Firm Performance",
-     "path": "assets/imf/AI_Diffusion_Implementation_Capacity_and_Firm_Performance.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": null,
-     "date": "2026-11-21T05:38:34Z",
-     "size": 3513876,
-     "sha": "26213cd1aa167a08878c71e03472cb57905be342",
-     "source": "articoli/imf/AI Diffusion, Implementation Capacity, and Firm Performance.pdf",
-     "name_orig": "AI Diffusion, Implementation Capacity, and Firm Performance.pdf",
-     "credit": "IMF"
-    },
-    {
-     "title": "Beyond Collateral Alternative Data Underwriting for SMEs in China and Its Relevance for Latin America and the Caribbean",
-     "path": "assets/imf/Beyond_Collateral_Alternative-Data_Underwriting_for_SMEs_in_China_and_Its_Relevance_for_Latin_America_and_the_Caribbean.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": null,
-     "date": "2026-11-21T05:38:34Z",
-     "size": 710175,
-     "sha": "0e374c31390a71581b3714057e1fb2e20a964661",
-     "source": "articoli/imf/Beyond Collateral Alternative-Data Underwriting for SMEs in China and Its Relevance for Latin America and the Caribbean.pdf",
-     "name_orig": "Beyond Collateral Alternative-Data Underwriting for SMEs in China and Its Relevance for Latin America and the Caribbean.pdf",
-     "credit": "IMF"
-    },
-    {
-     "title": "Credible Stabilizing Fiscal Policy The Role of Macroframeworks",
-     "path": "assets/imf/Credible_Stabilizing_Fiscal_Policy_The_Role_of_Macroframeworks.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": null,
-     "date": "2026-11-21T05:38:34Z",
-     "size": 693340,
-     "sha": "d136f66ea15ec252f828e6e5ef506c67f9e1826c",
-     "source": "articoli/imf/Credible Stabilizing Fiscal Policy The Role of Macroframeworks.pdf",
-     "name_orig": "Credible Stabilizing Fiscal Policy The Role of Macroframeworks.pdf",
-     "credit": "IMF"
-    },
-    {
-     "title": "Decomposing Brazil’s Exchange Rate Movements Global Domestic Drivers",
-     "path": "assets/imf/Decomposing_Brazils_Exchange_Rate_Movements_Global_Domestic_Drivers.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": null,
-     "date": "2026-11-21T05:38:34Z",
-     "size": 7132525,
-     "sha": "0966a25036e620e93d9d50b2f5965c00cb9e138e",
-     "source": "articoli/imf/Decomposing Brazil’s Exchange Rate Movements Global Domestic Drivers.pdf",
-     "name_orig": "Decomposing Brazil’s Exchange Rate Movements Global Domestic Drivers.pdf",
-     "credit": "IMF"
-    },
-    {
-     "title": "Digital Banking in Latin America Regulation and Market Conditions in Brazil, Colombia, and Mexico",
-     "path": "assets/imf/Digital_Banking_in_Latin_America_Regulation_and_Market_Conditions_in_Brazil_Colombia_and_Mexico.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": null,
-     "date": "2026-11-21T05:38:34Z",
-     "size": 722348,
-     "sha": "c2fcce21be638ccbe2f01b2d8e748552cb2ef258",
-     "source": "articoli/imf/Digital Banking in Latin America Regulation and Market Conditions in Brazil, Colombia, and Mexico.pdf",
-     "name_orig": "Digital Banking in Latin America Regulation and Market Conditions in Brazil, Colombia, and Mexico.pdf",
-     "credit": "IMF"
     }
    ],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-16T05:30:28Z"
+   "updated": "2026-12-19T05:31:31Z"
   }
  ],
  "excluded": {
@@ -2870,17 +2870,22 @@
    17066545360,
    17066787211,
    17066921821,
+   17067928980,
    17068101493,
    17068124886,
    17070056968,
    17070247298,
    17071757986,
    17084869323,
+   17085653079,
+   17085717853,
+   17086086181,
    17110103688,
    17125769083,
    17139574552,
    17142886608,
    17142995129,
+   17146180235,
    17146422348,
    17150302137,
    17151592084,
@@ -2894,7 +2899,7 @@
   ]
  },
  "monitor": {
-  "generato": "2026-12-19T00:52:28.723121+00:00",
+  "generato": "2026-12-19T06:04:39.911446+00:00",
   "workflow": {
    "market-wrap/market-wrap.yml": {
     "nomi": [
@@ -3104,7 +3109,7 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "zh.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-19T00:17:27+00:00",
+    "ultima_uscita": "2026-12-19T01:09:22+00:00",
     "esito": "ritardo",
     "slot": "2026-12-18T23:00:00+01:00",
     "condizionale": false,
@@ -3177,7 +3182,7 @@
     "workflow": "ecb.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-18T06:08:04+00:00",
-    "esito": "attesa",
+    "esito": "nessuna_novita",
     "slot": "2026-12-18T21:07:00+01:00",
     "condizionale": true,
     "manuale": null,
@@ -3188,7 +3193,8 @@
      "passo": "Genera e invia"
     },
     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/ecb.yml",
-    "causa": "crediti_api"
+    "causa": "crediti_api",
+    "forzato": "2026-12-19T06:04:39.911446+00:00"
    },
    "imf-spglobal-wrap_/ep.yml": {
     "nomi": [
@@ -3198,7 +3204,7 @@
     "workflow": "ep.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-18T06:07:56+00:00",
-    "esito": "attesa",
+    "esito": "nessuna_novita",
     "slot": "2026-12-18T21:37:00+01:00",
     "condizionale": true,
     "manuale": null,
@@ -3209,7 +3215,8 @@
      "passo": "Genera e invia"
     },
     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/ep.yml",
-    "causa": "crediti_api"
+    "causa": "crediti_api",
+    "forzato": "2026-12-19T06:04:39.911446+00:00"
    },
    "imf-spglobal-wrap_/estat.yml": {
     "nomi": [
@@ -3219,7 +3226,7 @@
     "workflow": "estat.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-18T06:07:53+00:00",
-    "esito": "attesa",
+    "esito": "nessuna_novita",
     "slot": "2026-12-18T20:07:00+01:00",
     "condizionale": true,
     "manuale": null,
@@ -3230,7 +3237,8 @@
      "passo": "Genera e invia"
     },
     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/estat.yml",
-    "causa": "crediti_api"
+    "causa": "crediti_api",
+    "forzato": "2026-12-19T06:04:39.911446+00:00"
    },
    "imf-spglobal-wrap_/pc.yml": {
     "nomi": [
@@ -3240,7 +3248,7 @@
     "workflow": "pc.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-18T06:08:06+00:00",
-    "esito": "attesa",
+    "esito": "nessuna_novita",
     "slot": "2026-12-18T20:37:00+01:00",
     "condizionale": true,
     "manuale": null,
@@ -3251,7 +3259,8 @@
      "passo": "Genera e invia"
     },
     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/pc.yml",
-    "causa": "crediti_api"
+    "causa": "crediti_api",
+    "forzato": "2026-12-19T06:04:39.911446+00:00"
    },
    "imf-spglobal-wrap_/istat.yml": {
     "nomi": [
@@ -3272,7 +3281,8 @@
      "passo": "Genera e invia"
     },
     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/istat.yml",
-    "causa": "crediti_api"
+    "causa": "crediti_api",
+    "forzato": "2026-12-19T06:04:39.911446+00:00"
    },
    "macro-wrap-bot/macro_wrap.yaml": {
     "nomi": [
@@ -3282,13 +3292,14 @@
     "workflow": "macro_wrap.yaml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-18T06:07:29+00:00",
-    "esito": "attesa",
+    "esito": "nessuna_novita",
     "slot": "2026-12-18T21:45:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/macro-wrap-bot/actions/workflows/macro_wrap.yaml"
+    "url": "https://github.com/guado77/macro-wrap-bot/actions/workflows/macro_wrap.yaml",
+    "forzato": "2026-12-19T06:04:39.911446+00:00"
    },
    "imf-spglobal-wrap_/analysis-corner.yml": {
     "nomi": [
@@ -3297,7 +3308,7 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "analysis-corner.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-19T00:08:54+00:00",
+    "ultima_uscita": "2026-12-19T01:05:07+00:00",
     "esito": "ritardo",
     "slot": "2026-12-18T23:00:00+01:00",
     "condizionale": true,
@@ -3478,13 +3489,14 @@
     "workflow": "dts.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-17T23:07:18+00:00",
-    "esito": "attesa",
+    "esito": "nessuna_novita",
     "slot": "2026-12-18T23:20:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/dts.yml"
+    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/dts.yml",
+    "forzato": "2026-12-19T06:04:39.911446+00:00"
    },
    "imf-spglobal-wrap_/cbo.yml": {
     "nomi": [
@@ -3493,7 +3505,7 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "cbo.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-18T22:54:24+00:00",
+    "ultima_uscita": "2026-12-19T01:20:01+00:00",
     "esito": "ritardo",
     "slot": "2026-12-18T21:20:00+01:00",
     "condizionale": true,
@@ -3594,7 +3606,15 @@
    ],
    "dal": "2026-12-18T22:42:45+00:00"
   },
-  "forzati": []
+  "forzati": [
+   "imf-spglobal-wrap_/dts.yml",
+   "imf-spglobal-wrap_/ecb.yml",
+   "imf-spglobal-wrap_/ep.yml",
+   "imf-spglobal-wrap_/estat.yml",
+   "imf-spglobal-wrap_/istat.yml",
+   "imf-spglobal-wrap_/pc.yml",
+   "macro-wrap-bot/macro_wrap.yaml"
+  ]
  },
  "edizione": {
   "nome": "mattina",
