@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T19:58:01Z",
+ "generated_at": "2026-12-20T20:17:26Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1006,6 +1006,22 @@
    "papers": [],
    "headlines": [
     {
+     "title": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
+     "date": "2026-12-20T20:06:29Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": null,
+     "search": "https://www.bloomberg.com/search?query=From%20Pimco%20to%20BlackRock%2C%20the%20Top%20Emerging-Market%20Trades%20for%202027"
+    },
+    {
+     "title": "Senate Blocks Trump FTC Nominee in Push for Bipartisanship",
+     "date": "2026-12-20T20:06:29Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": null,
+     "search": "https://www.bloomberg.com/search?query=Senate%20Blocks%20Trump%20FTC%20Nominee%20in%20Push%20for%20Bipartisanship"
+    },
+    {
      "title": "Destroyed Serbian TNT Maker Was Among Russia’s Potential Targets",
      "date": "2026-12-20T13:07:38Z",
      "url": null,
@@ -1148,27 +1164,11 @@
      "credit": "Bloomberg",
      "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Nvidia_s_Huang_Plans_to_Attend_Dinner_With_Trump_at_G20_Summit_-_Bloomberg.pdf",
      "search": "https://www.bloomberg.com/search?query=Nvidia%27s%20Huang%20Plans%20to%20Attend%20Dinner%20With%20Trump%20at%20G20%20Summit"
-    },
-    {
-     "title": "Putin's Defense of War on Ukraine Sparks Heated Pushback at G20",
-     "date": "2026-12-14T20:06:59Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Putin_s_Defense_of_War_on_Ukraine_Sparks_Heated_Pushback_at_G20_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=Putin%27s%20Defense%20of%20War%20on%20Ukraine%20Sparks%20Heated%20Pushback%20at%20G20"
-    },
-    {
-     "title": "Saudis Tell OPEC That Crude Production Retreated 12% Last Month",
-     "date": "2026-12-14T20:06:59Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Saudis_Tell_OPEC_That_Crude_Production_Retreated_12_Last_Month_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=Saudis%20Tell%20OPEC%20That%20Crude%20Production%20Retreated%2012%25%20Last%20Month"
     }
    ],
    "error": null,
    "hero": null,
-   "updated": "2026-12-20T13:07:38Z"
+   "updated": "2026-12-20T20:06:29Z"
   },
   {
    "id": "spg",
