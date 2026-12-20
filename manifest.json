@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T23:23:37Z",
+ "generated_at": "2026-12-20T23:55:37Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1595,6 +1595,17 @@
    "credit": null,
    "files": [
     {
+     "name": "serale-2026-12-20.pdf",
+     "name_orig": "serale-2026-12-20.pdf",
+     "path": "assets/ep-think-tank/serale-2026-12-20.pdf",
+     "type": "pdf",
+     "date": "2026-12-20T23:49:19Z",
+     "size": 303383,
+     "sha": "8a00978e616fdf0ae41c01fb6040baf8fa1bfb20",
+     "source": "artifact:ep-wrap/serale/serale-2026-12-20.pdf",
+     "artifact": 17394098585
+    },
+    {
      "name": "serale-2026-12-19.pdf",
      "name_orig": "serale-2026-12-19.pdf",
      "path": "assets/ep-think-tank/serale-2026-12-19.pdf",
@@ -1603,17 +1614,6 @@
      "size": 303000,
      "sha": "4096cac85fcd9d22db364c5732275947cb3af7ee",
      "source": "artifact:ep-wrap/serale/serale-2026-12-19.pdf",
-     "artifact": 17391558402
-    },
-    {
-     "name": "serale-2026-12-20.pdf",
-     "name_orig": "serale-2026-12-20.pdf",
-     "path": "assets/ep-think-tank/serale-2026-12-20.pdf",
-     "type": "pdf",
-     "date": "2026-12-20T22:45:57Z",
-     "size": 303383,
-     "sha": "8a00978e616fdf0ae41c01fb6040baf8fa1bfb20",
-     "source": "artifact:ep-wrap/serale/serale-2026-12-20.pdf",
      "artifact": 17391558402
     },
     {
@@ -1632,7 +1632,7 @@
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-20T22:45:57Z"
+   "updated": "2026-12-20T23:49:19Z"
   },
   {
    "id": "eurostat",
@@ -2902,6 +2902,7 @@
    17271144278,
    17273749239,
    17274034516,
+   17274608762,
    17277700073,
    17278594795,
    17280363626,
