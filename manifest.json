@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T16:01:50Z",
+ "generated_at": "2026-12-21T17:11:59Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -589,51 +589,51 @@
      "name_orig": "market_wrap_analisi.png",
      "path": "assets/pun-wrap/market_wrap_analisi.png",
      "type": "png",
-     "date": "2026-12-19T00:03:02Z",
-     "size": 703827,
-     "sha": "1ca82d0f0740aa2507677f82d6283826eccc78a9",
+     "date": "2026-12-21T17:09:54Z",
+     "size": 700324,
+     "sha": "c877959781013f3fe4199968fdc5f6652dad9383",
      "source": "artifact:pun-wrap-immagini/market_wrap_analisi.png",
-     "artifact": 17279590267
+     "artifact": 17460047912
     },
     {
      "name": "market_wrap_bolletta.png",
      "name_orig": "market_wrap_bolletta.png",
      "path": "assets/pun-wrap/market_wrap_bolletta.png",
      "type": "png",
-     "date": "2026-12-19T00:03:02Z",
-     "size": 159082,
-     "sha": "595c14f0458c9b5b05c4060ef69bffe713c5e92f",
+     "date": "2026-12-21T17:09:54Z",
+     "size": 158075,
+     "sha": "f8a708842c004df619aa22f3f1fe165c66c06f19",
      "source": "artifact:pun-wrap-immagini/market_wrap_bolletta.png",
-     "artifact": 17279590267
-    },
-    {
-     "name": "market_wrap_gme.png",
-     "name_orig": "market_wrap_gme.png",
-     "path": "assets/pun-wrap/market_wrap_gme.png",
-     "type": "png",
-     "date": "2026-12-19T00:03:02Z",
-     "size": 497905,
-     "sha": "95c87251918299af4a373bb55b0f5df35096a6fc",
-     "source": "artifact:pun-wrap-immagini/market_wrap_gme.png",
-     "artifact": 17279590267
+     "artifact": 17460047912
     },
     {
      "name": "market_wrap_fondamentali.png",
      "name_orig": "market_wrap_fondamentali.png",
      "path": "assets/pun-wrap/market_wrap_fondamentali.png",
      "type": "png",
-     "date": "2026-12-18T14:20:41Z",
-     "size": 79884,
-     "sha": "b2cb83744da2c8e9bcb06ed333b0c1ae277aa691",
+     "date": "2026-12-21T17:09:54Z",
+     "size": 80789,
+     "sha": "0d4c1e80c3ce9ebe7737d22a7c1f19970ab4c2b4",
      "source": "artifact:pun-wrap-immagini/market_wrap_fondamentali.png",
-     "artifact": 17235320967
+     "artifact": 17460047912
+    },
+    {
+     "name": "market_wrap_gme.png",
+     "name_orig": "market_wrap_gme.png",
+     "path": "assets/pun-wrap/market_wrap_gme.png",
+     "type": "png",
+     "date": "2026-12-21T17:09:54Z",
+     "size": 520944,
+     "sha": "8d388f2a10e63079d829f8b915fff71f757d1cd4",
+     "source": "artifact:pun-wrap-immagini/market_wrap_gme.png",
+     "artifact": 17460047912
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": "assets/pun-wrap/market_wrap_analisi.png",
-   "updated": "2026-12-19T00:03:02Z"
+   "updated": "2026-12-21T17:09:54Z"
   },
   {
    "id": "pun-diagnosi",
@@ -2892,6 +2892,7 @@
    17200148862,
    17200471886,
    17221952624,
+   17235320967,
    17245698286,
    17246240770,
    17250024746,
@@ -2903,6 +2904,7 @@
    17274608762,
    17277700073,
    17278594795,
+   17279590267,
    17280363626,
    17282816515,
    17294997340,
@@ -2920,7 +2922,7 @@
   ]
  },
  "monitor": {
-  "generato": "2026-12-21T06:03:00.928324+00:00",
+  "generato": "2026-12-21T17:07:59.352596+00:00",
   "workflow": {
    "market-wrap/market-wrap.yml": {
     "nomi": [
@@ -2930,7 +2932,7 @@
     "workflow": "market-wrap.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-18T23:51:09+00:00",
-    "esito": "attesa",
+    "esito": "mancata",
     "slot": "2026-12-21T06:00:00+01:00",
     "condizionale": false,
     "manuale": null,
@@ -2961,9 +2963,9 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "imf.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-21T05:30:17+00:00",
+    "ultima_uscita": "2026-12-21T13:30:02+00:00",
     "esito": "ritardo",
-    "slot": "2026-12-20T07:20:00+01:00",
+    "slot": "2026-12-21T07:20:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
@@ -2979,7 +2981,7 @@
     "stato_workflow": "disabled_manually",
     "ultima_uscita": "2026-11-25T10:09:43+00:00",
     "esito": "disattivato",
-    "slot": "2026-12-20T22:00:00+01:00",
+    "slot": "2026-12-21T08:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -2998,8 +3000,8 @@
     "workflow": "chat-wrap.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-20T21:10:38+00:00",
-    "esito": "ritardo",
-    "slot": "2026-12-20T20:00:00+01:00",
+    "esito": "mancata",
+    "slot": "2026-12-21T08:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3017,9 +3019,9 @@
     "repo": "FED-Wrap",
     "workflow": "fed_wrap_quotidiano.yaml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-20T12:58:26+00:00",
-    "esito": "ritardo",
-    "slot": "2026-12-20T08:00:00+01:00",
+    "ultima_uscita": "2026-12-21T16:28:40+00:00",
+    "esito": "nessuna_novita",
+    "slot": "2026-12-21T08:00:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
@@ -3033,9 +3035,9 @@
     "repo": "Bis-Wrap",
     "workflow": "bis_wrap_quotidiano.yaml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-20T13:38:44+00:00",
-    "esito": "ritardo",
-    "slot": "2026-12-20T08:30:00+01:00",
+    "ultima_uscita": "2026-12-21T17:03:36+00:00",
+    "esito": "nessuna_novita",
+    "slot": "2026-12-21T08:30:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
@@ -3072,7 +3074,7 @@
     "stato_workflow": "disabled_manually",
     "ultima_uscita": "2026-11-25T10:11:46+00:00",
     "esito": "disattivato",
-    "slot": null,
+    "slot": "2026-12-21T10:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3091,8 +3093,8 @@
     "workflow": "pun-wrap.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-19T00:03:00+00:00",
-    "esito": null,
-    "slot": null,
+    "esito": "mancata",
+    "slot": "2026-12-21T10:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3101,7 +3103,8 @@
      "url": "https://github.com/guado77/pun-wrap/actions/runs/42847644646",
      "passo": "Segna uscita e salva storico"
     },
-    "url": "https://github.com/guado77/pun-wrap/actions/workflows/pun-wrap.yml"
+    "url": "https://github.com/guado77/pun-wrap/actions/workflows/pun-wrap.yml",
+    "rilanciato": "2026-12-21T17:07:59.352596+00:00"
    },
    "hicp-wrap/aggiorna.yml": {
     "nomi": [
@@ -3111,8 +3114,8 @@
     "workflow": "aggiorna.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-18T18:21:08+00:00",
-    "esito": null,
-    "slot": null,
+    "esito": "attesa",
+    "slot": "2026-12-21T12:30:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
@@ -3131,8 +3134,8 @@
     "workflow": "zh.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-21T01:05:09+00:00",
-    "esito": "ritardo",
-    "slot": "2026-12-20T23:00:00+01:00",
+    "esito": "attesa",
+    "slot": "2026-12-21T13:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3148,7 +3151,7 @@
     "stato_workflow": "disabled_manually",
     "ultima_uscita": "2026-12-01T07:53:45+00:00",
     "esito": "disattivato",
-    "slot": null,
+    "slot": "2026-12-21T15:35:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
@@ -3262,7 +3265,7 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "pc.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-20T06:07:47+00:00",
+    "ultima_uscita": "2026-12-21T06:04:58+00:00",
     "esito": "nessuna_novita",
     "slot": "2026-12-20T20:37:00+01:00",
     "condizionale": true,
@@ -3273,9 +3276,7 @@
      "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/runs/50690355101",
      "passo": "Genera e invia"
     },
-    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/pc.yml",
-    "causa": "crediti_api",
-    "forzato": "2026-12-21T06:03:00.928324+00:00"
+    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/pc.yml"
    },
    "imf-spglobal-wrap_/istat.yml": {
     "nomi": [
@@ -3285,8 +3286,8 @@
     "workflow": "istat.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-19T06:06:58+00:00",
-    "esito": null,
-    "slot": null,
+    "esito": "attesa",
+    "slot": "2026-12-21T13:00:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
@@ -3304,15 +3305,14 @@
     "repo": "macro-wrap-bot",
     "workflow": "macro_wrap.yaml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-20T06:07:15+00:00",
+    "ultima_uscita": "2026-12-21T06:04:39+00:00",
     "esito": "nessuna_novita",
     "slot": "2026-12-20T21:45:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/macro-wrap-bot/actions/workflows/macro_wrap.yaml",
-    "forzato": "2026-12-21T06:03:00.928324+00:00"
+    "url": "https://github.com/guado77/macro-wrap-bot/actions/workflows/macro_wrap.yaml"
    },
    "imf-spglobal-wrap_/analysis-corner.yml": {
     "nomi": [
@@ -3427,7 +3427,7 @@
     "stato_workflow": "disabled_manually",
     "ultima_uscita": "2026-11-25T10:35:47+00:00",
     "esito": "disattivato",
-    "slot": "2026-12-20T09:00:00+01:00",
+    "slot": null,
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3447,7 +3447,7 @@
     "stato_workflow": "disabled_manually",
     "ultima_uscita": "2026-11-30T21:33:10+00:00",
     "esito": "disattivato",
-    "slot": null,
+    "slot": "2026-12-21T09:30:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3465,9 +3465,9 @@
     "repo": "wrap-monitor",
     "workflow": "consumi.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-15T01:36:44+00:00",
-    "esito": null,
-    "slot": null,
+    "ultima_uscita": "2026-12-21T15:19:35+00:00",
+    "esito": "mancata",
+    "slot": "2026-12-21T08:13:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3508,8 +3508,7 @@
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/dts.yml",
-    "forzato": "2026-12-21T06:03:00.928324+00:00"
+    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/dts.yml"
    },
    "imf-spglobal-wrap_/cbo.yml": {
     "nomi": [
@@ -3594,9 +3593,9 @@
     "repo": "market-wrap",
     "workflow": "headline-wrap.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-18T23:06:45+00:00",
-    "esito": null,
-    "slot": null,
+    "ultima_uscita": "2026-12-21T17:03:55+00:00",
+    "esito": "ok",
+    "slot": "2026-12-21T18:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3609,17 +3608,11 @@
    }
   },
   "crediti": {
-   "esauriti": true,
-   "wrap": [
-    "Press corner Wrap"
-   ],
-   "dal": "2026-12-20T22:46:24+00:00"
+   "esauriti": false,
+   "wrap": [],
+   "dal": null
   },
-  "forzati": [
-   "imf-spglobal-wrap_/dts.yml",
-   "imf-spglobal-wrap_/pc.yml",
-   "macro-wrap-bot/macro_wrap.yaml"
-  ]
+  "forzati": []
  },
  "edizione": {
   "nome": "mattina",
