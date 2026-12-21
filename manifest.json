@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T11:14:03Z",
+ "generated_at": "2026-12-21T13:25:20Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1006,6 +1006,86 @@
    "papers": [],
    "headlines": [
     {
+     "title": "Bond Traders Look Beyond Holidays And Expect Testing January",
+     "date": "2026-12-21T13:19:13Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": null,
+     "search": "https://www.bloomberg.com/search?query=Bond%20Traders%20Look%20Beyond%20Holidays%20And%20Expect%20Testing%20January"
+    },
+    {
+     "title": "China's Winning From a Green Trade Boom That Trump Rejected",
+     "date": "2026-12-21T13:19:13Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": null,
+     "search": "https://www.bloomberg.com/search?query=China%27s%20Winning%20From%20a%20Green%20Trade%20Boom%20That%20Trump%20Rejected"
+    },
+    {
+     "title": "EU Needs Targeted Approach on China Trade Curbs, Bundesbank Says",
+     "date": "2026-12-21T13:19:13Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": null,
+     "search": "https://www.bloomberg.com/search?query=EU%20Needs%20Targeted%20Approach%20on%20China%20Trade%20Curbs%2C%20Bundesbank%20Says"
+    },
+    {
+     "title": "Gold Steadies as Traders Track Higher Dollar Ahead of Key Data",
+     "date": "2026-12-21T13:19:13Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": null,
+     "search": "https://www.bloomberg.com/search?query=Gold%20Steadies%20as%20Traders%20Track%20Higher%20Dollar%20Ahead%20of%20Key%20Data"
+    },
+    {
+     "title": "Jain’s GQG Faces Test of Conviction After $41 Billion Exodus",
+     "date": "2026-12-21T13:19:13Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": null,
+     "search": "https://www.bloomberg.com/search?query=Jain%E2%80%99s%20GQG%20Faces%20Test%20of%20Conviction%20After%20%2441%20Billion%20Exodus"
+    },
+    {
+     "title": "Refinery Attacks Force Russia to Cut Oil Output to 23-Year Low",
+     "date": "2026-12-21T13:19:13Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": null,
+     "search": "https://www.bloomberg.com/search?query=Refinery%20Attacks%20Force%20Russia%20to%20Cut%20Oil%20Output%20to%2023-Year%20Low"
+    },
+    {
+     "title": "Stocks in Asia May Slip on US Chip Export Curbs Markets Wrap",
+     "date": "2026-12-21T13:19:13Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": null,
+     "search": "https://www.bloomberg.com/search?query=Stocks%20in%20Asia%20May%20Slip%20on%20US%20Chip%20Export%20Curbs%20Markets%20Wrap"
+    },
+    {
+     "title": "Takaichi Calls for Wage Hikes at Levels Similar to Recent Years",
+     "date": "2026-12-21T13:19:13Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": null,
+     "search": "https://www.bloomberg.com/search?query=Takaichi%20Calls%20for%20Wage%20Hikes%20at%20Levels%20Similar%20to%20Recent%20Years"
+    },
+    {
+     "title": "UK Banks Offer Higher Rates Than BOE for First Time Since 2020",
+     "date": "2026-12-21T13:19:13Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": null,
+     "search": "https://www.bloomberg.com/search?query=UK%20Banks%20Offer%20Higher%20Rates%20Than%20BOE%20for%20First%20Time%20Since%202020"
+    },
+    {
+     "title": "WHO Probes Unexplained Spread of Deadly MERS Virus in China",
+     "date": "2026-12-21T13:19:13Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": null,
+     "search": "https://www.bloomberg.com/search?query=WHO%20Probes%20Unexplained%20Spread%20of%20Deadly%20MERS%20Virus%20in%20China"
+    },
+    {
      "title": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
      "date": "2026-12-20T20:06:29Z",
      "url": null,
@@ -1084,91 +1164,11 @@
      "credit": "Bloomberg",
      "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Radiant_World_Founder_Blames_Glencore_for_Unusual_Document_Trail_-_Bloomberg.pdf",
      "search": "https://www.bloomberg.com/search?query=Radiant%20World%20Founder%20Blames%20Glencore%20for%20%E2%80%98Unusual%E2%80%99%20Document%20Trail"
-    },
-    {
-     "title": "Russia Resumes Crude Shipments to Syria After Halting in Summer",
-     "date": "2026-12-15T13:06:54Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Russia_Resumes_Crude_Shipments_to_Syria_After_Halting_in_Summer_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=Russia%20Resumes%20Crude%20Shipments%20to%20Syria%20After%20Halting%20in%20Summer"
-    },
-    {
-     "title": "Spies Across Europe See Russia Wanting Chaos Without Wider War",
-     "date": "2026-12-15T13:06:54Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Spies_Across_Europe_See_Russia_Wanting_Chaos_Without_Wider_War_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=Spies%20Across%20Europe%20See%20Russia%20Wanting%20Chaos%20Without%20Wider%20War"
-    },
-    {
-     "title": "Tanker Rates on Key Route Hit Three-Month Low Despite Attacks",
-     "date": "2026-12-15T13:06:54Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Tanker_Rates_on_Key_Route_Hit_Three-Month_Low_Despite_Attacks_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=Tanker%20Rates%20on%20Key%20Route%20Hit%20Three-Month%20Low%20Despite%20Attacks"
-    },
-    {
-     "title": "Tankers Head Back to Oil-Transfer Hubs Near Hormuz Despite Risks",
-     "date": "2026-12-15T13:06:54Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Tankers_Head_Back_to_Oil-Transfer_Hubs_Near_Hormuz_Despite_Risks_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=Tankers%20Head%20Back%20to%20Oil-Transfer%20Hubs%20Near%20Hormuz%20Despite%20Risks"
-    },
-    {
-     "title": "Top Australian Pension Weighs London FX Desk to Boost Returns",
-     "date": "2026-12-15T13:06:54Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Top_Australian_Pension_Weighs_London_FX_Desk_to_Boost_Returns_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=Top%20Australian%20Pension%20Weighs%20London%20FX%20Desk%20to%20Boost%20Returns"
-    },
-    {
-     "title": "Trump Wraps Debut G20 Day After Putting China’s Xi in Spotlight",
-     "date": "2026-12-15T13:06:54Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Trump_Wraps_Debut_G20_Day_After_Putting_Chinas_Xi_in_Spotlight_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=Trump%20Wraps%20Debut%20G20%20Day%20After%20Putting%20China%E2%80%99s%20Xi%20in%20Spotlight"
-    },
-    {
-     "title": "ECB Endorses De Cos to Take Over From Lagarde as President",
-     "date": "2026-12-14T20:06:59Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/ECB_Endorses_De_Cos_to_Take_Over_From_Lagarde_as_President_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=ECB%20Endorses%20De%20Cos%20to%20Take%20Over%20From%20Lagarde%20as%20President"
-    },
-    {
-     "title": "Finland's Stubb Says Putin, Zelenskyy Must Meet for War to End",
-     "date": "2026-12-14T20:06:59Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Finland_s_Stubb_Says_Putin_Zelenskyy_Must_Meet_for_War_to_End_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=Finland%27s%20Stubb%20Says%20Putin%2C%20Zelenskyy%20Must%20Meet%20for%20War%20to%20End"
-    },
-    {
-     "title": "Indian Inflation, Record Trade Deficit Keep RBI Under Pressure",
-     "date": "2026-12-14T20:06:59Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Indian_Inflation_Record_Trade_Deficit_Keep_RBI_Under_Pressure_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=Indian%20Inflation%2C%20Record%20Trade%20Deficit%20Keep%20RBI%20Under%20Pressure"
-    },
-    {
-     "title": "Nvidia's Huang Plans to Attend Dinner With Trump at G20 Summit",
-     "date": "2026-12-14T20:06:59Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": "https://github.com/guado77/market-desk-private/blob/main/bloomberg/Nvidia_s_Huang_Plans_to_Attend_Dinner_With_Trump_at_G20_Summit_-_Bloomberg.pdf",
-     "search": "https://www.bloomberg.com/search?query=Nvidia%27s%20Huang%20Plans%20to%20Attend%20Dinner%20With%20Trump%20at%20G20%20Summit"
     }
    ],
    "error": null,
    "hero": null,
-   "updated": "2026-12-20T20:06:29Z"
+   "updated": "2026-12-21T13:19:13Z"
   },
   {
    "id": "spg",
