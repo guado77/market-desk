@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T13:40:20Z",
+ "generated_at": "2026-12-21T16:01:50Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -2155,13 +2155,27 @@
    ],
    "papers": [
     {
+     "title": "wp1407 inflation households and central banks around world",
+     "path": "assets/bis/2026-12-15-wp1407-inflation-households-and-central-banks-around-world.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": "2026-12-21",
+     "date": "2026-12-21T11:00:00Z",
+     "size": 2069264,
+     "sha": "0c30fcc7c9bfdaa06ec2f6eadcf1747dd4f7c6c3",
+     "source": "dati/pdf/ingresso/2026-12-15-wp1407-inflation-households-and-central-banks-around-world.pdf",
+     "name_orig": "2026-12-15-wp1407-inflation-households-and-central-banks-around-world.pdf",
+     "credit": "BIS"
+    },
+    {
      "title": "bispap178 africas domestic debt markets costs maturities responses shocks",
      "path": "assets/bis/2026-12-17-bispap178-africas-domestic-debt-markets-costs-maturities-responses-shocks.pdf",
      "url": null,
      "fonte": null,
      "authors": null,
-     "pubdate": null,
-     "date": "2026-12-17T11:00:00Z",
+     "pubdate": "2026-12-21",
+     "date": "2026-12-21T11:00:00Z",
      "size": 1430299,
      "sha": "8fd0028d62f21ce0141edfcdba12c5ac604b6bae",
      "source": "dati/pdf/ingresso/2026-12-17-bispap178-africas-domestic-debt-markets-costs-maturities-responses-shocks.pdf",
@@ -2194,20 +2208,6 @@
      "sha": "a0fa92e3cf17322e65c18d990f6c020070866b01",
      "source": "dati/pdf/elaborati/2026-12-15-speech-snb-schlegel-introductory-remarks-governing-board-news-conference.pdf",
      "name_orig": "2026-12-15-speech-snb-schlegel-introductory-remarks-governing-board-news-conference.pdf",
-     "credit": "BIS"
-    },
-    {
-     "title": "wp1407 inflation households and central banks around world",
-     "path": "assets/bis/2026-12-15-wp1407-inflation-households-and-central-banks-around-world.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": null,
-     "date": "2026-12-15T11:00:00Z",
-     "size": 2069264,
-     "sha": "0c30fcc7c9bfdaa06ec2f6eadcf1747dd4f7c6c3",
-     "source": "dati/pdf/ingresso/2026-12-15-wp1407-inflation-households-and-central-banks-around-world.pdf",
-     "name_orig": "2026-12-15-wp1407-inflation-households-and-central-banks-around-world.pdf",
      "credit": "BIS"
     },
     {
@@ -2438,7 +2438,7 @@
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-17T11:00:00Z"
+   "updated": "2026-12-21T11:00:00Z"
   },
   {
    "id": "imf",
