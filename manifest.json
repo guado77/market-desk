@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T09:45:22Z",
+ "generated_at": "2026-12-21T11:14:03Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -2155,6 +2155,20 @@
    ],
    "papers": [
     {
+     "title": "bispap178 africas domestic debt markets costs maturities responses shocks",
+     "path": "assets/bis/2026-12-17-bispap178-africas-domestic-debt-markets-costs-maturities-responses-shocks.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-17T11:00:00Z",
+     "size": 1430299,
+     "sha": "8fd0028d62f21ce0141edfcdba12c5ac604b6bae",
+     "source": "dati/pdf/ingresso/2026-12-17-bispap178-africas-domestic-debt-markets-costs-maturities-responses-shocks.pdf",
+     "name_orig": "2026-12-17-bispap178-africas-domestic-debt-markets-costs-maturities-responses-shocks.pdf",
+     "credit": "BIS"
+    },
+    {
      "title": "Monetary Policy Decision",
      "path": "assets/bis/2026-12-15-speech-boc-macklem-monetary-policy-decision.pdf",
      "url": "https://www.bis.org/speeches/20260916-monetary-policy-decision",
@@ -2180,6 +2194,20 @@
      "sha": "a0fa92e3cf17322e65c18d990f6c020070866b01",
      "source": "dati/pdf/elaborati/2026-12-15-speech-snb-schlegel-introductory-remarks-governing-board-news-conference.pdf",
      "name_orig": "2026-12-15-speech-snb-schlegel-introductory-remarks-governing-board-news-conference.pdf",
+     "credit": "BIS"
+    },
+    {
+     "title": "wp1407 inflation households and central banks around world",
+     "path": "assets/bis/2026-12-15-wp1407-inflation-households-and-central-banks-around-world.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-15T11:00:00Z",
+     "size": 2069264,
+     "sha": "0c30fcc7c9bfdaa06ec2f6eadcf1747dd4f7c6c3",
+     "source": "dati/pdf/ingresso/2026-12-15-wp1407-inflation-households-and-central-banks-around-world.pdf",
+     "name_orig": "2026-12-15-wp1407-inflation-households-and-central-banks-around-world.pdf",
      "credit": "BIS"
     },
     {
@@ -2405,40 +2433,12 @@
      "source": "dati/pdf/elaborati/2026-10-16-wp1383-offshore-forwards-exchange-rate-transmission-emerging-markets.pdf",
      "name_orig": "2026-10-16-wp1383-offshore-forwards-exchange-rate-transmission-emerging-markets.pdf",
      "credit": "BIS"
-    },
-    {
-     "title": "Basel Committee finalises measures to address window-dressing in the G-SIB framework and consults on G-SIB methodology review | Bank for International Settlements",
-     "path": "assets/bis/Basel_Committee_finalises_measures_to_address_window-dressing_in_the_G-SIB_framework_and_consults_on_G-SIB_met_xafhp2iapff.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-19",
-     "date": "2026-10-19T10:00:00Z",
-     "size": 345510,
-     "sha": "40f7603f76d074a8b1d3f000951cd4f1da6567b4",
-     "source": "dati/pdf/elaborati/Basel Committee finalises measures to address window-dressing in the G-SIB framework and consults on G-SIB met (xafhp2iapff).pdf",
-     "name_orig": "Basel Committee finalises measures to address window-dressing in the G-SIB framework and consults on G-SIB met (xafhp2iapff).pdf",
-     "credit": "BIS"
-    },
-    {
-     "title": "Cross-border payments as a necessity for Africa's resilience and economic transformation | Bank for International Settlements",
-     "path": "assets/bis/Cross-border_payments_as_a_necessity_for_Africa_s_resilience_and_economic_transformation.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-19",
-     "date": "2026-10-19T10:00:00Z",
-     "size": 473128,
-     "sha": "fbe82fd07034593aa5251ae649c24716f45c553d",
-     "source": "dati/pdf/elaborati/Cross-border payments as a necessity for Africa's resilience and economic transformation.pdf",
-     "name_orig": "Cross-border payments as a necessity for Africa's resilience and economic transformation.pdf",
-     "credit": "BIS"
     }
    ],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-16T11:00:00Z"
+   "updated": "2026-12-17T11:00:00Z"
   },
   {
    "id": "imf",
