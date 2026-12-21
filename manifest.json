@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T23:55:37Z",
+ "generated_at": "2026-12-21T00:37:23Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1787,6 +1787,17 @@
    "credit": null,
    "files": [
     {
+     "name": "serale-2026-12-20.pdf",
+     "name_orig": "serale-2026-12-20.pdf",
+     "path": "assets/zerohedge/serale-2026-12-20.pdf",
+     "type": "pdf",
+     "date": "2026-12-21T00:21:11Z",
+     "size": 303383,
+     "sha": "8a00978e616fdf0ae41c01fb6040baf8fa1bfb20",
+     "source": "artifact:zh-wrap/serale/serale-2026-12-20.pdf",
+     "artifact": 17395263798
+    },
+    {
      "name": "serale-2026-12-19.pdf",
      "name_orig": "serale-2026-12-19.pdf",
      "path": "assets/zerohedge/serale-2026-12-19.pdf",
@@ -1807,24 +1818,13 @@
      "sha": "27473bcfbfa30e451f5e48d270888644bba53af7",
      "source": "artifact:zh-wrap/serale/serale-2026-12-18.pdf",
      "artifact": 17319917524
-    },
-    {
-     "name": "serale-2026-12-17.pdf",
-     "name_orig": "serale-2026-12-17.pdf",
-     "path": "assets/zerohedge/serale-2026-12-17.pdf",
-     "type": "pdf",
-     "date": "2026-12-17T11:00:00Z",
-     "size": 293097,
-     "sha": "287a710f6240ef3caca021c590c882103fd4139d",
-     "source": "artifact:zh-wrap/serale/serale-2026-12-17.pdf",
-     "artifact": 17377553768
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-20T17:13:52Z"
+   "updated": "2026-12-21T00:21:11Z"
   },
   {
    "id": "fed",
@@ -2908,14 +2908,16 @@
    17280363626,
    17282816515,
    17306226388,
+   17317516240,
    17322108643,
    17337810153,
    17362226960,
-   17379503179
+   17379503179,
+   17397105166
   ]
  },
  "monitor": {
-  "generato": "2026-12-20T22:48:37.654997+00:00",
+  "generato": "2026-12-21T00:23:30.238068+00:00",
   "workflow": {
    "market-wrap/market-wrap.yml": {
     "nomi": [
@@ -3125,8 +3127,8 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "zh.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-20T17:13:49+00:00",
-    "esito": "attesa",
+    "ultima_uscita": "2026-12-21T00:21:08+00:00",
+    "esito": "ritardo",
     "slot": "2026-12-20T23:00:00+01:00",
     "condizionale": false,
     "manuale": null,
@@ -3197,7 +3199,7 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "ecb.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-20T22:18:39+00:00",
+    "ultima_uscita": "2026-12-20T23:18:55+00:00",
     "esito": "ritardo",
     "slot": "2026-12-20T21:07:00+01:00",
     "condizionale": true,
@@ -3217,7 +3219,7 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "ep.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-20T22:45:56+00:00",
+    "ultima_uscita": "2026-12-20T23:49:15+00:00",
     "esito": "ritardo",
     "slot": "2026-12-20T21:37:00+01:00",
     "condizionale": true,
@@ -3501,8 +3503,7 @@
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/dts.yml",
-    "forzato": "2026-12-20T22:48:37.654997+00:00"
+    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/dts.yml"
    },
    "imf-spglobal-wrap_/cbo.yml": {
     "nomi": [
@@ -3608,9 +3609,7 @@
    ],
    "dal": "2026-12-20T22:46:24+00:00"
   },
-  "forzati": [
-   "imf-spglobal-wrap_/dts.yml"
-  ]
+  "forzati": []
  },
  "edizione": {
   "nome": "mattina",
