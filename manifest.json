@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T21:47:17Z",
+ "generated_at": "2026-12-21T22:13:28Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1871,6 +1871,20 @@
    ],
    "papers": [
     {
+     "title": "federalreserve capital requirement gsib maintained 2026 levels",
+     "path": "assets/fed/2026-12-21-federalreserve-capital-requirement-gsib-maintained-2026-levels.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-21T11:00:00Z",
+     "size": 497949,
+     "sha": "c9d9ba948a2a4d55546d0a76317366ab7cbd8106",
+     "source": "dati/pdf/ingresso/2026-12-21-federalreserve-capital-requirement-gsib-maintained-2026-levels.pdf",
+     "name_orig": "2026-12-21-federalreserve-capital-requirement-gsib-maintained-2026-levels.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
      "title": "Should We Be Confident about Consumer Confidence’s Ability to Predict Spending?",
      "path": "assets/fed/2026-11-25-stlouisfed-ote-consumer-confidence-ability-to-predict-spending.pdf",
      "url": "https://www.stlouisfed.org/on-the-economy/2026/nov/consumer-confidence-ability-predict-spending",
@@ -2135,26 +2149,12 @@
      "source": "dati/pdf/elaborati/2026-10-05-nyfed-lse-insured-but-still-on-the-hook-homeowners-insurance.pdf",
      "name_orig": "2026-10-05-nyfed-lse-insured-but-still-on-the-hook-homeowners-insurance.pdf",
      "credit": "Federal Reserve"
-    },
-    {
-     "title": "Consumption, Savings, and Earnings Responses to Financial Windfalls",
-     "path": "assets/fed/2026-10-05-nyfed-sr1208-financial-windfalls-consumption-savings.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "Rajashri Chakrabarti",
-     "pubdate": "2026-10-06",
-     "date": "2026-10-06T10:00:00Z",
-     "size": 1957898,
-     "sha": "06bfe50764a0a660f6d8db80f81c047ad0a44719",
-     "source": "dati/pdf/elaborati/2026-10-05-nyfed-sr1208-financial-windfalls-consumption-savings.pdf",
-     "name_orig": "2026-10-05-nyfed-sr1208-financial-windfalls-consumption-savings.pdf",
-     "credit": "Federal Reserve"
     }
    ],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-11-26T11:00:00Z"
+   "updated": "2026-12-21T11:00:00Z"
   },
   {
    "id": "bis",
@@ -2956,7 +2956,8 @@
    17441764389,
    17462722374,
    17474864043,
-   17479944839
+   17479944839,
+   17485457244
   ]
  },
  "monitor": {
