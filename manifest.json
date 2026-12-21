@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T20:24:41Z",
+ "generated_at": "2026-12-21T20:46:15Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1622,11 +1622,11 @@
      "name_orig": "serale-2026-12-20.pdf",
      "path": "assets/ep-think-tank/serale-2026-12-20.pdf",
      "type": "pdf",
-     "date": "2026-12-21T19:40:44Z",
+     "date": "2026-12-21T20:41:02Z",
      "size": 303383,
      "sha": "8a00978e616fdf0ae41c01fb6040baf8fa1bfb20",
      "source": "artifact:ep-wrap/serale/serale-2026-12-20.pdf",
-     "artifact": 17473266744
+     "artifact": 17478527282
     },
     {
      "name": "serale-2026-12-19.pdf",
@@ -1655,7 +1655,7 @@
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-21T19:40:44Z"
+   "updated": "2026-12-21T20:41:02Z"
   },
   {
    "id": "eurostat",
@@ -1718,11 +1718,11 @@
      "name_orig": "serale-2026-12-20.pdf",
      "path": "assets/istat/serale-2026-12-20.pdf",
      "type": "pdf",
-     "date": "2026-12-21T20:00:15Z",
+     "date": "2026-12-21T20:44:28Z",
      "size": 303383,
      "sha": "8a00978e616fdf0ae41c01fb6040baf8fa1bfb20",
      "source": "artifact:istat-wrap/serale/serale-2026-12-20.pdf",
-     "artifact": 17475336304
+     "artifact": 17476958951
     },
     {
      "name": "serale-2026-12-19.pdf",
@@ -1733,7 +1733,7 @@
      "size": 303000,
      "sha": "4096cac85fcd9d22db364c5732275947cb3af7ee",
      "source": "artifact:istat-wrap/serale/serale-2026-12-19.pdf",
-     "artifact": 17475336304
+     "artifact": 17476958951
     },
     {
      "name": "serale-2026-12-18.pdf",
@@ -1751,7 +1751,7 @@
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-21T20:00:15Z"
+   "updated": "2026-12-21T20:44:28Z"
   },
   {
    "id": "press-corner",
@@ -2919,6 +2919,7 @@
    17200471886,
    17221952624,
    17235320967,
+   17245247605,
    17245698286,
    17246240770,
    17250024746,
@@ -2935,6 +2936,7 @@
    17280363626,
    17282816515,
    17294997340,
+   17295088481,
    17295146930,
    17306226388,
    17317516240,
