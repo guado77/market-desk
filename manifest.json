@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T21:46:59Z",
+ "generated_at": "2026-12-22T22:12:58Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -585,55 +585,55 @@
    "credit": null,
    "files": [
     {
+     "name": "market_wrap_analisi.png",
+     "name_orig": "market_wrap_analisi.png",
+     "path": "assets/pun-wrap/market_wrap_analisi.png",
+     "type": "png",
+     "date": "2026-12-22T22:08:26Z",
+     "size": 698422,
+     "sha": "17880870bedbdb9c0e4bcf868301bbbd90e23bc7",
+     "source": "artifact:pun-wrap-immagini/market_wrap_analisi.png",
+     "artifact": 17599664030
+    },
+    {
      "name": "market_wrap_bolletta.png",
      "name_orig": "market_wrap_bolletta.png",
      "path": "assets/pun-wrap/market_wrap_bolletta.png",
      "type": "png",
-     "date": "2026-12-22T09:09:07Z",
-     "size": 159049,
-     "sha": "9e3ba68cbbcd9700f57d0417b510c8dc1350bf41",
+     "date": "2026-12-22T22:08:26Z",
+     "size": 159097,
+     "sha": "afa6908e06b5f9c3624741b4f14ddbdb8f5845e3",
      "source": "artifact:pun-wrap-immagini/market_wrap_bolletta.png",
-     "artifact": 17529449306
+     "artifact": 17599664030
     },
     {
      "name": "market_wrap_fondamentali.png",
      "name_orig": "market_wrap_fondamentali.png",
      "path": "assets/pun-wrap/market_wrap_fondamentali.png",
      "type": "png",
-     "date": "2026-12-22T09:09:07Z",
+     "date": "2026-12-22T22:08:26Z",
      "size": 83201,
      "sha": "43f1fcefa20e62869929a470add85db6ced25b0c",
      "source": "artifact:pun-wrap-immagini/market_wrap_fondamentali.png",
-     "artifact": 17529449306
+     "artifact": 17599664030
     },
     {
      "name": "market_wrap_gme.png",
      "name_orig": "market_wrap_gme.png",
      "path": "assets/pun-wrap/market_wrap_gme.png",
      "type": "png",
-     "date": "2026-12-22T09:09:07Z",
-     "size": 493320,
-     "sha": "015c76079bc62271b2b7a1407cb0b9704a130d7e",
+     "date": "2026-12-22T22:08:26Z",
+     "size": 517332,
+     "sha": "7277f6ab5d20958190fae805f49f8623859cb55b",
      "source": "artifact:pun-wrap-immagini/market_wrap_gme.png",
-     "artifact": 17529449306
-    },
-    {
-     "name": "market_wrap_analisi.png",
-     "name_orig": "market_wrap_analisi.png",
-     "path": "assets/pun-wrap/market_wrap_analisi.png",
-     "type": "png",
-     "date": "2026-12-22T09:09:07Z",
-     "size": 696496,
-     "sha": "f9e3aaea09233bfc30f75994e8391faa95c5dcfa",
-     "source": "artifact:pun-wrap-immagini/market_wrap_analisi.png",
-     "artifact": 17529449306
+     "artifact": 17599664030
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": "assets/pun-wrap/market_wrap_analisi.png",
-   "updated": "2026-12-22T09:09:07Z"
+   "updated": "2026-12-22T22:08:26Z"
   },
   {
    "id": "pun-diagnosi",
@@ -1361,11 +1361,22 @@
      "name_orig": "serale-2026-12-21.pdf",
      "path": "assets/analysis-corner/serale-2026-12-21.pdf",
      "type": "pdf",
-     "date": "2026-12-22T21:07:46Z",
+     "date": "2026-12-22T22:09:51Z",
      "size": 308348,
      "sha": "b5eb7856442ecae3d58b4c0d4ac2348c2640e77b",
      "source": "artifact:analysis-corner/serale/serale-2026-12-21.pdf",
-     "artifact": 17594671349
+     "artifact": 17599407251
+    },
+    {
+     "name": "serale-2026-12-22.pdf",
+     "name_orig": "serale-2026-12-22.pdf",
+     "path": "assets/analysis-corner/serale-2026-12-22.pdf",
+     "type": "pdf",
+     "date": "2026-12-22T22:09:51Z",
+     "size": 309190,
+     "sha": "f0ffebc290e1fd639e7a501a950ba5e31dad860f",
+     "source": "artifact:analysis-corner/serale/serale-2026-12-22.pdf",
+     "artifact": 17599407251
     },
     {
      "name": "serale-2026-12-20.pdf",
@@ -1376,25 +1387,14 @@
      "size": 303383,
      "sha": "8a00978e616fdf0ae41c01fb6040baf8fa1bfb20",
      "source": "artifact:analysis-corner/serale/serale-2026-12-20.pdf",
-     "artifact": 17594671349
-    },
-    {
-     "name": "serale-2026-12-19.pdf",
-     "name_orig": "serale-2026-12-19.pdf",
-     "path": "assets/analysis-corner/serale-2026-12-19.pdf",
-     "type": "pdf",
-     "date": "2026-12-19T11:00:00Z",
-     "size": 303000,
-     "sha": "4096cac85fcd9d22db364c5732275947cb3af7ee",
-     "source": "artifact:analysis-corner/serale/serale-2026-12-19.pdf",
-     "artifact": 17594671349
+     "artifact": 17599407251
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-22T21:07:46Z"
+   "updated": "2026-12-22T22:09:51Z"
   },
   {
    "id": "cbo",
@@ -2913,6 +2913,7 @@
    17178704778,
    17179541328,
    17182310226,
+   17183038909,
    17183333888,
    17199024408,
    17199763052,
@@ -2979,6 +2980,7 @@
    17515196207,
    17516699658,
    17522984330,
+   17529449306,
    17530812608,
    17539950801,
    17551763033,
