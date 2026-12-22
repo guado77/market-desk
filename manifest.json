@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T10:14:21Z",
+ "generated_at": "2026-12-22T11:14:43Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1718,11 +1718,11 @@
      "name_orig": "serale-2026-12-21.pdf",
      "path": "assets/istat/serale-2026-12-21.pdf",
      "type": "pdf",
-     "date": "2026-12-22T06:08:30Z",
+     "date": "2026-12-22T11:03:20Z",
      "size": 308348,
      "sha": "b5eb7856442ecae3d58b4c0d4ac2348c2640e77b",
      "source": "artifact:istat-wrap/serale/serale-2026-12-21.pdf",
-     "artifact": 17517720958
+     "artifact": 17539756184
     },
     {
      "name": "serale-2026-12-20.pdf",
@@ -1744,14 +1744,14 @@
      "size": 303000,
      "sha": "4096cac85fcd9d22db364c5732275947cb3af7ee",
      "source": "artifact:istat-wrap/serale/serale-2026-12-19.pdf",
-     "artifact": 17517720958
+     "artifact": 17539756184
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-22T06:08:30Z"
+   "updated": "2026-12-22T11:03:20Z"
   },
   {
    "id": "press-corner",
@@ -2932,6 +2932,7 @@
    17273749239,
    17274034516,
    17274608762,
+   17276190814,
    17277700073,
    17278594795,
    17279250122,
@@ -2968,7 +2969,8 @@
    17515196207,
    17516699658,
    17522984330,
-   17530812608
+   17530812608,
+   17539950801
   ]
  },
  "monitor": {
