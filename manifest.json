@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T22:17:13Z",
+ "generated_at": "2026-12-22T22:23:14Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1885,6 +1885,20 @@
      "credit": "Federal Reserve"
     },
     {
+     "title": "stlouisfed ote banking analytics reciprocal deposits surpassed 500 billion q3",
+     "path": "assets/fed/2026-12-22-stlouisfed-ote-banking-analytics-reciprocal-deposits-surpassed-500-billion-q3.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-22T11:00:00Z",
+     "size": 153154,
+     "sha": "9cbb4a073b637b6984091029a2f10fe56a4815b1",
+     "source": "dati/pdf/ingresso/2026-12-22-stlouisfed-ote-banking-analytics-reciprocal-deposits-surpassed-500-billion-q3.pdf",
+     "name_orig": "2026-12-22-stlouisfed-ote-banking-analytics-reciprocal-deposits-surpassed-500-billion-q3.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
      "title": "nyfed sce labor market survey november 2026",
      "path": "assets/fed/2026-12-21-nyfed-sce-labor-market-survey-november-2026.pdf",
      "url": null,
@@ -2134,20 +2148,6 @@
      "sha": "75e80b7fc797ac55dba9d56dbe2863ceb2c1a021",
      "source": "dati/pdf/elaborati/2026-10-06-nyfed-lse-how-fast-tariffs-pass-through-consumer-prices.pdf",
      "name_orig": "2026-10-06-nyfed-lse-how-fast-tariffs-pass-through-consumer-prices.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "Silos, Storefronts, and Skills: A Two-Day Look at North Central Pennsylvania's Economy",
-     "path": "assets/fed/2026-10-06-philadelphiafed-north-central-pennsylvania-economy-tour.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-07",
-     "date": "2026-10-07T10:00:00Z",
-     "size": 2134524,
-     "sha": "f891eedcad6ba4489d42c6f69c2ff16ca37a59de",
-     "source": "dati/pdf/elaborati/2026-10-06-philadelphiafed-north-central-pennsylvania-economy-tour.pdf",
-     "name_orig": "2026-10-06-philadelphiafed-north-central-pennsylvania-economy-tour.pdf",
      "credit": "Federal Reserve"
     }
    ],
