@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T07:41:37Z",
+ "generated_at": "2026-12-22T07:47:58Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -589,51 +589,51 @@
      "name_orig": "market_wrap_analisi.png",
      "path": "assets/pun-wrap/market_wrap_analisi.png",
      "type": "png",
-     "date": "2026-12-22T06:08:12Z",
-     "size": 690623,
-     "sha": "e53ccfb97061d1bd8d11b1dd08f40faa0c34b2cc",
+     "date": "2026-12-22T07:41:30Z",
+     "size": 694106,
+     "sha": "0970b571aa45e09bfc9673cf5232a77716fe9671",
      "source": "artifact:pun-wrap-immagini/market_wrap_analisi.png",
-     "artifact": 17516699658
+     "artifact": 17522984330
     },
     {
      "name": "market_wrap_bolletta.png",
      "name_orig": "market_wrap_bolletta.png",
      "path": "assets/pun-wrap/market_wrap_bolletta.png",
      "type": "png",
-     "date": "2026-12-22T06:08:12Z",
-     "size": 159077,
-     "sha": "c6fad50148a78b9978819851a9f20f31da73f667",
+     "date": "2026-12-22T07:41:30Z",
+     "size": 159122,
+     "sha": "46d303ce3c0ab8f360c9df9a000db3bbed8b87c0",
      "source": "artifact:pun-wrap-immagini/market_wrap_bolletta.png",
-     "artifact": 17516699658
+     "artifact": 17522984330
     },
     {
      "name": "market_wrap_fondamentali.png",
      "name_orig": "market_wrap_fondamentali.png",
      "path": "assets/pun-wrap/market_wrap_fondamentali.png",
      "type": "png",
-     "date": "2026-12-22T06:08:12Z",
+     "date": "2026-12-22T07:41:30Z",
      "size": 83201,
      "sha": "43f1fcefa20e62869929a470add85db6ced25b0c",
      "source": "artifact:pun-wrap-immagini/market_wrap_fondamentali.png",
-     "artifact": 17516699658
+     "artifact": 17522984330
     },
     {
      "name": "market_wrap_gme.png",
      "name_orig": "market_wrap_gme.png",
      "path": "assets/pun-wrap/market_wrap_gme.png",
      "type": "png",
-     "date": "2026-12-22T06:08:12Z",
+     "date": "2026-12-22T07:41:30Z",
      "size": 493320,
      "sha": "015c76079bc62271b2b7a1407cb0b9704a130d7e",
      "source": "artifact:pun-wrap-immagini/market_wrap_gme.png",
-     "artifact": 17516699658
+     "artifact": 17522984330
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": "assets/pun-wrap/market_wrap_analisi.png",
-   "updated": "2026-12-22T06:08:12Z"
+   "updated": "2026-12-22T07:41:30Z"
   },
   {
    "id": "pun-diagnosi",
@@ -2965,11 +2965,12 @@
    17474864043,
    17479944839,
    17485457244,
-   17515196207
+   17515196207,
+   17516699658
   ]
  },
  "monitor": {
-  "generato": "2026-12-22T07:39:30.919965+00:00",
+  "generato": "2026-12-22T07:44:06.587148+00:00",
   "workflow": {
    "market-wrap/market-wrap.yml": {
     "nomi": [
@@ -3139,7 +3140,7 @@
     "repo": "pun-wrap",
     "workflow": "pun-wrap.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-22T06:08:08+00:00",
+    "ultima_uscita": "2026-12-22T07:41:27+00:00",
     "esito": "mancata",
     "slot": "2026-12-21T23:00:00+01:00",
     "condizionale": false,
@@ -3150,8 +3151,7 @@
      "url": "https://github.com/guado77/pun-wrap/actions/runs/42847644646",
      "passo": "Segna uscita e salva storico"
     },
-    "url": "https://github.com/guado77/pun-wrap/actions/workflows/pun-wrap.yml",
-    "rilanciato": "2026-12-22T07:39:30.919965+00:00"
+    "url": "https://github.com/guado77/pun-wrap/actions/workflows/pun-wrap.yml"
    },
    "hicp-wrap/aggiorna.yml": {
     "nomi": [
@@ -3389,10 +3389,9 @@
     "slot": "2026-12-21T23:00:00+01:00",
     "condizionale": false,
     "manuale": null,
-    "run_in_corso": 0,
+    "run_in_corso": 1,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/fi-wrap/actions/workflows/fi-giornaliero.yml",
-    "rilanciato": "2026-12-22T07:39:30.919965+00:00"
+    "url": "https://github.com/guado77/fi-wrap/actions/workflows/fi-giornaliero.yml"
    },
    "desk/update-wrap.yml": {
     "nomi": [
