@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T05:18:19Z",
+ "generated_at": "2026-12-22T05:31:40Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -2473,6 +2473,34 @@
    "files": [],
    "papers": [
     {
+     "title": "Corporate Bond Issuance and the Repricing of Sovereign Debt",
+     "path": "assets/imf/Corporate_Bond_Issuance_and_the_Repricing_of_Sovereign_Debt.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-22T05:29:53Z",
+     "size": 10113330,
+     "sha": "5f9b24d6f1f6582283fffcba6cd31ea7719c5f8b",
+     "source": "articoli/imf/Corporate Bond Issuance and the Repricing of Sovereign Debt.pdf",
+     "name_orig": "Corporate Bond Issuance and the Repricing of Sovereign Debt.pdf",
+     "credit": "IMF"
+    },
+    {
+     "title": "Investment Now, Productivity Later How Central Banks Assess and Use Artificial Intelligence",
+     "path": "assets/imf/Investment_Now_Productivity_Later_How_Central_Banks_Assess_and_Use_Artificial_Intelligence.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-22T05:29:53Z",
+     "size": 3892236,
+     "sha": "d1f07dd972a11072efc7cfb14f8f53c59da29f0d",
+     "source": "articoli/imf/Investment Now, Productivity Later How Central Banks Assess and Use Artificial Intelligence.pdf",
+     "name_orig": "Investment Now, Productivity Later How Central Banks Assess and Use Artificial Intelligence.pdf",
+     "credit": "IMF"
+    },
+    {
      "title": "AI Driven Insights into Bank Credit Conditions Evidence from Earnings Call Transcripts",
      "path": "assets/imf/AI-Driven_Insights_into_Bank_Credit_Conditions_Evidence_from_Earnings_Call_Transcripts.pdf",
      "url": null,
@@ -2723,40 +2751,12 @@
      "source": "articoli/imf/Australia Selected Issues.pdf",
      "name_orig": "Australia Selected Issues.pdf",
      "credit": "IMF"
-    },
-    {
-     "title": "IMF Data Quality Assessment Framework 3.0",
-     "path": "assets/imf/IMF_Data_Quality_Assessment_Framework_3.0.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": null,
-     "date": "2026-11-26T05:39:41Z",
-     "size": 3310237,
-     "sha": "23d93f54f1149abcf4f7d9ed35d9dc4fbb151af7",
-     "source": "articoli/imf/IMF Data Quality Assessment Framework 3.0.pdf",
-     "name_orig": "IMF Data Quality Assessment Framework 3.0.pdf",
-     "credit": "IMF"
-    },
-    {
-     "title": "The Macroeconomic Impact of Refugee Flows in the Middle East and Central Asia",
-     "path": "assets/imf/The_Macroeconomic_Impact_of_Refugee_Flows_in_the_Middle_East_and_Central_Asia.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": null,
-     "date": "2026-11-24T05:36:28Z",
-     "size": 11661463,
-     "sha": "a1259ddfabab94af05e253f5071c7969137ce632",
-     "source": "articoli/imf/The Macroeconomic Impact of Refugee Flows in the Middle East and Central Asia.pdf",
-     "name_orig": "The Macroeconomic Impact of Refugee Flows in the Middle East and Central Asia.pdf",
-     "credit": "IMF"
     }
    ],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-19T05:31:31Z"
+   "updated": "2026-12-22T05:29:53Z"
   }
  ],
  "excluded": {
