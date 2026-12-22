@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T07:47:58Z",
+ "generated_at": "2026-12-22T07:54:24Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -466,29 +466,29 @@
      "name_orig": "fixed-income-giornaliero.png",
      "path": "assets/fi-giornaliero/fixed-income-giornaliero.png",
      "type": "png",
-     "date": "2026-12-22T06:11:50Z",
-     "size": 375118,
-     "sha": "98e8cb6c71e5349703f1d9da08eea97023c23207",
+     "date": "2026-12-22T07:45:23Z",
+     "size": 372892,
+     "sha": "4a57e78a98a98c90487c8b082055ab288363524a",
      "source": "artifact:prova-fixed-income-giornaliero/fixed-income-giornaliero.png",
-     "artifact": 17517850384
+     "artifact": 17522429452
     },
     {
      "name": "fixed-income-giornaliero.pdf",
      "name_orig": "fixed-income-giornaliero.pdf",
      "path": "assets/fi-giornaliero/fixed-income-giornaliero.pdf",
      "type": "pdf",
-     "date": "2026-12-22T06:11:50Z",
-     "size": 23685,
-     "sha": "957771f9338bcb8571d4b5879a903b9006968060",
+     "date": "2026-12-22T07:45:23Z",
+     "size": 23688,
+     "sha": "ac52ee6521b8f2c838bbfe409d2a527358c2fa98",
      "source": "artifact:prova-fixed-income-giornaliero/fixed-income-giornaliero.pdf",
-     "artifact": 17517850384
+     "artifact": 17522429452
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": "assets/fi-giornaliero/fixed-income-giornaliero.png",
-   "updated": "2026-12-22T06:11:50Z"
+   "updated": "2026-12-22T07:45:23Z"
   },
   {
    "id": "ice-evening-wrap",
