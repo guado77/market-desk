@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T02:41:42Z",
+ "generated_at": "2026-12-22T02:46:21Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -207,6 +207,17 @@
    "credit": null,
    "files": [
     {
+     "name": "card-2026-12-22-0241Z.png",
+     "name_orig": "card-2026-12-22-0241Z.png",
+     "path": "assets/desk/card-2026-12-22-0241Z.png",
+     "type": "png",
+     "date": "2026-12-22T02:41:00Z",
+     "size": 140174,
+     "sha": "a888c7f58c74529b2bdd6da16e89c1350c7c73e5",
+     "source": "out/card-2026-12-22-0241Z.png",
+     "artifact": null
+    },
+    {
      "name": "card-2026-12-19-0030Z.png",
      "name_orig": "card-2026-12-19-0030Z.png",
      "path": "assets/desk/card-2026-12-19-0030Z.png",
@@ -249,24 +260,13 @@
      "sha": "d7ffcb8c5dad696a8a2e235300b80c67a6c9f12b",
      "source": "out/card-2026-12-16-0930Z.png",
      "artifact": null
-    },
-    {
-     "name": "card-2026-12-16-0606Z.png",
-     "name_orig": "card-2026-12-16-0606Z.png",
-     "path": "assets/desk/card-2026-12-16-0606Z.png",
-     "type": "png",
-     "date": "2026-12-16T06:06:00Z",
-     "size": 139568,
-     "sha": "bc8c062e8058fa7d49a96556bfdb0a3f864717b0",
-     "source": "out/card-2026-12-16-0606Z.png",
-     "artifact": null
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
-   "hero": "assets/desk/card-2026-12-19-0030Z.png",
-   "updated": "2026-12-19T00:30:00Z"
+   "hero": "assets/desk/card-2026-12-22-0241Z.png",
+   "updated": "2026-12-22T02:41:00Z"
   },
   {
    "id": "tvol-wrap",
