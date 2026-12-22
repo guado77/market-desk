@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T15:18:54Z",
+ "generated_at": "2026-12-22T15:25:43Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1344,7 +1344,7 @@
      "private": "https://github.com/guado77/market-desk-private/blob/main/spg/Export_markets_buoy_US_coal_prices.pdf"
     }
    ],
-   "error": "ultimo aggiornamento non riuscito",
+   "error": null,
    "hero": null,
    "updated": "2026-12-16T12:36:28Z"
   },
@@ -2152,7 +2152,7 @@
     }
    ],
    "headlines": [],
-   "error": "ultimo aggiornamento non riuscito",
+   "error": null,
    "hero": null,
    "updated": "2026-12-22T11:00:00Z"
   },
@@ -2841,7 +2841,6 @@
    16894792910,
    16897449386,
    16897575350,
-   16898160634,
    16900837189,
    16901456183,
    16945625968,
