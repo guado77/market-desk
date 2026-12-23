@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T22:13:33Z",
+ "generated_at": "2026-12-23T22:17:49Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1814,11 +1814,22 @@
      "name_orig": "serale-2026-12-22.pdf",
      "path": "assets/zerohedge/serale-2026-12-22.pdf",
      "type": "pdf",
-     "date": "2026-12-23T12:19:28Z",
+     "date": "2026-12-23T22:13:00Z",
      "size": 309190,
      "sha": "f0ffebc290e1fd639e7a501a950ba5e31dad860f",
      "source": "artifact:zh-wrap/serale/serale-2026-12-22.pdf",
-     "artifact": 17660159870
+     "artifact": 17711428445
+    },
+    {
+     "name": "serale-2026-12-23.pdf",
+     "name_orig": "serale-2026-12-23.pdf",
+     "path": "assets/zerohedge/serale-2026-12-23.pdf",
+     "type": "pdf",
+     "date": "2026-12-23T22:13:00Z",
+     "size": 309919,
+     "sha": "eed8d1312d927b7c940cebf1ecdd5d925d4cdd9a",
+     "source": "artifact:zh-wrap/serale/serale-2026-12-23.pdf",
+     "artifact": 17711428445
     },
     {
      "name": "serale-2026-12-21.pdf",
@@ -1830,24 +1841,13 @@
      "sha": "b5eb7856442ecae3d58b4c0d4ac2348c2640e77b",
      "source": "artifact:zh-wrap/serale/serale-2026-12-21.pdf",
      "artifact": 17599867032
-    },
-    {
-     "name": "serale-2026-12-20.pdf",
-     "name_orig": "serale-2026-12-20.pdf",
-     "path": "assets/zerohedge/serale-2026-12-20.pdf",
-     "type": "pdf",
-     "date": "2026-12-21T22:14:02Z",
-     "size": 303383,
-     "sha": "8a00978e616fdf0ae41c01fb6040baf8fa1bfb20",
-     "source": "artifact:zh-wrap/serale/serale-2026-12-20.pdf",
-     "artifact": 17483504842
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-23T12:19:28Z"
+   "updated": "2026-12-23T22:13:00Z"
   },
   {
    "id": "fed",
@@ -2980,6 +2980,7 @@
    17460047912,
    17462722374,
    17466949853,
+   17471734124,
    17472130640,
    17473607268,
    17474151020,
