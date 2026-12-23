@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T18:46:51Z",
+ "generated_at": "2026-12-23T19:16:47Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1574,11 +1574,11 @@
      "name_orig": "serale-2026-12-22.pdf",
      "path": "assets/ecb/serale-2026-12-22.pdf",
      "type": "pdf",
-     "date": "2026-12-23T06:05:50Z",
+     "date": "2026-12-23T19:13:31Z",
      "size": 309190,
      "sha": "f0ffebc290e1fd639e7a501a950ba5e31dad860f",
      "source": "artifact:ecb-wrap/serale/serale-2026-12-22.pdf",
-     "artifact": 17632103873
+     "artifact": 17697876284
     },
     {
      "name": "serale-2026-12-21.pdf",
@@ -1607,7 +1607,7 @@
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-23T06:05:50Z"
+   "updated": "2026-12-23T19:13:31Z"
   },
   {
    "id": "ep-think-tank",
@@ -1670,11 +1670,11 @@
      "name_orig": "serale-2026-12-22.pdf",
      "path": "assets/eurostat/serale-2026-12-22.pdf",
      "type": "pdf",
-     "date": "2026-12-23T18:17:01Z",
+     "date": "2026-12-23T19:13:06Z",
      "size": 309190,
      "sha": "f0ffebc290e1fd639e7a501a950ba5e31dad860f",
      "source": "artifact:estat-wrap/serale/serale-2026-12-22.pdf",
-     "artifact": 17691419865
+     "artifact": 17697634070
     },
     {
      "name": "serale-2026-12-21.pdf",
@@ -1696,14 +1696,14 @@
      "size": 303383,
      "sha": "8a00978e616fdf0ae41c01fb6040baf8fa1bfb20",
      "source": "artifact:estat-wrap/serale/serale-2026-12-20.pdf",
-     "artifact": 17691419865
+     "artifact": 17697634070
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-23T18:17:01Z"
+   "updated": "2026-12-23T19:13:06Z"
   },
   {
    "id": "istat",
@@ -2941,6 +2941,7 @@
    17294997340,
    17295088481,
    17295146930,
+   17295521363,
    17295750310,
    17306226388,
    17317516240,
@@ -2975,6 +2976,7 @@
    17460047912,
    17462722374,
    17466949853,
+   17472130640,
    17473607268,
    17474337481,
    17474864043,
