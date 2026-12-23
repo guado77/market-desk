@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T19:51:58Z",
+ "generated_at": "2026-12-23T20:14:07Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -809,44 +809,55 @@
      "name_orig": "eia_1_scorte.png",
      "path": "assets/spr-monitor/eia_1_scorte.png",
      "type": "png",
-     "date": "2026-12-16T22:21:58Z",
-     "size": 191622,
-     "sha": "f06da02343b49ee0644598c07843944c4c1a7a82",
+     "date": "2026-12-23T20:01:30Z",
+     "size": 183974,
+     "sha": "083c27d060f6f72a6121165abf34729759d62697",
      "source": "artifact:inventories/eia_1_scorte.png",
-     "artifact": 17055850648
+     "artifact": 17701533766
     },
     {
      "name": "eia_2_flussi.png",
      "name_orig": "eia_2_flussi.png",
      "path": "assets/spr-monitor/eia_2_flussi.png",
      "type": "png",
-     "date": "2026-12-16T22:21:58Z",
-     "size": 209474,
-     "sha": "ec8551530a6fc09046c34c02fa510d98378c28da",
+     "date": "2026-12-23T20:01:30Z",
+     "size": 223127,
+     "sha": "6a8587c41fccbe2b5edf6df6a09797776e428738",
      "source": "artifact:inventories/eia_2_flussi.png",
-     "artifact": 17055850648
+     "artifact": 17701533766
     },
     {
      "name": "eia_3_paesi.png",
      "name_orig": "eia_3_paesi.png",
      "path": "assets/spr-monitor/eia_3_paesi.png",
      "type": "png",
-     "date": "2026-12-16T22:21:58Z",
-     "size": 132539,
-     "sha": "9ab429c4b362ac020f99f99cb2d59a1293f2cfb5",
+     "date": "2026-12-23T20:01:30Z",
+     "size": 198001,
+     "sha": "17f2e3d97b500fec9e0344e521cd08b5b5892d5c",
      "source": "artifact:inventories/eia_3_paesi.png",
-     "artifact": 17055850648
+     "artifact": 17701533766
     },
     {
      "name": "eia_note.png",
      "name_orig": "eia_note.png",
      "path": "assets/spr-monitor/eia_note.png",
      "type": "png",
-     "date": "2026-12-16T22:21:58Z",
+     "date": "2026-12-23T20:01:30Z",
      "size": 194912,
      "sha": "e0f34bea9d7acb1872232e845f22d3d1f1e176c5",
      "source": "artifact:inventories/eia_note.png",
-     "artifact": 17055850648
+     "artifact": 17701533766
+    },
+    {
+     "name": "EIA_weekly_2026-12-18.pdf",
+     "name_orig": "EIA_weekly_2026-12-18.pdf",
+     "path": "assets/spr-monitor/EIA_weekly_2026-12-18.pdf",
+     "type": "pdf",
+     "date": "2026-12-18T11:00:00Z",
+     "size": 763697,
+     "sha": "8c41f926242e33600082dc85cacda2e47ffef437",
+     "source": "artifact:inventories/EIA_weekly_2026-12-18.pdf",
+     "artifact": 17701533766
     },
     {
      "name": "EIA_weekly_2026-12-11.pdf",
@@ -857,7 +868,8 @@
      "size": 718851,
      "sha": "0c7d97d5d4b24f7bbb4c41a749020a91b24e921a",
      "source": "artifact:inventories/EIA_weekly_2026-12-11.pdf",
-     "artifact": 17055850648
+     "artifact": 17055850648,
+     "vecchio": true
     },
     {
      "name": "EIA_weekly_2026-12-04.pdf",
@@ -870,25 +882,13 @@
      "source": "artifact:inventories/EIA_weekly_2026-12-04.pdf",
      "artifact": 16634349032,
      "vecchio": true
-    },
-    {
-     "name": "EIA_weekly_2026-11-27.pdf",
-     "name_orig": "EIA_weekly_2026-11-27.pdf",
-     "path": "assets/spr-monitor/EIA_weekly_2026-11-27.pdf",
-     "type": "pdf",
-     "date": "2026-11-27T11:00:00Z",
-     "size": 718927,
-     "sha": "ab33d6e3de9ebe8673c2385de0124b7e3823767d",
-     "source": "artifact:inventories/EIA_weekly_2026-11-27.pdf",
-     "artifact": 15749928310,
-     "vecchio": true
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": "assets/spr-monitor/eia_1_scorte.png",
-   "updated": "2026-12-16T22:21:58Z"
+   "updated": "2026-12-23T20:01:30Z"
   },
   {
    "id": "spr-doe",
