@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T07:45:42Z",
+ "generated_at": "2026-12-23T07:52:15Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -2993,7 +2993,7 @@
   ]
  },
  "monitor": {
-  "generato": "2026-12-23T07:39:30.518558+00:00",
+  "generato": "2026-12-23T07:44:09.742294+00:00",
   "workflow": {
    "market-wrap/market-wrap.yml": {
     "nomi": [
