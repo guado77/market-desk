@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T22:17:49Z",
+ "generated_at": "2026-12-23T22:25:40Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1941,6 +1941,48 @@
      "credit": "Federal Reserve"
     },
     {
+     "title": "atlantafed bie monthly chart pack december 2026",
+     "path": "assets/fed/2026-12-23-atlantafed-bie-monthly-chart-pack-december-2026.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-23T11:00:00Z",
+     "size": 3723222,
+     "sha": "2fce61ae249a8dcec7cc3464e301833fc3f68341",
+     "source": "dati/pdf/ingresso/2026-12-23-atlantafed-bie-monthly-chart-pack-december-2026.pdf",
+     "name_orig": "2026-12-23-atlantafed-bie-monthly-chart-pack-december-2026.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "nyfed lse who pays who gains our top five posts of 2026",
+     "path": "assets/fed/2026-12-23-nyfed-lse-who-pays-who-gains-our-top-five-posts-of-2026.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-23T11:00:00Z",
+     "size": 347271,
+     "sha": "920a56c1b1bdf933d98c0e2dc7eea2d30d188329",
+     "source": "dati/pdf/ingresso/2026-12-23-nyfed-lse-who-pays-who-gains-our-top-five-posts-of-2026.pdf",
+     "name_orig": "2026-12-23-nyfed-lse-who-pays-who-gains-our-top-five-posts-of-2026.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "richmondfed economic brief 26 42 tariff refunds which firms got them",
+     "path": "assets/fed/2026-12-23-richmondfed-economic-brief-26-42-tariff-refunds-which-firms-got-them.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-23T11:00:00Z",
+     "size": 968502,
+     "sha": "2462ffa22e435980b5562a448175321c1c4bd33c",
+     "source": "dati/pdf/ingresso/2026-12-23-richmondfed-economic-brief-26-42-tariff-refunds-which-firms-got-them.pdf",
+     "name_orig": "2026-12-23-richmondfed-economic-brief-26-42-tariff-refunds-which-firms-got-them.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
      "title": "Should We Be Confident about Consumer Confidence’s Ability to Predict Spending?",
      "path": "assets/fed/2026-11-25-stlouisfed-ote-consumer-confidence-ability-to-predict-spending.pdf",
      "url": "https://www.stlouisfed.org/on-the-economy/2026/nov/consumer-confidence-ability-predict-spending",
@@ -2106,48 +2148,6 @@
      "sha": "8aec6d75a784e88afaef563fb5010aa356621798",
      "source": "dati/pdf/elaborati/2026-10-06-fed-bowman-modernizing-regulatory-supervisory-landscape.pdf",
      "name_orig": "2026-10-06-fed-bowman-modernizing-regulatory-supervisory-landscape.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "Global Supply Chain Pressure Index (GSCPI) - FEDERAL RESERVE BANK of NEW YORK",
-     "path": "assets/fed/2026-10-06-nyfed-global-supply-chain-pressure-index-september-2026.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-07",
-     "date": "2026-10-07T10:00:00Z",
-     "size": 1227676,
-     "sha": "7f404a87131d634b4e89e69c8ecbf2924b7289aa",
-     "source": "dati/pdf/elaborati/2026-10-06-nyfed-global-supply-chain-pressure-index-september-2026.pdf",
-     "name_orig": "2026-10-06-nyfed-global-supply-chain-pressure-index-september-2026.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "How Fast Do Tariffs Pass Through into Consumer Prices? - Liberty Street Economics",
-     "path": "assets/fed/2026-10-06-nyfed-lse-how-fast-tariffs-pass-through-consumer-prices.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-07",
-     "date": "2026-10-07T10:00:00Z",
-     "size": 2023367,
-     "sha": "75e80b7fc797ac55dba9d56dbe2863ceb2c1a021",
-     "source": "dati/pdf/elaborati/2026-10-06-nyfed-lse-how-fast-tariffs-pass-through-consumer-prices.pdf",
-     "name_orig": "2026-10-06-nyfed-lse-how-fast-tariffs-pass-through-consumer-prices.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "Silos, Storefronts, and Skills: A Two-Day Look at North Central Pennsylvania's Economy",
-     "path": "assets/fed/2026-10-06-philadelphiafed-north-central-pennsylvania-economy-tour.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-07",
-     "date": "2026-10-07T10:00:00Z",
-     "size": 2134524,
-     "sha": "f891eedcad6ba4489d42c6f69c2ff16ca37a59de",
-     "source": "dati/pdf/elaborati/2026-10-06-philadelphiafed-north-central-pennsylvania-economy-tour.pdf",
-     "name_orig": "2026-10-06-philadelphiafed-north-central-pennsylvania-economy-tour.pdf",
      "credit": "Federal Reserve"
     }
    ],
@@ -2767,7 +2767,6 @@
  },
  "artifacts_seen": {
   "empty": [
-   14868273549,
    14879881305,
    14957398896,
    14964231882,
