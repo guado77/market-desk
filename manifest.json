@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T21:45:45Z",
+ "generated_at": "2026-12-24T22:12:26Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -590,51 +590,51 @@
      "name_orig": "market_wrap_analisi.png",
      "path": "assets/pun-wrap/market_wrap_analisi.png",
      "type": "png",
-     "date": "2026-12-24T09:09:12Z",
-     "size": 703361,
-     "sha": "107efa659938d88a90ac0bdc0271a57b68308814",
+     "date": "2026-12-24T22:07:57Z",
+     "size": 709110,
+     "sha": "6b45b1aca9bd16c50c30568d539283d4c72fa870",
      "source": "artifact:pun-wrap-immagini/market_wrap_analisi.png",
-     "artifact": 17754427014
+     "artifact": 17803548638
     },
     {
      "name": "market_wrap_bolletta.png",
      "name_orig": "market_wrap_bolletta.png",
      "path": "assets/pun-wrap/market_wrap_bolletta.png",
      "type": "png",
-     "date": "2026-12-24T09:09:12Z",
-     "size": 160839,
-     "sha": "2d1abd1ea0181905103eaf55af4ffe3435bdf686",
+     "date": "2026-12-24T22:07:57Z",
+     "size": 160692,
+     "sha": "2f10ad698ba48993f57772bb9be3a4a820274472",
      "source": "artifact:pun-wrap-immagini/market_wrap_bolletta.png",
-     "artifact": 17754427014
+     "artifact": 17803548638
     },
     {
      "name": "market_wrap_fondamentali.png",
      "name_orig": "market_wrap_fondamentali.png",
      "path": "assets/pun-wrap/market_wrap_fondamentali.png",
      "type": "png",
-     "date": "2026-12-24T09:09:12Z",
+     "date": "2026-12-24T22:07:57Z",
      "size": 82221,
      "sha": "95965b708f0c250e70d75b32dbca2664f64bfafc",
      "source": "artifact:pun-wrap-immagini/market_wrap_fondamentali.png",
-     "artifact": 17754427014
+     "artifact": 17803548638
     },
     {
      "name": "market_wrap_gme.png",
      "name_orig": "market_wrap_gme.png",
      "path": "assets/pun-wrap/market_wrap_gme.png",
      "type": "png",
-     "date": "2026-12-24T09:09:12Z",
-     "size": 496471,
-     "sha": "03fca640bee7b1408f3878a4e18bbdde909ce59f",
+     "date": "2026-12-24T22:07:57Z",
+     "size": 521865,
+     "sha": "1a409ceb4aa34b2fd5582b4b70ce6ab7fef72eab",
      "source": "artifact:pun-wrap-immagini/market_wrap_gme.png",
-     "artifact": 17754427014
+     "artifact": 17803548638
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": "assets/pun-wrap/market_wrap_analisi.png",
-   "updated": "2026-12-24T09:09:12Z"
+   "updated": "2026-12-24T22:07:57Z"
   },
   {
    "id": "pun-diagnosi",
@@ -1362,11 +1362,22 @@
      "name_orig": "serale-2026-12-23.pdf",
      "path": "assets/analysis-corner/serale-2026-12-23.pdf",
      "type": "pdf",
-     "date": "2026-12-24T21:07:37Z",
+     "date": "2026-12-24T22:09:36Z",
      "size": 309919,
      "sha": "eed8d1312d927b7c940cebf1ecdd5d925d4cdd9a",
      "source": "artifact:analysis-corner/serale/serale-2026-12-23.pdf",
-     "artifact": 17801396485
+     "artifact": 17804093530
+    },
+    {
+     "name": "serale-2026-12-24.pdf",
+     "name_orig": "serale-2026-12-24.pdf",
+     "path": "assets/analysis-corner/serale-2026-12-24.pdf",
+     "type": "pdf",
+     "date": "2026-12-24T22:09:36Z",
+     "size": 315387,
+     "sha": "32f3ca88f228af3264061e99f83079014d4292b7",
+     "source": "artifact:analysis-corner/serale/serale-2026-12-24.pdf",
+     "artifact": 17804093530
     },
     {
      "name": "serale-2026-12-22.pdf",
@@ -1378,24 +1389,13 @@
      "sha": "f0ffebc290e1fd639e7a501a950ba5e31dad860f",
      "source": "artifact:analysis-corner/serale/serale-2026-12-22.pdf",
      "artifact": 17711632498
-    },
-    {
-     "name": "serale-2026-12-21.pdf",
-     "name_orig": "serale-2026-12-21.pdf",
-     "path": "assets/analysis-corner/serale-2026-12-21.pdf",
-     "type": "pdf",
-     "date": "2026-12-22T22:09:51Z",
-     "size": 308348,
-     "sha": "b5eb7856442ecae3d58b4c0d4ac2348c2640e77b",
-     "source": "artifact:analysis-corner/serale/serale-2026-12-21.pdf",
-     "artifact": 17599407251
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-24T21:07:37Z"
+   "updated": "2026-12-24T22:09:36Z"
   },
   {
    "id": "cbo",
@@ -2988,6 +2988,7 @@
    17495667041,
    17498242801,
    17503961514,
+   17506425786,
    17515196207,
    17515499938,
    17516699658,
@@ -3020,6 +3021,7 @@
    17707762965,
    17711826487,
    17740511736,
+   17754427014,
    17756005729,
    17759808613,
    17770493843,
