@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T07:45:45Z",
+ "generated_at": "2026-12-24T08:55:36Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1913,6 +1913,34 @@
      "credit": "Federal Reserve"
     },
     {
+     "title": "Chicago Fed Index Points to Looser Financial Conditions in Week Ending December 18",
+     "path": "assets/fed/Chicago_Fed_Index_Points_to_Looser_Financial_Conditions_in_Week_Ending_December_18.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-24T08:48:31Z",
+     "size": 342724,
+     "sha": "8967a1e7479b0f1f9827b55ce36a46d73d974502",
+     "source": "dati/pdf/ingresso/Chicago Fed Index Points to Looser Financial Conditions in Week Ending December 18.pdf",
+     "name_orig": "Chicago Fed Index Points to Looser Financial Conditions in Week Ending December 18.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "Liberty Street Economics Who Pays, Who Gains Our Top Five Posts of 2026",
+     "path": "assets/fed/Liberty_Street_Economics_Who_Pays_Who_Gains_Our_Top_Five_Posts_of_2026.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-24T08:47:57Z",
+     "size": 225631,
+     "sha": "17165c2b1c836d62f8df2ca25feec07e0b02949d",
+     "source": "dati/pdf/ingresso/Liberty Street Economics Who Pays, Who Gains Our Top Five Posts of 2026.pdf",
+     "name_orig": "Liberty Street Economics Who Pays, Who Gains Our Top Five Posts of 2026.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
      "title": "Should We Be Confident about Consumer Confidence’s Ability to Predict Spending?",
      "path": "assets/fed/2026-11-25-stlouisfed-ote-consumer-confidence-ability-to-predict-spending.pdf",
      "url": "https://www.stlouisfed.org/on-the-economy/2026/nov/consumer-confidence-ability-predict-spending",
@@ -2120,34 +2148,6 @@
      "sha": "f891eedcad6ba4489d42c6f69c2ff16ca37a59de",
      "source": "dati/pdf/elaborati/2026-10-06-philadelphiafed-north-central-pennsylvania-economy-tour.pdf",
      "name_orig": "2026-10-06-philadelphiafed-north-central-pennsylvania-economy-tour.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "Eighth District Firms Expect Steady Inflation in Upcoming Months | St. Louis Fed",
-     "path": "assets/fed/2026-10-06-stlouisfed-eighth-district-firms-steady-inflation.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-07",
-     "date": "2026-10-07T10:00:00Z",
-     "size": 337257,
-     "sha": "5a32068fb85e283d752dbe6f9c946ba8aa242797",
-     "source": "dati/pdf/elaborati/2026-10-06-stlouisfed-eighth-district-firms-steady-inflation.pdf",
-     "name_orig": "2026-10-06-stlouisfed-eighth-district-firms-steady-inflation.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "Order Approving the Acquisition of a Bank Holding Company, the Merger of Banks, and the Establishment of Branches",
-     "path": "assets/fed/2026-10-05-fed-isabella-bank-corporation-approval.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "Federal Reserve Board",
-     "pubdate": "2026-10-06",
-     "date": "2026-10-06T10:00:00Z",
-     "size": 228017,
-     "sha": "1af624d2d933361896ca5bd23c0eff93fac36d93",
-     "source": "dati/pdf/elaborati/2026-10-05-fed-isabella-bank-corporation-approval.pdf",
-     "name_orig": "2026-10-05-fed-isabella-bank-corporation-approval.pdf",
      "credit": "Federal Reserve"
     }
    ],
