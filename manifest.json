@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T22:16:12Z",
+ "generated_at": "2026-12-24T22:24:05Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1914,6 +1914,20 @@
      "credit": "Federal Reserve"
     },
     {
+     "title": "stlouisfed ote eighth district labor market snapshot",
+     "path": "assets/fed/2026-12-24-stlouisfed-ote-eighth-district-labor-market-snapshot.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-24T11:00:00Z",
+     "size": 504794,
+     "sha": "7aa7aa818602a0bfe84c58d95bf0a11354cd1260",
+     "source": "dati/pdf/ingresso/2026-12-24-stlouisfed-ote-eighth-district-labor-market-snapshot.pdf",
+     "name_orig": "2026-12-24-stlouisfed-ote-eighth-district-labor-market-snapshot.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
      "title": "Chicago Fed Index Points to Looser Financial Conditions in Week Ending December 18",
      "path": "assets/fed/Chicago_Fed_Index_Points_to_Looser_Financial_Conditions_in_Week_Ending_December_18.pdf",
      "url": null,
@@ -2135,20 +2149,6 @@
      "sha": "8aec6d75a784e88afaef563fb5010aa356621798",
      "source": "dati/pdf/elaborati/2026-10-06-fed-bowman-modernizing-regulatory-supervisory-landscape.pdf",
      "name_orig": "2026-10-06-fed-bowman-modernizing-regulatory-supervisory-landscape.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "Global Supply Chain Pressure Index (GSCPI) - FEDERAL RESERVE BANK of NEW YORK",
-     "path": "assets/fed/2026-10-06-nyfed-global-supply-chain-pressure-index-september-2026.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-07",
-     "date": "2026-10-07T10:00:00Z",
-     "size": 1227676,
-     "sha": "7f404a87131d634b4e89e69c8ecbf2924b7289aa",
-     "source": "dati/pdf/elaborati/2026-10-06-nyfed-global-supply-chain-pressure-index-september-2026.pdf",
-     "name_orig": "2026-10-06-nyfed-global-supply-chain-pressure-index-september-2026.pdf",
      "credit": "Federal Reserve"
     }
    ],
