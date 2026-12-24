@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T17:30:43Z",
+ "generated_at": "2026-12-24T17:45:50Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -277,13 +277,57 @@
    "credit": null,
    "files": [
     {
+     "name": "flussi_card.png",
+     "name_orig": "flussi_card.png",
+     "path": "assets/tvol-wrap/flussi_card.png",
+     "type": "png",
+     "date": "2026-12-24T17:41:59Z",
+     "size": 206689,
+     "sha": "d24574b513858b0888a0cfe79bd4cd81e36cc107",
+     "source": "data/flussi_card.png",
+     "artifact": null
+    },
+    {
+     "name": "last_card.png",
+     "name_orig": "last_card.png",
+     "path": "assets/tvol-wrap/last_card.png",
+     "type": "png",
+     "date": "2026-12-24T17:41:59Z",
+     "size": 203893,
+     "sha": "29f439b495707137982f9d7dc35f6346e4e2b8f3",
+     "source": "data/last_card.png",
+     "artifact": null
+    },
+    {
+     "name": "last_chart.png",
+     "name_orig": "last_chart.png",
+     "path": "assets/tvol-wrap/last_chart.png",
+     "type": "png",
+     "date": "2026-12-24T17:41:59Z",
+     "size": 74584,
+     "sha": "931a483482b7fb6d51a30774396ee5b0ec342117",
+     "source": "data/last_chart.png",
+     "artifact": null
+    },
+    {
+     "name": "multi_card.png",
+     "name_orig": "multi_card.png",
+     "path": "assets/tvol-wrap/multi_card.png",
+     "type": "png",
+     "date": "2026-12-24T17:41:59Z",
+     "size": 355265,
+     "sha": "87d50882ddb20fbd93948b4b480dc9167ddf8263",
+     "source": "data/multi_card.png",
+     "artifact": null
+    },
+    {
      "name": "smile_CL.png",
      "name_orig": "smile_CL.png",
      "path": "assets/tvol-wrap/smile_CL.png",
      "type": "png",
-     "date": "2026-11-28T00:44:05Z",
-     "size": 144549,
-     "sha": "bdf9a79aba768c0a7706a7c44c462dc552ec53be",
+     "date": "2026-12-24T17:41:59Z",
+     "size": 140807,
+     "sha": "2d9e6c524cc185a42abd2edf9107559f0100bcb1",
      "source": "data/smile_CL.png",
      "artifact": null
     },
@@ -292,9 +336,9 @@
      "name_orig": "smile_ES.png",
      "path": "assets/tvol-wrap/smile_ES.png",
      "type": "png",
-     "date": "2026-11-28T00:44:05Z",
-     "size": 147436,
-     "sha": "d5805a3aea0586d0eeb957448405c70e0a05ac62",
+     "date": "2026-12-24T17:41:59Z",
+     "size": 144255,
+     "sha": "de9ce16e97e359d5d0d534fc779f720e1c7172c4",
      "source": "data/smile_ES.png",
      "artifact": null
     },
@@ -303,9 +347,9 @@
      "name_orig": "smile_ZB.png",
      "path": "assets/tvol-wrap/smile_ZB.png",
      "type": "png",
-     "date": "2026-11-28T00:44:05Z",
-     "size": 148414,
-     "sha": "30d75eb09da0afe8fd34c432a39341ebd15d4c9f",
+     "date": "2026-12-24T17:41:59Z",
+     "size": 148629,
+     "sha": "c4c4d03d66e1ec684b279eea156951754efa7401",
      "source": "data/smile_ZB.png",
      "artifact": null
     },
@@ -314,9 +358,9 @@
      "name_orig": "smile_ZN.png",
      "path": "assets/tvol-wrap/smile_ZN.png",
      "type": "png",
-     "date": "2026-11-28T00:44:05Z",
-     "size": 140926,
-     "sha": "ac0cf1eb21636b591aaff567fb30a0880caa5a37",
+     "date": "2026-12-24T17:41:59Z",
+     "size": 145441,
+     "sha": "0e8b433e59acab44a7381f914db2a653a965dbcc",
      "source": "data/smile_ZN.png",
      "artifact": null
     },
@@ -329,51 +373,8 @@
      "size": 103607,
      "sha": "49e7b2078c6a2f29fd49a0fba6c2c0e60f457596",
      "source": "data/eurex_card.png",
-     "artifact": null
-    },
-    {
-     "name": "flussi_card.png",
-     "name_orig": "flussi_card.png",
-     "path": "assets/tvol-wrap/flussi_card.png",
-     "type": "png",
-     "date": "2026-11-27T19:45:42Z",
-     "size": 206735,
-     "sha": "1a50dfccc025c1e661ddd98b6f55d9a7dc2c1733",
-     "source": "data/flussi_card.png",
-     "artifact": null
-    },
-    {
-     "name": "last_card.png",
-     "name_orig": "last_card.png",
-     "path": "assets/tvol-wrap/last_card.png",
-     "type": "png",
-     "date": "2026-11-27T19:45:42Z",
-     "size": 217643,
-     "sha": "3791bd31996c10a5a43bd38e95dc588fb291b4dd",
-     "source": "data/last_card.png",
-     "artifact": null
-    },
-    {
-     "name": "last_chart.png",
-     "name_orig": "last_chart.png",
-     "path": "assets/tvol-wrap/last_chart.png",
-     "type": "png",
-     "date": "2026-11-27T19:45:42Z",
-     "size": 84375,
-     "sha": "566b04983ea8775d290f63e163b8c70c94fbb62c",
-     "source": "data/last_chart.png",
-     "artifact": null
-    },
-    {
-     "name": "multi_card.png",
-     "name_orig": "multi_card.png",
-     "path": "assets/tvol-wrap/multi_card.png",
-     "type": "png",
-     "date": "2026-11-27T19:45:42Z",
-     "size": 397997,
-     "sha": "d9578141dd92b1a1b8d0ffa88698e5daa6cd897f",
-     "source": "data/multi_card.png",
-     "artifact": null
+     "artifact": null,
+     "vecchio": true
     },
     {
      "name": "tvol_card.png",
@@ -392,7 +393,7 @@
    "headlines": [],
    "error": null,
    "hero": "assets/tvol-wrap/last_card.png",
-   "updated": "2026-11-28T00:44:05Z"
+   "updated": "2026-12-24T17:41:59Z"
   },
   {
    "id": "fi-wrap",
