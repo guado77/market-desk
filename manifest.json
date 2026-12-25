@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:51:02Z",
+ "generated_at": "2026-12-25T06:59:47Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -2460,7 +2460,7 @@
     }
    ],
    "headlines": [],
-   "error": "ultimo aggiornamento non riuscito",
+   "error": null,
    "hero": null,
    "updated": "2026-12-16T11:00:00Z"
   },
