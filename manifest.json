@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T21:38:50Z",
+ "generated_at": "2026-12-25T21:46:15Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -2914,6 +2914,7 @@
    17589352767,
    17591579311,
    17594671349,
+   17597257322,
    17597530145,
    17599664030,
    17630262387,
@@ -2954,7 +2955,7 @@
   ]
  },
  "monitor": {
-  "generato": "2026-12-25T21:18:39.500345+00:00",
+  "generato": "2026-12-25T21:41:15.719644+00:00",
   "workflow": {
    "market-wrap/market-wrap.yml": {
     "nomi": [
@@ -2963,9 +2964,9 @@
     "repo": "market-wrap",
     "workflow": "market-wrap.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-25T05:05:05+00:00",
+    "ultima_uscita": "2026-12-25T21:36:13+00:00",
     "esito": "ok",
-    "slot": "2026-12-25T06:00:00+01:00",
+    "slot": "2026-12-25T22:30:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -2995,7 +2996,7 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "imf.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-25T17:28:42+00:00",
+    "ultima_uscita": "2026-12-25T21:28:37+00:00",
     "esito": "ritardo",
     "slot": "2026-12-25T07:20:00+01:00",
     "condizionale": true,
@@ -3216,8 +3217,8 @@
     "repo": "bloomberg-wrap",
     "workflow": "bloomberg-wrap.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-24T21:23:04+00:00",
-    "esito": "attesa",
+    "ultima_uscita": "2026-12-25T21:22:49+00:00",
+    "esito": "ok",
     "slot": "2026-12-25T22:15:00+01:00",
     "condizionale": true,
     "manuale": null,
