@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T09:39:08Z",
+ "generated_at": "2026-12-25T10:18:18Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -402,57 +402,12 @@
    "kind": "wrap",
    "desc": "Fixed Income Wrap (workflow principale).",
    "credit": null,
-   "files": [
-    {
-     "name": "fixed-income-2026-11-27-1.png",
-     "name_orig": "fixed-income-2026-11-27-1.png",
-     "path": "assets/fi-wrap/fixed-income-2026-11-27-1.png",
-     "type": "png",
-     "date": "2026-11-27T11:00:00Z",
-     "size": 708573,
-     "sha": "bb9dcff3d91ba002a751336f203d8c9ab7688c13",
-     "source": "artifact:fixed-income-wrap/fixed-income-2026-11-27-1.png",
-     "artifact": 15010589851
-    },
-    {
-     "name": "fixed-income-2026-11-27-2.png",
-     "name_orig": "fixed-income-2026-11-27-2.png",
-     "path": "assets/fi-wrap/fixed-income-2026-11-27-2.png",
-     "type": "png",
-     "date": "2026-11-27T11:00:00Z",
-     "size": 219645,
-     "sha": "ddb6a0beb38338ea4ef4e536247b1c55eb2d276b",
-     "source": "artifact:fixed-income-wrap/fixed-income-2026-11-27-2.png",
-     "artifact": 15010589851
-    },
-    {
-     "name": "fixed-income-2026-11-27.png",
-     "name_orig": "fixed-income-2026-11-27.png",
-     "path": "assets/fi-wrap/fixed-income-2026-11-27.png",
-     "type": "png",
-     "date": "2026-11-27T11:00:00Z",
-     "size": 754726,
-     "sha": "5ff3cd30a159445b1d3b515915e1076cb3492551",
-     "source": "artifact:fixed-income-wrap/fixed-income-2026-11-27.png",
-     "artifact": 15010589851
-    },
-    {
-     "name": "fixed-income-2026-11-27.pdf",
-     "name_orig": "fixed-income-2026-11-27.pdf",
-     "path": "assets/fi-wrap/fixed-income-2026-11-27.pdf",
-     "type": "pdf",
-     "date": "2026-11-27T11:00:00Z",
-     "size": 30445,
-     "sha": "810125ee0456c19ab7da0dd550bb43857e3fa2a3",
-     "source": "artifact:fixed-income-wrap/fixed-income-2026-11-27.pdf",
-     "artifact": 15010589851
-    }
-   ],
+   "files": [],
    "papers": [],
    "headlines": [],
    "error": null,
-   "hero": "assets/fi-wrap/fixed-income-2026-11-27-1.png",
-   "updated": "2026-11-27T11:00:00Z"
+   "hero": null,
+   "updated": null
   },
   {
    "id": "fi-giornaliero",
