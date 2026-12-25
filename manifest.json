@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T23:29:54Z",
+ "generated_at": "2026-12-25T23:51:50Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1426,55 +1426,66 @@
      "name_orig": "01_settimane.png",
      "path": "assets/fiscal-flows/01_settimane.png",
      "type": "png",
-     "date": "2026-12-17T23:07:21Z",
-     "size": 293791,
-     "sha": "032f7d8ea7f4cc22622c5c595f0f5cbc92c084b1",
+     "date": "2026-12-25T23:45:48Z",
+     "size": 316611,
+     "sha": "a38144d92ebb1b08ba4cd32657fe5e807eae2888",
      "source": "artifact:fiscal-flows-wrap/01_settimane.png",
-     "artifact": 17174557666
+     "artifact": 17880055657
     },
     {
      "name": "02_fiscal_impulse.png",
      "name_orig": "02_fiscal_impulse.png",
      "path": "assets/fiscal-flows/02_fiscal_impulse.png",
      "type": "png",
-     "date": "2026-12-17T23:07:21Z",
-     "size": 152711,
-     "sha": "77eb43c3819433a806f7ec7febccc67da9e1f551",
+     "date": "2026-12-25T23:45:48Z",
+     "size": 152853,
+     "sha": "7464ade5ae1c071d2f0c79881fc14e95e925f0e1",
      "source": "artifact:fiscal-flows-wrap/02_fiscal_impulse.png",
-     "artifact": 17174557666
+     "artifact": 17880055657
     },
     {
      "name": "03_total.png",
      "name_orig": "03_total.png",
      "path": "assets/fiscal-flows/03_total.png",
      "type": "png",
-     "date": "2026-12-17T23:07:21Z",
-     "size": 180056,
-     "sha": "cc26a3775279a35dd3b79c21ae2c6f7240f9ae3a",
+     "date": "2026-12-25T23:45:48Z",
+     "size": 179872,
+     "sha": "a02f80b2970f11eec2dd0f96b2db862ab9be7d48",
      "source": "artifact:fiscal-flows-wrap/03_total.png",
-     "artifact": 17174557666
+     "artifact": 17880055657
     },
     {
      "name": "04_interest.png",
      "name_orig": "04_interest.png",
      "path": "assets/fiscal-flows/04_interest.png",
      "type": "png",
-     "date": "2026-12-17T23:07:21Z",
-     "size": 330808,
-     "sha": "e557f88726e1d29e54e1dae7aee5b22fb0d8e16c",
+     "date": "2026-12-25T23:45:48Z",
+     "size": 331989,
+     "sha": "e12508490f1a99775a9e116ac78bb69f6df4e060",
      "source": "artifact:fiscal-flows-wrap/04_interest.png",
-     "artifact": 17174557666
+     "artifact": 17880055657
     },
     {
      "name": "05_social.png",
      "name_orig": "05_social.png",
      "path": "assets/fiscal-flows/05_social.png",
      "type": "png",
-     "date": "2026-12-17T23:07:21Z",
-     "size": 341895,
-     "sha": "e92c94ca436825af5b20585945ac01892c9381c1",
+     "date": "2026-12-25T23:45:48Z",
+     "size": 341868,
+     "sha": "207ef5a5cacf47243f720ab6f9a0b08309a97a50",
      "source": "artifact:fiscal-flows-wrap/05_social.png",
-     "artifact": 17174557666
+     "artifact": 17880055657
+    },
+    {
+     "name": "fiscal-flows-2026-12-23.pdf",
+     "name_orig": "fiscal-flows-2026-12-23.pdf",
+     "path": "assets/fiscal-flows/fiscal-flows-2026-12-23.pdf",
+     "type": "pdf",
+     "date": "2026-12-23T11:00:00Z",
+     "size": 2212527,
+     "sha": "2e9d0a5f52795049b1ef484c185ddfd4bdcfd405",
+     "source": "artifact:fiscal-flows-wrap/fiscal-flows-2026-12-23.pdf",
+     "artifact": 17880055657
     },
     {
      "name": "fiscal-flows-2026-12-16.pdf",
@@ -1485,14 +1496,15 @@
      "size": 2195343,
      "sha": "b6c190ae377860eeb6570661e8c815a1c1ff8229",
      "source": "artifact:fiscal-flows-wrap/fiscal-flows-2026-12-16.pdf",
-     "artifact": 17174557666
+     "artifact": 17174557666,
+     "vecchio": true
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": "assets/fiscal-flows/01_settimane.png",
-   "updated": "2026-12-17T23:07:21Z"
+   "updated": "2026-12-25T23:45:48Z"
   },
   {
    "id": "ecb",
