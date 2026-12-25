@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T08:18:41Z",
+ "generated_at": "2026-12-25T09:14:53Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -590,51 +590,51 @@
      "name_orig": "market_wrap_analisi.png",
      "path": "assets/pun-wrap/market_wrap_analisi.png",
      "type": "png",
-     "date": "2026-12-24T22:07:57Z",
-     "size": 709110,
-     "sha": "6b45b1aca9bd16c50c30568d539283d4c72fa870",
+     "date": "2026-12-25T09:09:09Z",
+     "size": 710888,
+     "sha": "5db5a5a58711fe46555b0738ac668310704af51c",
      "source": "artifact:pun-wrap-immagini/market_wrap_analisi.png",
-     "artifact": 17803548638
+     "artifact": 17837653677
     },
     {
      "name": "market_wrap_bolletta.png",
      "name_orig": "market_wrap_bolletta.png",
      "path": "assets/pun-wrap/market_wrap_bolletta.png",
      "type": "png",
-     "date": "2026-12-24T22:07:57Z",
-     "size": 160692,
-     "sha": "2f10ad698ba48993f57772bb9be3a4a820274472",
+     "date": "2026-12-25T09:09:09Z",
+     "size": 158372,
+     "sha": "1cf40801d62f4e096d57f555181243a8bcaddfac",
      "source": "artifact:pun-wrap-immagini/market_wrap_bolletta.png",
-     "artifact": 17803548638
+     "artifact": 17837653677
     },
     {
      "name": "market_wrap_fondamentali.png",
      "name_orig": "market_wrap_fondamentali.png",
      "path": "assets/pun-wrap/market_wrap_fondamentali.png",
      "type": "png",
-     "date": "2026-12-24T22:07:57Z",
-     "size": 82221,
-     "sha": "95965b708f0c250e70d75b32dbca2664f64bfafc",
+     "date": "2026-12-25T09:09:09Z",
+     "size": 83480,
+     "sha": "5f73d259d26ea5ffa8675bb60938f49a702f245e",
      "source": "artifact:pun-wrap-immagini/market_wrap_fondamentali.png",
-     "artifact": 17803548638
+     "artifact": 17837653677
     },
     {
      "name": "market_wrap_gme.png",
      "name_orig": "market_wrap_gme.png",
      "path": "assets/pun-wrap/market_wrap_gme.png",
      "type": "png",
-     "date": "2026-12-24T22:07:57Z",
-     "size": 521865,
-     "sha": "1a409ceb4aa34b2fd5582b4b70ce6ab7fef72eab",
+     "date": "2026-12-25T09:09:09Z",
+     "size": 494005,
+     "sha": "fe63f8b6f8cd55e148c338e974d995cd8236b376",
      "source": "artifact:pun-wrap-immagini/market_wrap_gme.png",
-     "artifact": 17803548638
+     "artifact": 17837653677
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": "assets/pun-wrap/market_wrap_analisi.png",
-   "updated": "2026-12-24T22:07:57Z"
+   "updated": "2026-12-25T09:09:09Z"
   },
   {
    "id": "pun-diagnosi",
@@ -3028,6 +3028,7 @@
    17771384200,
    17788230850,
    17802097056,
+   17803548638,
    17827203409
   ]
  },
