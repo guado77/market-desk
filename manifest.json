@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T12:21:35Z",
+ "generated_at": "2026-12-25T13:17:17Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -985,6 +985,30 @@
    "papers": [],
    "headlines": [
     {
+     "title": "Books we read in 2026 to prepare us for tech's future",
+     "date": "2026-12-25T11:00:00Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": null,
+     "search": "https://www.bloomberg.com/search?query=Books%20we%20read%20in%202026%20to%20prepare%20us%20for%20tech%27s%20future"
+    },
+    {
+     "title": "Japan's cabinet approves record 937 billion budget for fy2027",
+     "date": "2026-12-25T11:00:00Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": null,
+     "search": "https://www.bloomberg.com/search?query=Japan%27s%20cabinet%20approves%20record%20937%20billion%20budget%20for%20fy2027"
+    },
+    {
+     "title": "The global oil shock that wasn t",
+     "date": "2026-12-25T11:00:00Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": null,
+     "search": "https://www.bloomberg.com/search?query=The%20global%20oil%20shock%20that%20wasn%20t"
+    },
+    {
      "title": "A 4 5 billion surge in gilt futures trading puzzles market",
      "date": "2026-12-24T11:00:00Z",
      "url": null,
@@ -1119,35 +1143,11 @@
      "credit": "Bloomberg",
      "private": null,
      "search": "https://www.bloomberg.com/search?query=Us%20china%20to%20extend%20trade%20truce%20by%20six%20months%20bessent%20says"
-    },
-    {
-     "title": "Yen watchers divided on prospect for currency to rebound in 2027",
-     "date": "2026-12-23T11:00:00Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": null,
-     "search": "https://www.bloomberg.com/search?query=Yen%20watchers%20divided%20on%20prospect%20for%20currency%20to%20rebound%20in%202027"
-    },
-    {
-     "title": "European gas edges higher as traders weigh mideast developments",
-     "date": "2026-12-22T11:00:00Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": null,
-     "search": "https://www.bloomberg.com/search?query=European%20gas%20edges%20higher%20as%20traders%20weigh%20mideast%20developments"
-    },
-    {
-     "title": "Gold holds three day drop as higher oil fans inflation risks",
-     "date": "2026-12-22T11:00:00Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": null,
-     "search": "https://www.bloomberg.com/search?query=Gold%20holds%20three%20day%20drop%20as%20higher%20oil%20fans%20inflation%20risks"
     }
    ],
    "error": null,
    "hero": null,
-   "updated": "2026-12-24T11:00:00Z"
+   "updated": "2026-12-25T11:00:00Z"
   },
   {
    "id": "spg",
