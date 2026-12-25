@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:21:30Z",
+ "generated_at": "2026-12-25T06:45:05Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -2179,34 +2179,6 @@
    ],
    "papers": [
     {
-     "title": "Basel Committee finds Hong Kong SAR compliant with the Basel III credit and operational risk weighted asset st (imbureukz5c)",
-     "path": "assets/bis/Basel_Committee_finds_Hong_Kong_SAR_compliant_with_the_Basel_III_credit_and_operational_risk_weighted_asset_st_imbureukz5c.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": "2026-12-24",
-     "date": "2026-12-24T11:00:00Z",
-     "size": 299276,
-     "sha": "0da98177fb3fd713e841850d65d9ddbfee143395",
-     "source": "dati/pdf/ingresso/Basel Committee finds Hong Kong SAR compliant with the Basel III credit and operational risk weighted asset st (imbureukz5c).pdf",
-     "name_orig": "Basel Committee finds Hong Kong SAR compliant with the Basel III credit and operational risk weighted asset st (imbureukz5c).pdf",
-     "credit": "BIS"
-    },
-    {
-     "title": "Statement from Fabio Panetta, Chair of the BIS Board, on the confirmation of Pablo Hernández de Cos as Europea (19pqzmf3qpe)",
-     "path": "assets/bis/Statement_from_Fabio_Panetta_Chair_of_the_BIS_Board_on_the_confirmation_of_Pablo_Hernandez_de_Cos_as_Europea_19pqzmf3qpe.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": "2026-12-24",
-     "date": "2026-12-24T11:00:00Z",
-     "size": 329715,
-     "sha": "dc6ce0c7a09b53ba32463c4a7487dc700cdc6477",
-     "source": "dati/pdf/ingresso/Statement from Fabio Panetta, Chair of the BIS Board, on the confirmation of Pablo Hernández de Cos as Europea (19pqzmf3qpe).pdf",
-     "name_orig": "Statement from Fabio Panetta, Chair of the BIS Board, on the confirmation of Pablo Hernández de Cos as Europea (19pqzmf3qpe).pdf",
-     "credit": "BIS"
-    },
-    {
      "title": "Monetary Policy Decision",
      "path": "assets/bis/2026-12-15-speech-boc-macklem-monetary-policy-decision.pdf",
      "url": "https://www.bis.org/speeches/20260916-monetary-policy-decision",
@@ -2457,12 +2429,40 @@
      "source": "dati/pdf/elaborati/2026-10-16-wp1383-offshore-forwards-exchange-rate-transmission-emerging-markets.pdf",
      "name_orig": "2026-10-16-wp1383-offshore-forwards-exchange-rate-transmission-emerging-markets.pdf",
      "credit": "BIS"
+    },
+    {
+     "title": "Basel Committee finalises measures to address window-dressing in the G-SIB framework and consults on G-SIB methodology review | Bank for International Settlements",
+     "path": "assets/bis/Basel_Committee_finalises_measures_to_address_window-dressing_in_the_G-SIB_framework_and_consults_on_G-SIB_met_xafhp2iapff.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": "",
+     "pubdate": "2026-10-19",
+     "date": "2026-10-19T10:00:00Z",
+     "size": 345510,
+     "sha": "40f7603f76d074a8b1d3f000951cd4f1da6567b4",
+     "source": "dati/pdf/elaborati/Basel Committee finalises measures to address window-dressing in the G-SIB framework and consults on G-SIB met (xafhp2iapff).pdf",
+     "name_orig": "Basel Committee finalises measures to address window-dressing in the G-SIB framework and consults on G-SIB met (xafhp2iapff).pdf",
+     "credit": "BIS"
+    },
+    {
+     "title": "Cross-border payments as a necessity for Africa's resilience and economic transformation | Bank for International Settlements",
+     "path": "assets/bis/Cross-border_payments_as_a_necessity_for_Africa_s_resilience_and_economic_transformation.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": "",
+     "pubdate": "2026-10-19",
+     "date": "2026-10-19T10:00:00Z",
+     "size": 473128,
+     "sha": "fbe82fd07034593aa5251ae649c24716f45c553d",
+     "source": "dati/pdf/elaborati/Cross-border payments as a necessity for Africa's resilience and economic transformation.pdf",
+     "name_orig": "Cross-border payments as a necessity for Africa's resilience and economic transformation.pdf",
+     "credit": "BIS"
     }
    ],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-24T11:00:00Z"
+   "updated": "2026-12-16T11:00:00Z"
   },
   {
    "id": "imf",
