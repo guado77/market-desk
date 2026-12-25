@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T22:52:02Z",
+ "generated_at": "2026-12-25T23:29:54Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1356,62 +1356,62 @@
      "name_orig": "cftc_1_cruscotto.png",
      "path": "assets/cftc/cftc_1_cruscotto.png",
      "type": "png",
-     "date": "2026-12-18T22:42:26Z",
-     "size": 544491,
-     "sha": "9ce6fae477c2a774e48a8c19b7bdec31e4dd46e3",
+     "date": "2026-12-25T23:23:24Z",
+     "size": 534174,
+     "sha": "85b203d6779e9375d9741b8fedebe703f7e5f7e5",
      "source": "artifact:cftc-wrap/cftc_1_cruscotto.png",
-     "artifact": 17272884259
+     "artifact": 17878773328
     },
     {
      "name": "cftc_2_tassi.png",
      "name_orig": "cftc_2_tassi.png",
      "path": "assets/cftc/cftc_2_tassi.png",
      "type": "png",
-     "date": "2026-12-18T22:42:26Z",
-     "size": 308493,
-     "sha": "3036276401cda4c3fe29767c30bb385baa5560c4",
+     "date": "2026-12-25T23:23:24Z",
+     "size": 303788,
+     "sha": "7f5277a8ce47030c67a7b4748ec8c18baaa9ea9b",
      "source": "artifact:cftc-wrap/cftc_2_tassi.png",
-     "artifact": 17272884259
+     "artifact": 17878773328
     },
     {
      "name": "cftc_3_azionario.png",
      "name_orig": "cftc_3_azionario.png",
      "path": "assets/cftc/cftc_3_azionario.png",
      "type": "png",
-     "date": "2026-12-18T22:42:26Z",
-     "size": 204796,
-     "sha": "ce05b8435dead94c425277df61631d7e2a5c8592",
+     "date": "2026-12-25T23:23:24Z",
+     "size": 208069,
+     "sha": "5c6ed9196fcef238a8a562b19accc5b56ff5a9cc",
      "source": "artifact:cftc-wrap/cftc_3_azionario.png",
-     "artifact": 17272884259
+     "artifact": 17878773328
     },
     {
      "name": "cftc_4_materie_prime.png",
      "name_orig": "cftc_4_materie_prime.png",
      "path": "assets/cftc/cftc_4_materie_prime.png",
      "type": "png",
-     "date": "2026-12-18T22:42:26Z",
-     "size": 259646,
-     "sha": "9b9838fcff24ba6fa51b3cde6782e092e7257671",
+     "date": "2026-12-25T23:23:24Z",
+     "size": 259814,
+     "sha": "672e17f92a70e53e1702e27b8ac769d1d38c0f07",
      "source": "artifact:cftc-wrap/cftc_4_materie_prime.png",
-     "artifact": 17272884259
+     "artifact": 17878773328
     },
     {
      "name": "cftc_5_indice_cot.png",
      "name_orig": "cftc_5_indice_cot.png",
      "path": "assets/cftc/cftc_5_indice_cot.png",
      "type": "png",
-     "date": "2026-12-18T22:42:26Z",
-     "size": 204316,
-     "sha": "865a8bee5d96bf5e3f9848bb0dc13a0b5db12858",
+     "date": "2026-12-25T23:23:24Z",
+     "size": 205153,
+     "sha": "0b6fb4ee36c8d7d2eaaf2ad9c4e4bae6fee301ee",
      "source": "artifact:cftc-wrap/cftc_5_indice_cot.png",
-     "artifact": 17272884259
+     "artifact": 17878773328
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": "assets/cftc/cftc_1_cruscotto.png",
-   "updated": "2026-12-18T22:42:26Z"
+   "updated": "2026-12-25T23:23:24Z"
   },
   {
    "id": "fiscal-flows",
