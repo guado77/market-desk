@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T10:18:18Z",
+ "generated_at": "2026-12-25T10:39:30Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1812,19 +1812,7 @@
    "kind": "papers",
    "desc": "Ultime pubblicazioni Fed (Board e distretti) e wrap Fed.",
    "credit": "Federal Reserve",
-   "files": [
-    {
-     "name": "fed-wrap-settimanale-settimana-18-11-25-11-2026.pdf",
-     "name_orig": "fed-wrap-settimanale-settimana-18-11-25-11-2026.pdf",
-     "path": "assets/fed/fed-wrap-settimanale-settimana-18-11-25-11-2026.pdf",
-     "type": "pdf",
-     "date": "2026-11-25T10:35:51Z",
-     "size": 84262,
-     "sha": "b2b3fc462b38f9d5a96a78e288b7082d74f55f63",
-     "source": "artifact:fed-wrap-settimanale/fed-wrap-settimanale-settimana-18-11-25-11-2026.pdf",
-     "artifact": 15013332299
-    }
-   ],
+   "files": [],
    "papers": [
     {
      "title": "kansascityfed rwp26 15 consumers financial vulnerability bnpl use repayment behaviors",
@@ -2119,19 +2107,7 @@
    "kind": "papers",
    "desc": "Ultime pubblicazioni BIS (Quarterly Review, Bulletin, WP, discorsi) e wrap BIS.",
    "credit": "BIS",
-   "files": [
-    {
-     "name": "bis-wrap-settimanale-settimana-18-11-25-11-2026.pdf",
-     "name_orig": "bis-wrap-settimanale-settimana-18-11-25-11-2026.pdf",
-     "path": "assets/bis/bis-wrap-settimanale-settimana-18-11-25-11-2026.pdf",
-     "type": "pdf",
-     "date": "2026-11-25T10:37:51Z",
-     "size": 128680,
-     "sha": "fbc57ddd94e72dad11d819e2707965e4ce776ca1",
-     "source": "artifact:bis-wrap-settimanale/bis-wrap-settimanale-settimana-18-11-25-11-2026.pdf",
-     "artifact": 15012608010
-    }
-   ],
+   "files": [],
    "papers": [
     {
      "title": "Monetary Policy Decision",
