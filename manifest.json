@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T13:30:46Z",
+ "generated_at": "2026-12-25T13:45:51Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -867,35 +867,12 @@
    "kind": "wrap",
    "desc": "Inflazione area euro: uscita PDF e tabelle Excel.",
    "credit": null,
-   "files": [
-    {
-     "name": "inflazione-2026-11.pdf",
-     "name_orig": "inflazione-2026-11.pdf",
-     "path": "assets/hicp-wrap/inflazione-2026-11.pdf",
-     "type": "pdf",
-     "date": "2026-12-22T20:11:16Z",
-     "size": 6210888,
-     "sha": "76c6f201bc7c2f34d526206b3cfa8cf9fad13482",
-     "source": "artifact:uscita/uscita/inflazione-2026-11.pdf",
-     "artifact": 17589084390
-    },
-    {
-     "name": "inflazione-2026-11.xlsx",
-     "name_orig": "inflazione-2026-11.xlsx",
-     "path": "assets/hicp-wrap/inflazione-2026-11.xlsx",
-     "type": "xlsx",
-     "date": "2026-12-22T20:11:16Z",
-     "size": 547930,
-     "sha": "3e638bec97a66b80ca8a8542e5d651d21d572340",
-     "source": "artifact:uscita/uscita/inflazione-2026-11.xlsx",
-     "artifact": 17589084390
-    }
-   ],
+   "files": [],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-22T20:11:16Z"
+   "updated": null
   },
   {
    "id": "blas-weekly",
@@ -2936,6 +2913,7 @@
    17582809331,
    17584384960,
    17586833041,
+   17589084390,
    17589352767,
    17597530145,
    17599664030,
@@ -2966,7 +2944,8 @@
    17827203409,
    17839634334,
    17843267079,
-   17851377548
+   17851377548,
+   17851687498
   ]
  },
  "monitor": {
