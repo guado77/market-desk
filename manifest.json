@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T05:40:02Z",
+ "generated_at": "2026-12-25T06:21:30Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -207,6 +207,17 @@
    "credit": null,
    "files": [
     {
+     "name": "card-2026-12-25-0610Z.png",
+     "name_orig": "card-2026-12-25-0610Z.png",
+     "path": "assets/desk/card-2026-12-25-0610Z.png",
+     "type": "png",
+     "date": "2026-12-25T06:10:00Z",
+     "size": 138933,
+     "sha": "d00541440376ae14790c0618b451066a2b65c594",
+     "source": "out/card-2026-12-25-0610Z.png",
+     "artifact": null
+    },
+    {
      "name": "card-2026-12-24-2119Z.png",
      "name_orig": "card-2026-12-24-2119Z.png",
      "path": "assets/desk/card-2026-12-24-2119Z.png",
@@ -249,24 +260,13 @@
      "sha": "c5bfcef0ad50fb94e9384d227d15f4cb2d047bf9",
      "source": "out/card-2026-12-23-0605Z.png",
      "artifact": null
-    },
-    {
-     "name": "card-2026-12-22-2119Z.png",
-     "name_orig": "card-2026-12-22-2119Z.png",
-     "path": "assets/desk/card-2026-12-22-2119Z.png",
-     "type": "png",
-     "date": "2026-12-22T21:19:00Z",
-     "size": 139466,
-     "sha": "872be086fa5af68f5be65d3d0f44beff2aaa3216",
-     "source": "out/card-2026-12-22-2119Z.png",
-     "artifact": null
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
-   "hero": "assets/desk/card-2026-12-24-2119Z.png",
-   "updated": "2026-12-24T21:19:00Z"
+   "hero": "assets/desk/card-2026-12-25-0610Z.png",
+   "updated": "2026-12-25T06:10:00Z"
   },
   {
    "id": "tvol-wrap",
@@ -1571,6 +1571,17 @@
    "credit": null,
    "files": [
     {
+     "name": "serale-2026-12-24.pdf",
+     "name_orig": "serale-2026-12-24.pdf",
+     "path": "assets/ecb/serale-2026-12-24.pdf",
+     "type": "pdf",
+     "date": "2026-12-25T06:10:58Z",
+     "size": 315387,
+     "sha": "32f3ca88f228af3264061e99f83079014d4292b7",
+     "source": "artifact:ecb-wrap/serale/serale-2026-12-24.pdf",
+     "artifact": 17829416982
+    },
+    {
      "name": "serale-2026-12-23.pdf",
      "name_orig": "serale-2026-12-23.pdf",
      "path": "assets/ecb/serale-2026-12-23.pdf",
@@ -1591,24 +1602,13 @@
      "sha": "f0ffebc290e1fd639e7a501a950ba5e31dad860f",
      "source": "artifact:ecb-wrap/serale/serale-2026-12-22.pdf",
      "artifact": 17702187695
-    },
-    {
-     "name": "serale-2026-12-21.pdf",
-     "name_orig": "serale-2026-12-21.pdf",
-     "path": "assets/ecb/serale-2026-12-21.pdf",
-     "type": "pdf",
-     "date": "2026-12-22T20:15:20Z",
-     "size": 308348,
-     "sha": "b5eb7856442ecae3d58b4c0d4ac2348c2640e77b",
-     "source": "artifact:ecb-wrap/serale/serale-2026-12-21.pdf",
-     "artifact": 17589352767
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-24T20:13:44Z"
+   "updated": "2026-12-25T06:10:58Z"
   },
   {
    "id": "ep-think-tank",
@@ -1715,6 +1715,17 @@
    "credit": null,
    "files": [
     {
+     "name": "serale-2026-12-24.pdf",
+     "name_orig": "serale-2026-12-24.pdf",
+     "path": "assets/istat/serale-2026-12-24.pdf",
+     "type": "pdf",
+     "date": "2026-12-25T06:11:12Z",
+     "size": 315387,
+     "sha": "32f3ca88f228af3264061e99f83079014d4292b7",
+     "source": "artifact:istat-wrap/serale/serale-2026-12-24.pdf",
+     "artifact": 17829936526
+    },
+    {
      "name": "serale-2026-12-23.pdf",
      "name_orig": "serale-2026-12-23.pdf",
      "path": "assets/istat/serale-2026-12-23.pdf",
@@ -1735,24 +1746,13 @@
      "sha": "f0ffebc290e1fd639e7a501a950ba5e31dad860f",
      "source": "artifact:istat-wrap/serale/serale-2026-12-22.pdf",
      "artifact": 17701220816
-    },
-    {
-     "name": "serale-2026-12-21.pdf",
-     "name_orig": "serale-2026-12-21.pdf",
-     "path": "assets/istat/serale-2026-12-21.pdf",
-     "type": "pdf",
-     "date": "2026-12-21T11:00:00Z",
-     "size": 308348,
-     "sha": "b5eb7856442ecae3d58b4c0d4ac2348c2640e77b",
-     "source": "artifact:istat-wrap/serale/serale-2026-12-21.pdf",
-     "artifact": 17796610537
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-24T19:39:44Z"
+   "updated": "2026-12-25T06:11:12Z"
   },
   {
    "id": "press-corner",
@@ -1762,6 +1762,17 @@
    "desc": "Press corner della Commissione UE.",
    "credit": null,
    "files": [
+    {
+     "name": "serale-2026-12-24.pdf",
+     "name_orig": "serale-2026-12-24.pdf",
+     "path": "assets/press-corner/serale-2026-12-24.pdf",
+     "type": "pdf",
+     "date": "2026-12-25T06:11:06Z",
+     "size": 315387,
+     "sha": "32f3ca88f228af3264061e99f83079014d4292b7",
+     "source": "artifact:pc-wrap/serale/serale-2026-12-24.pdf",
+     "artifact": 17830175606
+    },
     {
      "name": "serale-2026-12-23.pdf",
      "name_orig": "serale-2026-12-23.pdf",
@@ -1783,24 +1794,13 @@
      "sha": "f0ffebc290e1fd639e7a501a950ba5e31dad860f",
      "source": "artifact:pc-wrap/serale/serale-2026-12-22.pdf",
      "artifact": 17699687801
-    },
-    {
-     "name": "serale-2026-12-21.pdf",
-     "name_orig": "serale-2026-12-21.pdf",
-     "path": "assets/press-corner/serale-2026-12-21.pdf",
-     "type": "pdf",
-     "date": "2026-12-21T11:00:00Z",
-     "size": 308348,
-     "sha": "b5eb7856442ecae3d58b4c0d4ac2348c2640e77b",
-     "source": "artifact:pc-wrap/serale/serale-2026-12-21.pdf",
-     "artifact": 17796267951
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-24T19:41:50Z"
+   "updated": "2026-12-25T06:11:06Z"
   },
   {
    "id": "zerohedge",
@@ -1872,97 +1872,13 @@
    ],
    "papers": [
     {
-     "title": "atlantafed bie monthly chart pack december 2026",
-     "path": "assets/fed/2026-12-23-atlantafed-bie-monthly-chart-pack-december-2026.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": "2026-12-24",
-     "date": "2026-12-24T11:00:00Z",
-     "size": 3723222,
-     "sha": "2fce61ae249a8dcec7cc3464e301833fc3f68341",
-     "source": "dati/pdf/ingresso/2026-12-23-atlantafed-bie-monthly-chart-pack-december-2026.pdf",
-     "name_orig": "2026-12-23-atlantafed-bie-monthly-chart-pack-december-2026.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "nyfed lse who pays who gains our top five posts of 2026",
-     "path": "assets/fed/2026-12-23-nyfed-lse-who-pays-who-gains-our-top-five-posts-of-2026.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": "2026-12-24",
-     "date": "2026-12-24T11:00:00Z",
-     "size": 347271,
-     "sha": "920a56c1b1bdf933d98c0e2dc7eea2d30d188329",
-     "source": "dati/pdf/ingresso/2026-12-23-nyfed-lse-who-pays-who-gains-our-top-five-posts-of-2026.pdf",
-     "name_orig": "2026-12-23-nyfed-lse-who-pays-who-gains-our-top-five-posts-of-2026.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "richmondfed economic brief 26 42 tariff refunds which firms got them",
-     "path": "assets/fed/2026-12-23-richmondfed-economic-brief-26-42-tariff-refunds-which-firms-got-them.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": "2026-12-24",
-     "date": "2026-12-24T11:00:00Z",
-     "size": 968502,
-     "sha": "2462ffa22e435980b5562a448175321c1c4bd33c",
-     "source": "dati/pdf/ingresso/2026-12-23-richmondfed-economic-brief-26-42-tariff-refunds-which-firms-got-them.pdf",
-     "name_orig": "2026-12-23-richmondfed-economic-brief-26-42-tariff-refunds-which-firms-got-them.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "stlouisfed ote eighth district labor market snapshot",
-     "path": "assets/fed/2026-12-24-stlouisfed-ote-eighth-district-labor-market-snapshot.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": null,
-     "date": "2026-12-24T11:00:00Z",
-     "size": 504794,
-     "sha": "7aa7aa818602a0bfe84c58d95bf0a11354cd1260",
-     "source": "dati/pdf/ingresso/2026-12-24-stlouisfed-ote-eighth-district-labor-market-snapshot.pdf",
-     "name_orig": "2026-12-24-stlouisfed-ote-eighth-district-labor-market-snapshot.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "Chicago Fed Index Points to Looser Financial Conditions in Week Ending December 18",
-     "path": "assets/fed/Chicago_Fed_Index_Points_to_Looser_Financial_Conditions_in_Week_Ending_December_18.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": null,
-     "date": "2026-12-24T08:48:31Z",
-     "size": 342724,
-     "sha": "8967a1e7479b0f1f9827b55ce36a46d73d974502",
-     "source": "dati/pdf/ingresso/Chicago Fed Index Points to Looser Financial Conditions in Week Ending December 18.pdf",
-     "name_orig": "Chicago Fed Index Points to Looser Financial Conditions in Week Ending December 18.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "Liberty Street Economics Who Pays, Who Gains Our Top Five Posts of 2026",
-     "path": "assets/fed/Liberty_Street_Economics_Who_Pays_Who_Gains_Our_Top_Five_Posts_of_2026.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": null,
-     "date": "2026-12-24T08:47:57Z",
-     "size": 225631,
-     "sha": "17165c2b1c836d62f8df2ca25feec07e0b02949d",
-     "source": "dati/pdf/ingresso/Liberty Street Economics Who Pays, Who Gains Our Top Five Posts of 2026.pdf",
-     "name_orig": "Liberty Street Economics Who Pays, Who Gains Our Top Five Posts of 2026.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
      "title": "kansascityfed rwp26 15 consumers financial vulnerability bnpl use repayment behaviors",
      "path": "assets/fed/2026-12-18-kansascityfed-rwp26-15-consumers-financial-vulnerability-bnpl-use-repayment-behaviors.pdf",
      "url": null,
      "fonte": null,
      "authors": null,
-     "pubdate": null,
-     "date": "2026-12-18T11:00:00Z",
+     "pubdate": "2026-12-25",
+     "date": "2026-12-25T11:00:00Z",
      "size": 715331,
      "sha": "78ffd2a4fc402e44dcf3fa4847493f57ee3d17db",
      "source": "dati/pdf/ingresso/2026-12-18-kansascityfed-rwp26-15-consumers-financial-vulnerability-bnpl-use-repayment-behaviors.pdf",
@@ -1975,12 +1891,40 @@
      "url": null,
      "fonte": null,
      "authors": null,
-     "pubdate": null,
-     "date": "2026-12-18T11:00:00Z",
+     "pubdate": "2026-12-25",
+     "date": "2026-12-25T11:00:00Z",
      "size": 697830,
      "sha": "6151605ef9afc001305fd4c98753dab910c90a41",
      "source": "dati/pdf/ingresso/2026-12-18-kansascityfed-rwp26-16-structural-breaks-time-varying-parameters-panel-models-bayesian.pdf",
      "name_orig": "2026-12-18-kansascityfed-rwp26-16-structural-breaks-time-varying-parameters-panel-models-bayesian.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "stlouisfed ote eighth district labor market snapshot",
+     "path": "assets/fed/2026-12-24-stlouisfed-ote-eighth-district-labor-market-snapshot.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": "2026-12-25",
+     "date": "2026-12-25T11:00:00Z",
+     "size": 504794,
+     "sha": "7aa7aa818602a0bfe84c58d95bf0a11354cd1260",
+     "source": "dati/pdf/ingresso/2026-12-24-stlouisfed-ote-eighth-district-labor-market-snapshot.pdf",
+     "name_orig": "2026-12-24-stlouisfed-ote-eighth-district-labor-market-snapshot.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "Liberty Street Economics Who Pays, Who Gains Our Top Five Posts of 2026",
+     "path": "assets/fed/Liberty_Street_Economics_Who_Pays_Who_Gains_Our_Top_Five_Posts_of_2026.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": "2026-12-25",
+     "date": "2026-12-25T11:00:00Z",
+     "size": 225631,
+     "sha": "17165c2b1c836d62f8df2ca25feec07e0b02949d",
+     "source": "dati/pdf/ingresso/Liberty Street Economics Who Pays, Who Gains Our Top Five Posts of 2026.pdf",
+     "name_orig": "Liberty Street Economics Who Pays, Who Gains Our Top Five Posts of 2026.pdf",
      "credit": "Federal Reserve"
     },
     {
@@ -2150,12 +2094,68 @@
      "source": "dati/pdf/elaborati/2026-10-06-fed-bowman-modernizing-regulatory-supervisory-landscape.pdf",
      "name_orig": "2026-10-06-fed-bowman-modernizing-regulatory-supervisory-landscape.pdf",
      "credit": "Federal Reserve"
+    },
+    {
+     "title": "Global Supply Chain Pressure Index (GSCPI) - FEDERAL RESERVE BANK of NEW YORK",
+     "path": "assets/fed/2026-10-06-nyfed-global-supply-chain-pressure-index-september-2026.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": "",
+     "pubdate": "2026-10-07",
+     "date": "2026-10-07T10:00:00Z",
+     "size": 1227676,
+     "sha": "7f404a87131d634b4e89e69c8ecbf2924b7289aa",
+     "source": "dati/pdf/elaborati/2026-10-06-nyfed-global-supply-chain-pressure-index-september-2026.pdf",
+     "name_orig": "2026-10-06-nyfed-global-supply-chain-pressure-index-september-2026.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "How Fast Do Tariffs Pass Through into Consumer Prices? - Liberty Street Economics",
+     "path": "assets/fed/2026-10-06-nyfed-lse-how-fast-tariffs-pass-through-consumer-prices.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": "",
+     "pubdate": "2026-10-07",
+     "date": "2026-10-07T10:00:00Z",
+     "size": 2023367,
+     "sha": "75e80b7fc797ac55dba9d56dbe2863ceb2c1a021",
+     "source": "dati/pdf/elaborati/2026-10-06-nyfed-lse-how-fast-tariffs-pass-through-consumer-prices.pdf",
+     "name_orig": "2026-10-06-nyfed-lse-how-fast-tariffs-pass-through-consumer-prices.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "Silos, Storefronts, and Skills: A Two-Day Look at North Central Pennsylvania's Economy",
+     "path": "assets/fed/2026-10-06-philadelphiafed-north-central-pennsylvania-economy-tour.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": "",
+     "pubdate": "2026-10-07",
+     "date": "2026-10-07T10:00:00Z",
+     "size": 2134524,
+     "sha": "f891eedcad6ba4489d42c6f69c2ff16ca37a59de",
+     "source": "dati/pdf/elaborati/2026-10-06-philadelphiafed-north-central-pennsylvania-economy-tour.pdf",
+     "name_orig": "2026-10-06-philadelphiafed-north-central-pennsylvania-economy-tour.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "Eighth District Firms Expect Steady Inflation in Upcoming Months | St. Louis Fed",
+     "path": "assets/fed/2026-10-06-stlouisfed-eighth-district-firms-steady-inflation.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": "",
+     "pubdate": "2026-10-07",
+     "date": "2026-10-07T10:00:00Z",
+     "size": 337257,
+     "sha": "5a32068fb85e283d752dbe6f9c946ba8aa242797",
+     "source": "dati/pdf/elaborati/2026-10-06-stlouisfed-eighth-district-firms-steady-inflation.pdf",
+     "name_orig": "2026-10-06-stlouisfed-eighth-district-firms-steady-inflation.pdf",
+     "credit": "Federal Reserve"
     }
    ],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-24T11:00:00Z"
+   "updated": "2026-12-25T11:00:00Z"
   },
   {
    "id": "bis",
@@ -3004,14 +3004,17 @@
    17582809331,
    17584384960,
    17586833041,
+   17589352767,
    17597530145,
    17599664030,
    17630262387,
+   17632562341,
    17633101329,
    17645856919,
    17647357281,
    17653489600,
    17655596166,
+   17660224412,
    17665994433,
    17668122441,
    17687927954,
@@ -3029,7 +3032,7 @@
   ]
  },
  "monitor": {
-  "generato": "2026-12-24T21:41:30.400042+00:00",
+  "generato": "2026-12-25T06:08:48.902134+00:00",
   "workflow": {
    "market-wrap/market-wrap.yml": {
     "nomi": [
@@ -3038,9 +3041,9 @@
     "repo": "market-wrap",
     "workflow": "market-wrap.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-24T21:35:51+00:00",
+    "ultima_uscita": "2026-12-25T05:05:05+00:00",
     "esito": "ok",
-    "slot": "2026-12-24T22:30:00+01:00",
+    "slot": "2026-12-25T06:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3070,7 +3073,7 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "imf.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-24T21:28:03+00:00",
+    "ultima_uscita": "2026-12-25T05:30:22+00:00",
     "esito": "ritardo",
     "slot": "2026-12-24T07:20:00+01:00",
     "condizionale": true,
@@ -3131,7 +3134,7 @@
     "slot": "2026-12-24T08:00:00+01:00",
     "condizionale": true,
     "manuale": null,
-    "run_in_corso": 0,
+    "run_in_corso": 1,
     "ultimo_fallimento": null,
     "url": "https://github.com/guado77/FED-Wrap/actions/workflows/fed_wrap_quotidiano.yaml"
    },
@@ -3181,7 +3184,7 @@
     "stato_workflow": "disabled_manually",
     "ultima_uscita": "2026-11-25T10:11:46+00:00",
     "esito": "disattivato",
-    "slot": "2026-12-24T10:00:00+01:00",
+    "slot": "2026-12-24T23:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3199,9 +3202,9 @@
     "repo": "pun-wrap",
     "workflow": "pun-wrap.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-24T09:09:10+00:00",
+    "ultima_uscita": "2026-12-24T22:07:55+00:00",
     "esito": "ok",
-    "slot": "2026-12-24T10:00:00+01:00",
+    "slot": "2026-12-24T23:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3239,9 +3242,9 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "zh.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-24T12:19:20+00:00",
+    "ultima_uscita": "2026-12-24T22:12:57+00:00",
     "esito": "ok",
-    "slot": "2026-12-24T13:00:00+01:00",
+    "slot": "2026-12-24T23:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3276,7 +3279,7 @@
     "workflow": "wrap.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-24T18:03:45+00:00",
-    "esito": "attesa",
+    "esito": "mancata",
     "slot": "2026-12-24T20:00:00+01:00",
     "condizionale": false,
     "manuale": "richiede il captcha ICE dal PC: si avvia a mano",
@@ -3312,7 +3315,7 @@
     "workflow": "ecb.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-24T19:12:58+00:00",
-    "esito": "attesa",
+    "esito": "nessuna_novita",
     "slot": "2026-12-24T21:07:00+01:00",
     "condizionale": true,
     "manuale": null,
@@ -3323,7 +3326,8 @@
      "passo": "Genera e invia"
     },
     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/ecb.yml",
-    "causa": "crediti_api"
+    "causa": "crediti_api",
+    "forzato": "2026-12-25T06:08:48.902134+00:00"
    },
    "imf-spglobal-wrap_/ep.yml": {
     "nomi": [
@@ -3373,7 +3377,7 @@
     "workflow": "pc.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-24T18:40:52+00:00",
-    "esito": "attesa",
+    "esito": "nessuna_novita",
     "slot": "2026-12-24T20:37:00+01:00",
     "condizionale": true,
     "manuale": null,
@@ -3384,7 +3388,8 @@
      "passo": "Genera e invia"
     },
     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/pc.yml",
-    "causa": "crediti_api"
+    "causa": "crediti_api",
+    "forzato": "2026-12-25T06:08:48.902134+00:00"
    },
    "imf-spglobal-wrap_/istat.yml": {
     "nomi": [
@@ -3404,7 +3409,8 @@
      "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/runs/51653933916",
      "passo": "Genera e invia"
     },
-    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/istat.yml"
+    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/istat.yml",
+    "forzato": "2026-12-25T06:08:48.902134+00:00"
    },
    "macro-wrap-bot/macro_wrap.yaml": {
     "nomi": [
@@ -3414,13 +3420,14 @@
     "workflow": "macro_wrap.yaml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-24T06:08:21+00:00",
-    "esito": "attesa",
+    "esito": "nessuna_novita",
     "slot": "2026-12-24T21:45:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/macro-wrap-bot/actions/workflows/macro_wrap.yaml"
+    "url": "https://github.com/guado77/macro-wrap-bot/actions/workflows/macro_wrap.yaml",
+    "forzato": "2026-12-25T06:08:48.902134+00:00"
    },
    "imf-spglobal-wrap_/analysis-corner.yml": {
     "nomi": [
@@ -3429,9 +3436,9 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "analysis-corner.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-24T21:07:34+00:00",
+    "ultima_uscita": "2026-12-24T22:09:34+00:00",
     "esito": "ok",
-    "slot": "2026-12-23T23:00:00+01:00",
+    "slot": "2026-12-24T23:00:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
@@ -3445,9 +3452,9 @@
     "repo": "fi-wrap",
     "workflow": "fi-giornaliero.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-23T22:09:30+00:00",
+    "ultima_uscita": "2026-12-24T22:09:22+00:00",
     "esito": "ok",
-    "slot": "2026-12-23T23:00:00+01:00",
+    "slot": "2026-12-24T23:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3463,12 +3470,13 @@
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-24T21:19:22+00:00",
     "esito": "mancata",
-    "slot": "2026-12-23T23:15:00+01:00",
+    "slot": "2026-12-24T23:15:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/desk/actions/workflows/update-wrap.yml"
+    "url": "https://github.com/guado77/desk/actions/workflows/update-wrap.yml",
+    "forzato": "2026-12-25T06:08:48.902134+00:00"
    },
    "Blas-Weekly-Wrap/blas-weekly.yml": {
     "nomi": [
@@ -3616,7 +3624,8 @@
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/dts.yml"
+    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/dts.yml",
+    "forzato": "2026-12-25T06:08:48.902134+00:00"
    },
    "imf-spglobal-wrap_/cbo.yml": {
     "nomi": [
@@ -3625,8 +3634,8 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "cbo.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-24T19:25:48+00:00",
-    "esito": "attesa",
+    "ultima_uscita": "2026-12-24T22:23:32+00:00",
+    "esito": "ritardo",
     "slot": "2026-12-24T21:20:00+01:00",
     "condizionale": true,
     "manuale": null,
@@ -3723,7 +3732,14 @@
    ],
    "dal": "2026-12-24T19:41:54+00:00"
   },
-  "forzati": []
+  "forzati": [
+   "desk/update-wrap.yml",
+   "imf-spglobal-wrap_/dts.yml",
+   "imf-spglobal-wrap_/ecb.yml",
+   "imf-spglobal-wrap_/istat.yml",
+   "imf-spglobal-wrap_/pc.yml",
+   "macro-wrap-bot/macro_wrap.yaml"
+  ]
  },
  "edizione": {
   "nome": "mattina",
