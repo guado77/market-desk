@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T11:12:34Z",
+ "generated_at": "2026-12-25T11:29:49Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1815,6 +1815,20 @@
    "files": [],
    "papers": [
     {
+     "title": "Tariff Refunds Which Firms Got Them, and How Did They Use Them (eb_26 42)",
+     "path": "assets/fed/Tariff_Refunds_Which_Firms_Got_Them_and_How_Did_They_Use_Them_eb_26-42.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-25T11:26:19Z",
+     "size": 975660,
+     "sha": "26d200cfa476333f3ebf9f270af6cd87ff6d1a55",
+     "source": "dati/pdf/ingresso/Tariff Refunds Which Firms Got Them, and How Did They Use Them (eb_26-42).pdf",
+     "name_orig": "Tariff Refunds Which Firms Got Them, and How Did They Use Them (eb_26-42).pdf",
+     "credit": "Federal Reserve"
+    },
+    {
      "title": "kansascityfed rwp26 15 consumers financial vulnerability bnpl use repayment behaviors",
      "path": "assets/fed/2026-12-18-kansascityfed-rwp26-15-consumers-financial-vulnerability-bnpl-use-repayment-behaviors.pdf",
      "url": null,
@@ -2079,26 +2093,12 @@
      "source": "dati/pdf/elaborati/2026-10-06-philadelphiafed-north-central-pennsylvania-economy-tour.pdf",
      "name_orig": "2026-10-06-philadelphiafed-north-central-pennsylvania-economy-tour.pdf",
      "credit": "Federal Reserve"
-    },
-    {
-     "title": "Eighth District Firms Expect Steady Inflation in Upcoming Months | St. Louis Fed",
-     "path": "assets/fed/2026-10-06-stlouisfed-eighth-district-firms-steady-inflation.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-07",
-     "date": "2026-10-07T10:00:00Z",
-     "size": 337257,
-     "sha": "5a32068fb85e283d752dbe6f9c946ba8aa242797",
-     "source": "dati/pdf/elaborati/2026-10-06-stlouisfed-eighth-district-firms-steady-inflation.pdf",
-     "name_orig": "2026-10-06-stlouisfed-eighth-district-firms-steady-inflation.pdf",
-     "credit": "Federal Reserve"
     }
    ],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-25T11:00:00Z"
+   "updated": "2026-12-25T11:26:19Z"
   },
   {
    "id": "bis",
