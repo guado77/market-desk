@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T20:17:33Z",
+ "generated_at": "2026-12-26T20:47:03Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1567,11 +1567,11 @@
      "name_orig": "serale-2026-12-25.pdf",
      "path": "assets/ep-think-tank/serale-2026-12-25.pdf",
      "type": "pdf",
-     "date": "2026-12-26T19:40:57Z",
+     "date": "2026-12-26T20:40:28Z",
      "size": 321515,
      "sha": "f2439bfd27105b4de62ed18c6ac56e698f6c735b",
      "source": "artifact:ep-wrap/serale/serale-2026-12-25.pdf",
-     "artifact": 17931941691
+     "artifact": 17934426410
     },
     {
      "name": "serale-2026-12-24.pdf",
@@ -1600,7 +1600,7 @@
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-26T19:40:57Z"
+   "updated": "2026-12-26T20:40:28Z"
   },
   {
    "id": "eurostat",
@@ -2934,6 +2934,7 @@
    17700985981,
    17701220816,
    17702187695,
+   17704923004,
    17707762965,
    17711826487,
    17740511736,
