@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T18:45:26Z",
+ "generated_at": "2026-12-26T19:15:47Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1519,11 +1519,11 @@
      "name_orig": "serale-2026-12-25.pdf",
      "path": "assets/ecb/serale-2026-12-25.pdf",
      "type": "pdf",
-     "date": "2026-12-26T06:09:47Z",
+     "date": "2026-12-26T19:12:37Z",
      "size": 321515,
      "sha": "f2439bfd27105b4de62ed18c6ac56e698f6c735b",
      "source": "artifact:ecb-wrap/serale/serale-2026-12-25.pdf",
-     "artifact": 17895693965
+     "artifact": 17930466528
     },
     {
      "name": "serale-2026-12-24.pdf",
@@ -1552,7 +1552,7 @@
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-26T06:09:47Z"
+   "updated": "2026-12-26T19:12:37Z"
   },
   {
    "id": "ep-think-tank",
@@ -2954,6 +2954,7 @@
    17771384200,
    17788230850,
    17792662475,
+   17794707400,
    17802097056,
    17803548638,
    17827203409,
