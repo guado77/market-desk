@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T12:21:39Z",
+ "generated_at": "2026-12-26T13:11:35Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -962,6 +962,14 @@
    "papers": [],
    "headlines": [
     {
+     "title": "Eu's gas buffer depletion slows with stocks back at 2021 levels",
+     "date": "2026-12-26T11:00:00Z",
+     "url": null,
+     "credit": "Bloomberg",
+     "private": null,
+     "search": "https://www.bloomberg.com/search?query=Eu%27s%20gas%20buffer%20depletion%20slows%20with%20stocks%20back%20at%202021%20levels"
+    },
+    {
      "title": "Books we read in 2026 to prepare us for tech's future",
      "date": "2026-12-25T11:00:00Z",
      "url": null,
@@ -1112,19 +1120,11 @@
      "credit": "Bloomberg",
      "private": null,
      "search": "https://www.bloomberg.com/search?query=Trump%20signs%20major%20farm%20policy%20package%20with%20support%20for%20ethanol"
-    },
-    {
-     "title": "Us china to extend trade truce by six months bessent says",
-     "date": "2026-12-23T11:00:00Z",
-     "url": null,
-     "credit": "Bloomberg",
-     "private": null,
-     "search": "https://www.bloomberg.com/search?query=Us%20china%20to%20extend%20trade%20truce%20by%20six%20months%20bessent%20says"
     }
    ],
    "error": null,
    "hero": null,
-   "updated": "2026-12-25T11:00:00Z"
+   "updated": "2026-12-26T11:00:00Z"
   },
   {
    "id": "spg",
