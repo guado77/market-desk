@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T21:23:36Z",
+ "generated_at": "2026-12-27T21:45:26Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -2964,7 +2964,7 @@
   ]
  },
  "monitor": {
-  "generato": "2026-12-27T21:18:43.585492+00:00",
+  "generato": "2026-12-27T21:41:13.611830+00:00",
   "workflow": {
    "market-wrap/market-wrap.yml": {
     "nomi": [
@@ -3226,8 +3226,8 @@
     "repo": "bloomberg-wrap",
     "workflow": "bloomberg-wrap.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-26T21:22:47+00:00",
-    "esito": "attesa",
+    "ultima_uscita": "2026-12-27T21:23:07+00:00",
+    "esito": "ok",
     "slot": "2026-12-27T22:15:00+01:00",
     "condizionale": true,
     "manuale": null,
