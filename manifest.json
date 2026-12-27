@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T07:00:48Z",
+ "generated_at": "2026-12-27T07:45:58Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -2701,7 +2701,6 @@
    15881521300,
    15891233137,
    16635205921,
-   16662808231,
    16663702687,
    16663859207,
    16664049236,
@@ -2964,7 +2963,7 @@
   ]
  },
  "monitor": {
-  "generato": "2026-12-27T06:03:25.878973+00:00",
+  "generato": "2026-12-27T07:43:45.568749+00:00",
   "workflow": {
    "market-wrap/market-wrap.yml": {
     "nomi": [
@@ -3006,8 +3005,8 @@
     "workflow": "imf.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-27T05:30:22+00:00",
-    "esito": "ritardo",
-    "slot": "2026-12-26T07:20:00+01:00",
+    "esito": "attesa",
+    "slot": "2026-12-27T07:20:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
@@ -3023,7 +3022,7 @@
     "stato_workflow": "disabled_manually",
     "ultima_uscita": "2026-11-25T10:09:43+00:00",
     "esito": "disattivato",
-    "slot": "2026-12-26T22:00:00+01:00",
+    "slot": "2026-12-27T08:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3041,9 +3040,9 @@
     "repo": "chat-wrap",
     "workflow": "chat-wrap.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-26T19:07:05+00:00",
+    "ultima_uscita": "2026-12-27T07:11:46+00:00",
     "esito": "ok",
-    "slot": "2026-12-26T20:00:00+01:00",
+    "slot": "2026-12-27T08:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3061,9 +3060,9 @@
     "repo": "FED-Wrap",
     "workflow": "fed_wrap_quotidiano.yaml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-26T07:04:29+00:00",
+    "ultima_uscita": "2026-12-27T07:04:16+00:00",
     "esito": "ok",
-    "slot": "2026-12-26T08:00:00+01:00",
+    "slot": "2026-12-27T08:00:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
@@ -3077,9 +3076,9 @@
     "repo": "Bis-Wrap",
     "workflow": "bis_wrap_quotidiano.yaml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-26T07:34:38+00:00",
+    "ultima_uscita": "2026-12-27T07:35:00+00:00",
     "esito": "ok",
-    "slot": "2026-12-26T08:30:00+01:00",
+    "slot": "2026-12-27T08:30:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
@@ -3306,7 +3305,7 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "pc.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-26T18:41:15+00:00",
+    "ultima_uscita": "2026-12-27T06:05:54+00:00",
     "esito": "nessuna_novita",
     "slot": "2026-12-26T20:37:00+01:00",
     "condizionale": true,
@@ -3317,9 +3316,7 @@
      "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/runs/51998564796",
      "passo": "Genera e invia"
     },
-    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/pc.yml",
-    "causa": "crediti_api",
-    "forzato": "2026-12-27T06:03:25.878973+00:00"
+    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/pc.yml"
    },
    "imf-spglobal-wrap_/istat.yml": {
     "nomi": [
@@ -3348,15 +3345,14 @@
     "repo": "macro-wrap-bot",
     "workflow": "macro_wrap.yaml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-26T06:09:14+00:00",
+    "ultima_uscita": "2026-12-27T06:05:14+00:00",
     "esito": "nessuna_novita",
     "slot": "2026-12-26T21:45:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/macro-wrap-bot/actions/workflows/macro_wrap.yaml",
-    "forzato": "2026-12-27T06:03:25.878973+00:00"
+    "url": "https://github.com/guado77/macro-wrap-bot/actions/workflows/macro_wrap.yaml"
    },
    "imf-spglobal-wrap_/analysis-corner.yml": {
     "nomi": [
@@ -3652,16 +3648,11 @@
    }
   },
   "crediti": {
-   "esauriti": true,
-   "wrap": [
-    "Press corner Wrap"
-   ],
-   "dal": "2026-12-26T19:41:33+00:00"
+   "esauriti": false,
+   "wrap": [],
+   "dal": null
   },
-  "forzati": [
-   "imf-spglobal-wrap_/pc.yml",
-   "macro-wrap-bot/macro_wrap.yaml"
-  ]
+  "forzati": []
  },
  "edizione": {
   "nome": "mattina",
