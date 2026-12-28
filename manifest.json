@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:13:54Z",
+ "generated_at": "2026-12-28T22:17:15Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1759,11 +1759,22 @@
      "name_orig": "serale-2026-12-27.pdf",
      "path": "assets/zerohedge/serale-2026-12-27.pdf",
      "type": "pdf",
-     "date": "2026-12-28T12:20:03Z",
+     "date": "2026-12-28T22:13:25Z",
      "size": 325496,
      "sha": "06f0672bd298a0ab7f78ed87452ae955afe4a107",
      "source": "artifact:zh-wrap/serale/serale-2026-12-27.pdf",
-     "artifact": 18049940443
+     "artifact": 18093340157
+    },
+    {
+     "name": "serale-2026-12-28.pdf",
+     "name_orig": "serale-2026-12-28.pdf",
+     "path": "assets/zerohedge/serale-2026-12-28.pdf",
+     "type": "pdf",
+     "date": "2026-12-28T22:13:25Z",
+     "size": 323379,
+     "sha": "5d8a02d1725eefd4b2ad0a0fd6fee065e94a4155",
+     "source": "artifact:zh-wrap/serale/serale-2026-12-28.pdf",
+     "artifact": 18093340157
     },
     {
      "name": "serale-2026-12-26.pdf",
@@ -1775,24 +1786,13 @@
      "sha": "8e8b4bae677ce7d60e076c331a38b51c747e7b62",
      "source": "artifact:zh-wrap/serale/serale-2026-12-26.pdf",
      "artifact": 18003752956
-    },
-    {
-     "name": "serale-2026-12-25.pdf",
-     "name_orig": "serale-2026-12-25.pdf",
-     "path": "assets/zerohedge/serale-2026-12-25.pdf",
-     "type": "pdf",
-     "date": "2026-12-26T22:11:49Z",
-     "size": 321515,
-     "sha": "f2439bfd27105b4de62ed18c6ac56e698f6c735b",
-     "source": "artifact:zh-wrap/serale/serale-2026-12-25.pdf",
-     "artifact": 17938123593
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-28T12:20:03Z"
+   "updated": "2026-12-28T22:13:25Z"
   },
   {
    "id": "fed",
@@ -1803,6 +1803,48 @@
    "credit": "Federal Reserve",
    "files": [],
    "papers": [
+    {
+     "title": "chicagofed wp2026 25 technology third party service providers central clearing systemic operational risk",
+     "path": "assets/fed/2026-12-28-chicagofed-wp2026-25-technology-third-party-service-providers-central-clearing-systemic-operational-risk.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-28T11:00:00Z",
+     "size": 963030,
+     "sha": "6128f6e4972ce20b8902787304d499eb82b195be",
+     "source": "dati/pdf/ingresso/2026-12-28-chicagofed-wp2026-25-technology-third-party-service-providers-central-clearing-systemic-operational-risk.pdf",
+     "name_orig": "2026-12-28-chicagofed-wp2026-25-technology-third-party-service-providers-central-clearing-systemic-operational-risk.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "nyfed fr 2004wi guide sheet",
+     "path": "assets/fed/2026-12-28-nyfed-fr-2004wi-guide-sheet.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-28T11:00:00Z",
+     "size": 6956,
+     "sha": "c6cdf43f1d63d30be63d4db729414dc77c69a237",
+     "source": "dati/pdf/ingresso/2026-12-28-nyfed-fr-2004wi-guide-sheet.pdf",
+     "name_orig": "2026-12-28-nyfed-fr-2004wi-guide-sheet.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "stlouisfed ote banking analytics overview us banks q3 performance",
+     "path": "assets/fed/2026-12-28-stlouisfed-ote-banking-analytics-overview-us-banks-q3-performance.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-28T11:00:00Z",
+     "size": 64637,
+     "sha": "a317ce9468ecf6fa6ee8e2852229587146abbf5b",
+     "source": "dati/pdf/ingresso/2026-12-28-stlouisfed-ote-banking-analytics-overview-us-banks-q3-performance.pdf",
+     "name_orig": "2026-12-28-stlouisfed-ote-banking-analytics-overview-us-banks-q3-performance.pdf",
+     "credit": "Federal Reserve"
+    },
     {
      "title": "Should We Be Confident about Consumer Confidence’s Ability to Predict Spending?",
      "path": "assets/fed/2026-11-25-stlouisfed-ote-consumer-confidence-ability-to-predict-spending.pdf",
@@ -2040,54 +2082,12 @@
      "source": "dati/pdf/elaborati/2026-10-05-fed-isabella-bank-corporation-approval.pdf",
      "name_orig": "2026-10-05-fed-isabella-bank-corporation-approval.pdf",
      "credit": "Federal Reserve"
-    },
-    {
-     "title": "Federal Reserve Board - Federal Reserve Board announces approval of application by Isabella Bank Corporation",
-     "path": "assets/fed/2026-10-05-fed-isabella-bank-corporation-press-release.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-06",
-     "date": "2026-10-06T10:00:00Z",
-     "size": 107783,
-     "sha": "9874aa390b886f624f7d2498cfc36e2a8c661442",
-     "source": "dati/pdf/elaborati/2026-10-05-fed-isabella-bank-corporation-press-release.pdf",
-     "name_orig": "2026-10-05-fed-isabella-bank-corporation-press-release.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "Insured, but Still on the Hook: Who Bears the Most Risk in Homeowner's Insurance? - Liberty Street Economics",
-     "path": "assets/fed/2026-10-05-nyfed-lse-insured-but-still-on-the-hook-homeowners-insurance.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-06",
-     "date": "2026-10-06T10:00:00Z",
-     "size": 1106219,
-     "sha": "3c321406fb4c09528485092bc248ac47024d5515",
-     "source": "dati/pdf/elaborati/2026-10-05-nyfed-lse-insured-but-still-on-the-hook-homeowners-insurance.pdf",
-     "name_orig": "2026-10-05-nyfed-lse-insured-but-still-on-the-hook-homeowners-insurance.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "Consumption, Savings, and Earnings Responses to Financial Windfalls",
-     "path": "assets/fed/2026-10-05-nyfed-sr1208-financial-windfalls-consumption-savings.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "Rajashri Chakrabarti",
-     "pubdate": "2026-10-06",
-     "date": "2026-10-06T10:00:00Z",
-     "size": 1957898,
-     "sha": "06bfe50764a0a660f6d8db80f81c047ad0a44719",
-     "source": "dati/pdf/elaborati/2026-10-05-nyfed-sr1208-financial-windfalls-consumption-savings.pdf",
-     "name_orig": "2026-10-05-nyfed-sr1208-financial-windfalls-consumption-savings.pdf",
-     "credit": "Federal Reserve"
     }
    ],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-11-26T11:00:00Z"
+   "updated": "2026-12-28T11:00:00Z"
   },
   {
    "id": "bis",
@@ -2843,7 +2843,6 @@
    17476958951,
    17478527282,
    17479944839,
-   17483504842,
    17485457244,
    17495667041,
    17498242801,
@@ -2950,6 +2949,7 @@
    17871602821,
    17873623611,
    17874459022,
+   17875258435,
    17894258396,
    17895693965,
    17896266591,
