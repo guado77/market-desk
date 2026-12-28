@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T21:38:31Z",
+ "generated_at": "2026-12-28T21:45:55Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -2843,7 +2843,6 @@
    17476958951,
    17478527282,
    17479944839,
-   17481803885,
    17483504842,
    17485457244,
    17495667041,
@@ -2907,6 +2906,7 @@
    17704923004,
    17706799811,
    17707762965,
+   17710091334,
    17711428445,
    17711826487,
    17740511736,
@@ -2969,7 +2969,7 @@
   ]
  },
  "monitor": {
-  "generato": "2026-12-28T21:18:41.694652+00:00",
+  "generato": "2026-12-28T21:41:02.011917+00:00",
   "workflow": {
    "market-wrap/market-wrap.yml": {
     "nomi": [
@@ -2978,9 +2978,9 @@
     "repo": "market-wrap",
     "workflow": "market-wrap.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-28T05:05:04+00:00",
+    "ultima_uscita": "2026-12-28T21:35:56+00:00",
     "esito": "ok",
-    "slot": "2026-12-28T06:00:00+01:00",
+    "slot": "2026-12-28T22:30:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3010,7 +3010,7 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "imf.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-28T17:28:27+00:00",
+    "ultima_uscita": "2026-12-28T21:30:06+00:00",
     "esito": "nessuna_novita",
     "slot": "2026-12-28T07:20:00+01:00",
     "condizionale": true,
@@ -3231,8 +3231,8 @@
     "repo": "bloomberg-wrap",
     "workflow": "bloomberg-wrap.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-27T21:23:07+00:00",
-    "esito": "attesa",
+    "ultima_uscita": "2026-12-28T21:23:13+00:00",
+    "esito": "ok",
     "slot": "2026-12-28T22:15:00+01:00",
     "condizionale": true,
     "manuale": null,
@@ -3401,12 +3401,12 @@
     "repo": "desk",
     "workflow": "update-wrap.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-26T06:09:03+00:00",
+    "ultima_uscita": "2026-12-28T21:19:32+00:00",
     "esito": null,
     "slot": null,
     "condizionale": false,
     "manuale": null,
-    "run_in_corso": 1,
+    "run_in_corso": 0,
     "ultimo_fallimento": null,
     "url": "https://github.com/guado77/desk/actions/workflows/update-wrap.yml"
    },
