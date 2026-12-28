@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:51:57Z",
+ "generated_at": "2026-12-28T11:14:30Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1659,6 +1659,28 @@
    "credit": null,
    "files": [
     {
+     "name": "serale-2026-12-27.pdf",
+     "name_orig": "serale-2026-12-27.pdf",
+     "path": "assets/istat/serale-2026-12-27.pdf",
+     "type": "pdf",
+     "date": "2026-12-28T11:03:29Z",
+     "size": 325496,
+     "sha": "06f0672bd298a0ab7f78ed87452ae955afe4a107",
+     "source": "artifact:istat-wrap/serale/serale-2026-12-27.pdf",
+     "artifact": 18043502484
+    },
+    {
+     "name": "serale-2026-12-26.pdf",
+     "name_orig": "serale-2026-12-26.pdf",
+     "path": "assets/istat/serale-2026-12-26.pdf",
+     "type": "pdf",
+     "date": "2026-12-26T11:00:00Z",
+     "size": 323697,
+     "sha": "8e8b4bae677ce7d60e076c331a38b51c747e7b62",
+     "source": "artifact:istat-wrap/serale/serale-2026-12-26.pdf",
+     "artifact": 18043502484
+    },
+    {
      "name": "serale-2026-12-24.pdf",
      "name_orig": "serale-2026-12-24.pdf",
      "path": "assets/istat/serale-2026-12-24.pdf",
@@ -1668,35 +1690,13 @@
      "sha": "32f3ca88f228af3264061e99f83079014d4292b7",
      "source": "artifact:istat-wrap/serale/serale-2026-12-24.pdf",
      "artifact": 17847228738
-    },
-    {
-     "name": "serale-2026-12-23.pdf",
-     "name_orig": "serale-2026-12-23.pdf",
-     "path": "assets/istat/serale-2026-12-23.pdf",
-     "type": "pdf",
-     "date": "2026-12-24T19:39:44Z",
-     "size": 309919,
-     "sha": "eed8d1312d927b7c940cebf1ecdd5d925d4cdd9a",
-     "source": "artifact:istat-wrap/serale/serale-2026-12-23.pdf",
-     "artifact": 17796610537
-    },
-    {
-     "name": "serale-2026-12-22.pdf",
-     "name_orig": "serale-2026-12-22.pdf",
-     "path": "assets/istat/serale-2026-12-22.pdf",
-     "type": "pdf",
-     "date": "2026-12-22T11:00:00Z",
-     "size": 309190,
-     "sha": "f0ffebc290e1fd639e7a501a950ba5e31dad860f",
-     "source": "artifact:istat-wrap/serale/serale-2026-12-22.pdf",
-     "artifact": 17847228738
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-25T12:08:15Z"
+   "updated": "2026-12-28T11:03:29Z"
   },
   {
    "id": "press-corner",
@@ -2915,6 +2915,7 @@
    17754427014,
    17756005729,
    17759808613,
+   17761619912,
    17767506624,
    17770493843,
    17771384200,
