@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T07:45:21Z",
+ "generated_at": "2026-12-29T07:52:44Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -416,35 +416,12 @@
    "kind": "wrap",
    "desc": "Pagina giornaliera Fixed Income (workflow 'Fixed Income giornaliero').",
    "credit": null,
-   "files": [
-    {
-     "name": "fixed-income-giornaliero.png",
-     "name_orig": "fixed-income-giornaliero.png",
-     "path": "assets/fi-giornaliero/fixed-income-giornaliero.png",
-     "type": "png",
-     "date": "2026-12-22T07:45:23Z",
-     "size": 372892,
-     "sha": "4a57e78a98a98c90487c8b082055ab288363524a",
-     "source": "artifact:prova-fixed-income-giornaliero/fixed-income-giornaliero.png",
-     "artifact": 17522429452
-    },
-    {
-     "name": "fixed-income-giornaliero.pdf",
-     "name_orig": "fixed-income-giornaliero.pdf",
-     "path": "assets/fi-giornaliero/fixed-income-giornaliero.pdf",
-     "type": "pdf",
-     "date": "2026-12-22T07:45:23Z",
-     "size": 23688,
-     "sha": "ac52ee6521b8f2c838bbfe409d2a527358c2fa98",
-     "source": "artifact:prova-fixed-income-giornaliero/fixed-income-giornaliero.pdf",
-     "artifact": 17522429452
-    }
-   ],
+   "files": [],
    "papers": [],
    "headlines": [],
    "error": null,
-   "hero": "assets/fi-giornaliero/fixed-income-giornaliero.png",
-   "updated": "2026-12-22T07:45:23Z"
+   "hero": null,
+   "updated": null
   },
   {
    "id": "ice-evening-wrap",
