@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T11:13:26Z",
+ "generated_at": "2026-12-29T12:39:02Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1640,11 +1640,11 @@
      "name_orig": "serale-2026-12-28.pdf",
      "path": "assets/istat/serale-2026-12-28.pdf",
      "type": "pdf",
-     "date": "2026-12-29T11:02:43Z",
+     "date": "2026-12-29T12:09:15Z",
      "size": 323379,
      "sha": "5d8a02d1725eefd4b2ad0a0fd6fee065e94a4155",
      "source": "artifact:istat-wrap/serale/serale-2026-12-28.pdf",
-     "artifact": 18139235334
+     "artifact": 18143006924
     },
     {
      "name": "serale-2026-12-27.pdf",
@@ -1666,14 +1666,14 @@
      "size": 323697,
      "sha": "8e8b4bae677ce7d60e076c331a38b51c747e7b62",
      "source": "artifact:istat-wrap/serale/serale-2026-12-26.pdf",
-     "artifact": 18139235334
+     "artifact": 18143006924
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-29T11:02:43Z"
+   "updated": "2026-12-29T12:09:15Z"
   },
   {
    "id": "press-corner",
@@ -1732,6 +1732,17 @@
    "credit": null,
    "files": [
     {
+     "name": "serale-2026-12-28.pdf",
+     "name_orig": "serale-2026-12-28.pdf",
+     "path": "assets/zerohedge/serale-2026-12-28.pdf",
+     "type": "pdf",
+     "date": "2026-12-29T12:19:33Z",
+     "size": 323379,
+     "sha": "5d8a02d1725eefd4b2ad0a0fd6fee065e94a4155",
+     "source": "artifact:zh-wrap/serale/serale-2026-12-28.pdf",
+     "artifact": 18144226317
+    },
+    {
      "name": "serale-2026-12-27.pdf",
      "name_orig": "serale-2026-12-27.pdf",
      "path": "assets/zerohedge/serale-2026-12-27.pdf",
@@ -1740,17 +1751,6 @@
      "size": 325496,
      "sha": "06f0672bd298a0ab7f78ed87452ae955afe4a107",
      "source": "artifact:zh-wrap/serale/serale-2026-12-27.pdf",
-     "artifact": 18093340157
-    },
-    {
-     "name": "serale-2026-12-28.pdf",
-     "name_orig": "serale-2026-12-28.pdf",
-     "path": "assets/zerohedge/serale-2026-12-28.pdf",
-     "type": "pdf",
-     "date": "2026-12-28T22:13:25Z",
-     "size": 323379,
-     "sha": "5d8a02d1725eefd4b2ad0a0fd6fee065e94a4155",
-     "source": "artifact:zh-wrap/serale/serale-2026-12-28.pdf",
      "artifact": 18093340157
     },
     {
@@ -1769,7 +1769,7 @@
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-28T22:13:25Z"
+   "updated": "2026-12-29T12:19:33Z"
   },
   {
    "id": "fed",
@@ -2824,7 +2824,6 @@
    17539756184,
    17539950801,
    17544324259,
-   17544598427,
    17551763033,
    17553313214,
    17575141452,
@@ -2904,6 +2903,7 @@
    17839634334,
    17843267079,
    17843658066,
+   17847228738,
    17847398618,
    17851377548,
    17851687498,
@@ -2921,6 +2921,7 @@
    17895693965,
    17896266591,
    17903678737,
+   17911302509,
    17914686104,
    17925093377,
    17929230688,
