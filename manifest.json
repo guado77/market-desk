@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T19:17:04Z",
+ "generated_at": "2026-12-29T19:45:28Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1540,6 +1540,17 @@
    "credit": null,
    "files": [
     {
+     "name": "serale-2026-12-28.pdf",
+     "name_orig": "serale-2026-12-28.pdf",
+     "path": "assets/ep-think-tank/serale-2026-12-28.pdf",
+     "type": "pdf",
+     "date": "2026-12-29T19:40:40Z",
+     "size": 323379,
+     "sha": "5d8a02d1725eefd4b2ad0a0fd6fee065e94a4155",
+     "source": "artifact:ep-wrap/serale/serale-2026-12-28.pdf",
+     "artifact": 18178850013
+    },
+    {
      "name": "serale-2026-12-27.pdf",
      "name_orig": "serale-2026-12-27.pdf",
      "path": "assets/ep-think-tank/serale-2026-12-27.pdf",
@@ -1560,24 +1571,13 @@
      "sha": "8e8b4bae677ce7d60e076c331a38b51c747e7b62",
      "source": "artifact:ep-wrap/serale/serale-2026-12-26.pdf",
      "artifact": 17999740294
-    },
-    {
-     "name": "serale-2026-12-25.pdf",
-     "name_orig": "serale-2026-12-25.pdf",
-     "path": "assets/ep-think-tank/serale-2026-12-25.pdf",
-     "type": "pdf",
-     "date": "2026-12-26T20:40:28Z",
-     "size": 321515,
-     "sha": "f2439bfd27105b4de62ed18c6ac56e698f6c735b",
-     "source": "artifact:ep-wrap/serale/serale-2026-12-25.pdf",
-     "artifact": 17934426410
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-28T20:40:42Z"
+   "updated": "2026-12-29T19:40:40Z"
   },
   {
    "id": "eurostat",
@@ -1688,11 +1688,11 @@
      "name_orig": "serale-2026-12-28.pdf",
      "path": "assets/press-corner/serale-2026-12-28.pdf",
      "type": "pdf",
-     "date": "2026-12-29T18:42:00Z",
+     "date": "2026-12-29T19:41:40Z",
      "size": 323379,
      "sha": "5d8a02d1725eefd4b2ad0a0fd6fee065e94a4155",
      "source": "artifact:pc-wrap/serale/serale-2026-12-28.pdf",
-     "artifact": 18173236633
+     "artifact": 18177916450
     },
     {
      "name": "serale-2026-12-27.pdf",
@@ -1710,18 +1710,18 @@
      "name_orig": "serale-2026-12-26.pdf",
      "path": "assets/press-corner/serale-2026-12-26.pdf",
      "type": "pdf",
-     "date": "2026-12-27T19:41:03Z",
+     "date": "2026-12-26T11:00:00Z",
      "size": 323697,
      "sha": "8e8b4bae677ce7d60e076c331a38b51c747e7b62",
      "source": "artifact:pc-wrap/serale/serale-2026-12-26.pdf",
-     "artifact": 17997120114
+     "artifact": 18177916450
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-29T18:42:00Z"
+   "updated": "2026-12-29T19:41:40Z"
   },
   {
    "id": "zerohedge",
@@ -2918,6 +2918,7 @@
    17925093377,
    17929230688,
    17930466528,
+   17931941691,
    17932100137,
    17935374679,
    17956684158,
@@ -2926,6 +2927,7 @@
    17979295041,
    17990541369,
    17993831697,
+   17997120114,
    18036622480,
    18043921319,
    18056100273,
