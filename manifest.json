@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T18:45:20Z",
+ "generated_at": "2026-12-29T19:17:04Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1492,6 +1492,17 @@
    "credit": null,
    "files": [
     {
+     "name": "serale-2026-12-28.pdf",
+     "name_orig": "serale-2026-12-28.pdf",
+     "path": "assets/ecb/serale-2026-12-28.pdf",
+     "type": "pdf",
+     "date": "2026-12-29T19:13:55Z",
+     "size": 323379,
+     "sha": "5d8a02d1725eefd4b2ad0a0fd6fee065e94a4155",
+     "source": "artifact:ecb-wrap/serale/serale-2026-12-28.pdf",
+     "artifact": 18175997187
+    },
+    {
      "name": "serale-2026-12-27.pdf",
      "name_orig": "serale-2026-12-27.pdf",
      "path": "assets/ecb/serale-2026-12-27.pdf",
@@ -1512,24 +1523,13 @@
      "sha": "8e8b4bae677ce7d60e076c331a38b51c747e7b62",
      "source": "artifact:ecb-wrap/serale/serale-2026-12-26.pdf",
      "artifact": 17997542809
-    },
-    {
-     "name": "serale-2026-12-25.pdf",
-     "name_orig": "serale-2026-12-25.pdf",
-     "path": "assets/ecb/serale-2026-12-25.pdf",
-     "type": "pdf",
-     "date": "2026-12-26T20:12:46Z",
-     "size": 321515,
-     "sha": "f2439bfd27105b4de62ed18c6ac56e698f6c735b",
-     "source": "artifact:ecb-wrap/serale/serale-2026-12-25.pdf",
-     "artifact": 17933441455
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-28T20:13:01Z"
+   "updated": "2026-12-29T19:13:55Z"
   },
   {
    "id": "ep-think-tank",
@@ -1592,11 +1592,11 @@
      "name_orig": "serale-2026-12-28.pdf",
      "path": "assets/eurostat/serale-2026-12-28.pdf",
      "type": "pdf",
-     "date": "2026-12-29T18:18:53Z",
+     "date": "2026-12-29T19:13:50Z",
      "size": 323379,
      "sha": "5d8a02d1725eefd4b2ad0a0fd6fee065e94a4155",
      "source": "artifact:estat-wrap/serale/serale-2026-12-28.pdf",
-     "artifact": 18171491260
+     "artifact": 18174914812
     },
     {
      "name": "serale-2026-12-27.pdf",
@@ -1618,14 +1618,14 @@
      "size": 323697,
      "sha": "8e8b4bae677ce7d60e076c331a38b51c747e7b62",
      "source": "artifact:estat-wrap/serale/serale-2026-12-26.pdf",
-     "artifact": 18171491260
+     "artifact": 18174914812
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-29T18:18:53Z"
+   "updated": "2026-12-29T19:13:50Z"
   },
   {
    "id": "istat",
@@ -2877,6 +2877,7 @@
    17788230850,
    17791445715,
    17792662475,
+   17794071963,
    17794707400,
    17795558458,
    17796267951,
@@ -2916,6 +2917,7 @@
    17914686104,
    17925093377,
    17929230688,
+   17930466528,
    17932100137,
    17935374679,
    17956684158,
