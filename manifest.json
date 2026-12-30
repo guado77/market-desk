@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T05:39:41Z",
+ "generated_at": "2026-12-30T06:22:30Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -207,6 +207,17 @@
    "credit": null,
    "files": [
     {
+     "name": "card-2026-12-30-0606Z.png",
+     "name_orig": "card-2026-12-30-0606Z.png",
+     "path": "assets/desk/card-2026-12-30-0606Z.png",
+     "type": "png",
+     "date": "2026-12-30T06:06:00Z",
+     "size": 138234,
+     "sha": "d9cc0e86de4b7af112b15566afc17347147a4578",
+     "source": "out/card-2026-12-30-0606Z.png",
+     "artifact": null
+    },
+    {
      "name": "card-2026-12-29-2119Z.png",
      "name_orig": "card-2026-12-29-2119Z.png",
      "path": "assets/desk/card-2026-12-29-2119Z.png",
@@ -249,24 +260,13 @@
      "sha": "f5561b4ddb31848393a2c903c48cc315cf257d8c",
      "source": "out/card-2026-12-26-0609Z.png",
      "artifact": null
-    },
-    {
-     "name": "card-2026-12-25-2119Z.png",
-     "name_orig": "card-2026-12-25-2119Z.png",
-     "path": "assets/desk/card-2026-12-25-2119Z.png",
-     "type": "png",
-     "date": "2026-12-25T21:19:00Z",
-     "size": 138459,
-     "sha": "251891160dd872b313a2aa9bac0712da26ba9022",
-     "source": "out/card-2026-12-25-2119Z.png",
-     "artifact": null
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
-   "hero": "assets/desk/card-2026-12-29-2119Z.png",
-   "updated": "2026-12-29T21:19:00Z"
+   "hero": "assets/desk/card-2026-12-30-0606Z.png",
+   "updated": "2026-12-30T06:06:00Z"
   },
   {
    "id": "tvol-wrap",
@@ -1503,6 +1503,17 @@
    "credit": null,
    "files": [
     {
+     "name": "serale-2026-12-29.pdf",
+     "name_orig": "serale-2026-12-29.pdf",
+     "path": "assets/ecb/serale-2026-12-29.pdf",
+     "type": "pdf",
+     "date": "2026-12-30T06:06:41Z",
+     "size": 329197,
+     "sha": "45ffcd519e75923d3da0aa7005797643cbe41745",
+     "source": "artifact:ecb-wrap/serale/serale-2026-12-29.pdf",
+     "artifact": 18215892487
+    },
+    {
      "name": "serale-2026-12-28.pdf",
      "name_orig": "serale-2026-12-28.pdf",
      "path": "assets/ecb/serale-2026-12-28.pdf",
@@ -1523,24 +1534,13 @@
      "sha": "06f0672bd298a0ab7f78ed87452ae955afe4a107",
      "source": "artifact:ecb-wrap/serale/serale-2026-12-27.pdf",
      "artifact": 18081489981
-    },
-    {
-     "name": "serale-2026-12-26.pdf",
-     "name_orig": "serale-2026-12-26.pdf",
-     "path": "assets/ecb/serale-2026-12-26.pdf",
-     "type": "pdf",
-     "date": "2026-12-27T20:13:32Z",
-     "size": 323697,
-     "sha": "8e8b4bae677ce7d60e076c331a38b51c747e7b62",
-     "source": "artifact:ecb-wrap/serale/serale-2026-12-26.pdf",
-     "artifact": 17997542809
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-29T20:14:32Z"
+   "updated": "2026-12-30T06:06:41Z"
   },
   {
    "id": "ep-think-tank",
@@ -1647,6 +1647,17 @@
    "credit": null,
    "files": [
     {
+     "name": "serale-2026-12-29.pdf",
+     "name_orig": "serale-2026-12-29.pdf",
+     "path": "assets/istat/serale-2026-12-29.pdf",
+     "type": "pdf",
+     "date": "2026-12-30T06:06:44Z",
+     "size": 329197,
+     "sha": "45ffcd519e75923d3da0aa7005797643cbe41745",
+     "source": "artifact:istat-wrap/serale/serale-2026-12-29.pdf",
+     "artifact": 18215957233
+    },
+    {
      "name": "serale-2026-12-28.pdf",
      "name_orig": "serale-2026-12-28.pdf",
      "path": "assets/istat/serale-2026-12-28.pdf",
@@ -1667,24 +1678,13 @@
      "sha": "06f0672bd298a0ab7f78ed87452ae955afe4a107",
      "source": "artifact:istat-wrap/serale/serale-2026-12-27.pdf",
      "artifact": 18080683022
-    },
-    {
-     "name": "serale-2026-12-26.pdf",
-     "name_orig": "serale-2026-12-26.pdf",
-     "path": "assets/istat/serale-2026-12-26.pdf",
-     "type": "pdf",
-     "date": "2026-12-26T11:00:00Z",
-     "size": 323697,
-     "sha": "8e8b4bae677ce7d60e076c331a38b51c747e7b62",
-     "source": "artifact:istat-wrap/serale/serale-2026-12-26.pdf",
-     "artifact": 18178820762
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-29T19:50:31Z"
+   "updated": "2026-12-30T06:06:44Z"
   },
   {
    "id": "press-corner",
@@ -1694,6 +1694,17 @@
    "desc": "Press corner della Commissione UE.",
    "credit": null,
    "files": [
+    {
+     "name": "serale-2026-12-29.pdf",
+     "name_orig": "serale-2026-12-29.pdf",
+     "path": "assets/press-corner/serale-2026-12-29.pdf",
+     "type": "pdf",
+     "date": "2026-12-30T06:06:54Z",
+     "size": 329197,
+     "sha": "45ffcd519e75923d3da0aa7005797643cbe41745",
+     "source": "artifact:pc-wrap/serale/serale-2026-12-29.pdf",
+     "artifact": 18215509726
+    },
     {
      "name": "serale-2026-12-28.pdf",
      "name_orig": "serale-2026-12-28.pdf",
@@ -1715,24 +1726,13 @@
      "sha": "06f0672bd298a0ab7f78ed87452ae955afe4a107",
      "source": "artifact:pc-wrap/serale/serale-2026-12-27.pdf",
      "artifact": 18081263282
-    },
-    {
-     "name": "serale-2026-12-26.pdf",
-     "name_orig": "serale-2026-12-26.pdf",
-     "path": "assets/press-corner/serale-2026-12-26.pdf",
-     "type": "pdf",
-     "date": "2026-12-26T11:00:00Z",
-     "size": 323697,
-     "sha": "8e8b4bae677ce7d60e076c331a38b51c747e7b62",
-     "source": "artifact:pc-wrap/serale/serale-2026-12-26.pdf",
-     "artifact": 18177916450
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-29T19:41:40Z"
+   "updated": "2026-12-30T06:06:54Z"
   },
   {
    "id": "zerohedge",
@@ -1792,125 +1792,13 @@
    "files": [],
    "papers": [
     {
-     "title": "chicagofed wp2026 25 technology third party service providers central clearing systemic operational risk",
-     "path": "assets/fed/2026-12-28-chicagofed-wp2026-25-technology-third-party-service-providers-central-clearing-systemic-operational-risk.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": "2026-12-29",
-     "date": "2026-12-29T11:00:00Z",
-     "size": 963030,
-     "sha": "6128f6e4972ce20b8902787304d499eb82b195be",
-     "source": "dati/pdf/ingresso/2026-12-28-chicagofed-wp2026-25-technology-third-party-service-providers-central-clearing-systemic-operational-risk.pdf",
-     "name_orig": "2026-12-28-chicagofed-wp2026-25-technology-third-party-service-providers-central-clearing-systemic-operational-risk.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "stlouisfed ote banking analytics overview us banks q3 performance",
-     "path": "assets/fed/2026-12-28-stlouisfed-ote-banking-analytics-overview-us-banks-q3-performance.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": "2026-12-29",
-     "date": "2026-12-29T11:00:00Z",
-     "size": 64637,
-     "sha": "a317ce9468ecf6fa6ee8e2852229587146abbf5b",
-     "source": "dati/pdf/ingresso/2026-12-28-stlouisfed-ote-banking-analytics-overview-us-banks-q3-performance.pdf",
-     "name_orig": "2026-12-28-stlouisfed-ote-banking-analytics-overview-us-banks-q3-performance.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "dallasfed bcs december 2026 banking conditions survey",
-     "path": "assets/fed/2026-12-29-dallasfed-bcs-december-2026-banking-conditions-survey.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": null,
-     "date": "2026-12-29T11:00:00Z",
-     "size": 707778,
-     "sha": "a4406cd5148b195b1524e0a03d947049f1bcd0f7",
-     "source": "dati/pdf/ingresso/2026-12-29-dallasfed-bcs-december-2026-banking-conditions-survey.pdf",
-     "name_orig": "2026-12-29-dallasfed-bcs-december-2026-banking-conditions-survey.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "dallasfed bcs december 2026 special questions credit standards loan demand",
-     "path": "assets/fed/2026-12-29-dallasfed-bcs-december-2026-special-questions-credit-standards-loan-demand.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": null,
-     "date": "2026-12-29T11:00:00Z",
-     "size": 99395,
-     "sha": "c1b850072b8a8c9a6734775c4d35a7763fc89a74",
-     "source": "dati/pdf/ingresso/2026-12-29-dallasfed-bcs-december-2026-special-questions-credit-standards-loan-demand.pdf",
-     "name_orig": "2026-12-29-dallasfed-bcs-december-2026-special-questions-credit-standards-loan-demand.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "fed cra 2027 asset size thresholds",
-     "path": "assets/fed/2026-12-29-fed-cra-2027-asset-size-thresholds.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": null,
-     "date": "2026-12-29T11:00:00Z",
-     "size": 55597,
-     "sha": "f89d244a861671f60114c943b4f2cd1c57b30b7f",
-     "source": "dati/pdf/ingresso/2026-12-29-fed-cra-2027-asset-size-thresholds.pdf",
-     "name_orig": "2026-12-29-fed-cra-2027-asset-size-thresholds.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "fed fr notice cra 2027 asset size thresholds",
-     "path": "assets/fed/2026-12-29-fed-fr-notice-cra-2027-asset-size-thresholds.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": null,
-     "date": "2026-12-29T11:00:00Z",
-     "size": 157557,
-     "sha": "6dcc8fc8709d4306f6c434bf3be82f273ff51986",
-     "source": "dati/pdf/ingresso/2026-12-29-fed-fr-notice-cra-2027-asset-size-thresholds.pdf",
-     "name_orig": "2026-12-29-fed-fr-notice-cra-2027-asset-size-thresholds.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "nyfed fr 2004wi guide sheet",
-     "path": "assets/fed/2026-12-29-nyfed-fr-2004wi-guide-sheet.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": null,
-     "date": "2026-12-29T11:00:00Z",
-     "size": 6953,
-     "sha": "c8844b0f4c84cffe7d066e9a16f9ed8d94d20459",
-     "source": "dati/pdf/ingresso/2026-12-29-nyfed-fr-2004wi-guide-sheet.pdf",
-     "name_orig": "2026-12-29-nyfed-fr-2004wi-guide-sheet.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "stlouisfed ote beyond fed expectations what drives treasury yields",
-     "path": "assets/fed/2026-12-29-stlouisfed-ote-beyond-fed-expectations-what-drives-treasury-yields.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": null,
-     "pubdate": null,
-     "date": "2026-12-29T11:00:00Z",
-     "size": 359218,
-     "sha": "1ddb3c601960144b1fe8692b7fdbab779c5c128b",
-     "source": "dati/pdf/ingresso/2026-12-29-stlouisfed-ote-beyond-fed-expectations-what-drives-treasury-yields.pdf",
-     "name_orig": "2026-12-29-stlouisfed-ote-beyond-fed-expectations-what-drives-treasury-yields.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
      "title": "dallasfed tbos december 2026 special questions wages prices outlook",
      "path": "assets/fed/2026-12-28-dallasfed-tbos-december-2026-special-questions-wages-prices-outlook.pdf",
      "url": null,
      "fonte": null,
      "authors": null,
-     "pubdate": null,
-     "date": "2026-12-28T11:00:00Z",
+     "pubdate": "2026-12-30",
+     "date": "2026-12-30T11:00:00Z",
      "size": 1553314,
      "sha": "6eeee0bb767ee8b72159651756e909abbb53cb30",
      "source": "dati/pdf/ingresso/2026-12-28-dallasfed-tbos-december-2026-special-questions-wages-prices-outlook.pdf",
@@ -1923,12 +1811,82 @@
      "url": null,
      "fonte": null,
      "authors": null,
-     "pubdate": null,
-     "date": "2026-12-28T11:00:00Z",
+     "pubdate": "2026-12-30",
+     "date": "2026-12-30T11:00:00Z",
      "size": 648824,
      "sha": "380a2ebeb787e33d686d70848719f1b9b354c115",
      "source": "dati/pdf/ingresso/2026-12-28-dallasfed-tmos-december-2026-manufacturing-activity-accelerates.pdf",
      "name_orig": "2026-12-28-dallasfed-tmos-december-2026-manufacturing-activity-accelerates.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "dallasfed bcs december 2026 banking conditions survey",
+     "path": "assets/fed/2026-12-29-dallasfed-bcs-december-2026-banking-conditions-survey.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": "2026-12-30",
+     "date": "2026-12-30T11:00:00Z",
+     "size": 707778,
+     "sha": "a4406cd5148b195b1524e0a03d947049f1bcd0f7",
+     "source": "dati/pdf/ingresso/2026-12-29-dallasfed-bcs-december-2026-banking-conditions-survey.pdf",
+     "name_orig": "2026-12-29-dallasfed-bcs-december-2026-banking-conditions-survey.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "dallasfed bcs december 2026 special questions credit standards loan demand",
+     "path": "assets/fed/2026-12-29-dallasfed-bcs-december-2026-special-questions-credit-standards-loan-demand.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": "2026-12-30",
+     "date": "2026-12-30T11:00:00Z",
+     "size": 99395,
+     "sha": "c1b850072b8a8c9a6734775c4d35a7763fc89a74",
+     "source": "dati/pdf/ingresso/2026-12-29-dallasfed-bcs-december-2026-special-questions-credit-standards-loan-demand.pdf",
+     "name_orig": "2026-12-29-dallasfed-bcs-december-2026-special-questions-credit-standards-loan-demand.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "fed cra 2027 asset size thresholds",
+     "path": "assets/fed/2026-12-29-fed-cra-2027-asset-size-thresholds.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": "2026-12-30",
+     "date": "2026-12-30T11:00:00Z",
+     "size": 55597,
+     "sha": "f89d244a861671f60114c943b4f2cd1c57b30b7f",
+     "source": "dati/pdf/ingresso/2026-12-29-fed-cra-2027-asset-size-thresholds.pdf",
+     "name_orig": "2026-12-29-fed-cra-2027-asset-size-thresholds.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "fed fr notice cra 2027 asset size thresholds",
+     "path": "assets/fed/2026-12-29-fed-fr-notice-cra-2027-asset-size-thresholds.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": "2026-12-30",
+     "date": "2026-12-30T11:00:00Z",
+     "size": 157557,
+     "sha": "6dcc8fc8709d4306f6c434bf3be82f273ff51986",
+     "source": "dati/pdf/ingresso/2026-12-29-fed-fr-notice-cra-2027-asset-size-thresholds.pdf",
+     "name_orig": "2026-12-29-fed-fr-notice-cra-2027-asset-size-thresholds.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "stlouisfed ote beyond fed expectations what drives treasury yields",
+     "path": "assets/fed/2026-12-29-stlouisfed-ote-beyond-fed-expectations-what-drives-treasury-yields.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": "2026-12-30",
+     "date": "2026-12-30T11:00:00Z",
+     "size": 359218,
+     "sha": "1ddb3c601960144b1fe8692b7fdbab779c5c128b",
+     "source": "dati/pdf/ingresso/2026-12-29-stlouisfed-ote-beyond-fed-expectations-what-drives-treasury-yields.pdf",
+     "name_orig": "2026-12-29-stlouisfed-ote-beyond-fed-expectations-what-drives-treasury-yields.pdf",
      "credit": "Federal Reserve"
     },
     {
@@ -2070,12 +2028,54 @@
      "source": "dati/pdf/elaborati/2026-10-06-dallasfed-productivity-key-raising-living-standards.pdf",
      "name_orig": "2026-10-06-dallasfed-productivity-key-raising-living-standards.pdf",
      "credit": "Federal Reserve"
+    },
+    {
+     "title": "Tariffs increased in 2025; why did U.S. imports grow? - Dallasfed.org",
+     "path": "assets/fed/2026-10-06-dallasfed-tariffs-increased-2025-why-us-imports-grew.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": "",
+     "pubdate": "2026-10-07",
+     "date": "2026-10-07T10:00:00Z",
+     "size": 407025,
+     "sha": "014e2b08725b1a9ffb35bf79e4f9fd8f8705b511",
+     "source": "dati/pdf/elaborati/2026-10-06-dallasfed-tariffs-increased-2025-why-us-imports-grew.pdf",
+     "name_orig": "2026-10-06-dallasfed-tariffs-increased-2025-why-us-imports-grew.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "Speech by Vice Chair for Supervision Bowman on modernizing regulation and supervision",
+     "path": "assets/fed/2026-10-06-fed-bowman-modernizing-regulatory-supervisory-landscape.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": "Federal Reserve Board",
+     "pubdate": "2026-10-07",
+     "date": "2026-10-07T10:00:00Z",
+     "size": 166516,
+     "sha": "8aec6d75a784e88afaef563fb5010aa356621798",
+     "source": "dati/pdf/elaborati/2026-10-06-fed-bowman-modernizing-regulatory-supervisory-landscape.pdf",
+     "name_orig": "2026-10-06-fed-bowman-modernizing-regulatory-supervisory-landscape.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "Global Supply Chain Pressure Index (GSCPI) - FEDERAL RESERVE BANK of NEW YORK",
+     "path": "assets/fed/2026-10-06-nyfed-global-supply-chain-pressure-index-september-2026.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": "",
+     "pubdate": "2026-10-07",
+     "date": "2026-10-07T10:00:00Z",
+     "size": 1227676,
+     "sha": "7f404a87131d634b4e89e69c8ecbf2924b7289aa",
+     "source": "dati/pdf/elaborati/2026-10-06-nyfed-global-supply-chain-pressure-index-september-2026.pdf",
+     "name_orig": "2026-10-06-nyfed-global-supply-chain-pressure-index-september-2026.pdf",
+     "credit": "Federal Reserve"
     }
    ],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-29T11:00:00Z"
+   "updated": "2026-12-30T11:00:00Z"
   },
   {
    "id": "bis",
@@ -2690,11 +2690,6 @@
    16855114157,
    16871535549,
    16965165239,
-   16967678553,
-   16968039516,
-   16968676174,
-   16969115311,
-   16969180608,
    16971460284,
    16977672661,
    16978533979,
@@ -2938,10 +2933,13 @@
    17979295041,
    17990541369,
    17993831697,
+   17995535830,
    17997120114,
+   18024689883,
    18036622480,
    18043502484,
    18043921319,
+   18048277555,
    18056100273,
    18072930403,
    18088123482,
@@ -2958,7 +2956,7 @@
   ]
  },
  "monitor": {
-  "generato": "2026-12-29T21:41:34.527791+00:00",
+  "generato": "2026-12-30T06:04:24.443398+00:00",
   "workflow": {
    "market-wrap/market-wrap.yml": {
     "nomi": [
@@ -2967,9 +2965,9 @@
     "repo": "market-wrap",
     "workflow": "market-wrap.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-29T21:36:10+00:00",
+    "ultima_uscita": "2026-12-30T05:05:18+00:00",
     "esito": "ok",
-    "slot": "2026-12-29T22:30:00+01:00",
+    "slot": "2026-12-30T06:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -2999,7 +2997,7 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "imf.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-29T21:28:41+00:00",
+    "ultima_uscita": "2026-12-30T05:29:50+00:00",
     "esito": "ritardo",
     "slot": "2026-12-29T07:20:00+01:00",
     "condizionale": true,
@@ -3110,7 +3108,7 @@
     "stato_workflow": "disabled_manually",
     "ultima_uscita": "2026-11-25T10:11:46+00:00",
     "esito": "disattivato",
-    "slot": "2026-12-29T10:00:00+01:00",
+    "slot": "2026-12-29T23:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3128,9 +3126,9 @@
     "repo": "pun-wrap",
     "workflow": "pun-wrap.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-29T09:10:10+00:00",
+    "ultima_uscita": "2026-12-29T22:08:03+00:00",
     "esito": "ok",
-    "slot": "2026-12-29T10:00:00+01:00",
+    "slot": "2026-12-29T23:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3168,9 +3166,9 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "zh.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-29T12:19:30+00:00",
+    "ultima_uscita": "2026-12-29T22:12:04+00:00",
     "esito": "ok",
-    "slot": "2026-12-29T13:00:00+01:00",
+    "slot": "2026-12-29T23:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3205,7 +3203,7 @@
     "workflow": "wrap.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-29T18:03:41+00:00",
-    "esito": "attesa",
+    "esito": "mancata",
     "slot": "2026-12-29T20:00:00+01:00",
     "condizionale": false,
     "manuale": "richiede il captcha ICE dal PC: si avvia a mano",
@@ -3241,7 +3239,7 @@
     "workflow": "ecb.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-29T19:13:51+00:00",
-    "esito": "attesa",
+    "esito": "nessuna_novita",
     "slot": "2026-12-29T21:07:00+01:00",
     "condizionale": true,
     "manuale": null,
@@ -3252,7 +3250,8 @@
      "passo": "Genera e invia"
     },
     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/ecb.yml",
-    "causa": "crediti_api"
+    "causa": "crediti_api",
+    "forzato": "2026-12-30T06:04:24.443398+00:00"
    },
    "imf-spglobal-wrap_/ep.yml": {
     "nomi": [
@@ -3302,7 +3301,7 @@
     "workflow": "pc.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-29T18:41:58+00:00",
-    "esito": "attesa",
+    "esito": "nessuna_novita",
     "slot": "2026-12-29T20:37:00+01:00",
     "condizionale": true,
     "manuale": null,
@@ -3313,7 +3312,8 @@
      "passo": "Genera e invia"
     },
     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/pc.yml",
-    "causa": "crediti_api"
+    "causa": "crediti_api",
+    "forzato": "2026-12-30T06:04:24.443398+00:00"
    },
    "imf-spglobal-wrap_/istat.yml": {
     "nomi": [
@@ -3334,7 +3334,8 @@
      "passo": "Genera e invia"
     },
     "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/istat.yml",
-    "causa": "crediti_api"
+    "causa": "crediti_api",
+    "forzato": "2026-12-30T06:04:24.443398+00:00"
    },
    "macro-wrap-bot/macro_wrap.yaml": {
     "nomi": [
@@ -3344,13 +3345,14 @@
     "workflow": "macro_wrap.yaml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-29T06:04:58+00:00",
-    "esito": "attesa",
+    "esito": "nessuna_novita",
     "slot": "2026-12-29T21:45:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/macro-wrap-bot/actions/workflows/macro_wrap.yaml"
+    "url": "https://github.com/guado77/macro-wrap-bot/actions/workflows/macro_wrap.yaml",
+    "forzato": "2026-12-30T06:04:24.443398+00:00"
    },
    "imf-spglobal-wrap_/analysis-corner.yml": {
     "nomi": [
@@ -3359,9 +3361,9 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "analysis-corner.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-29T21:08:19+00:00",
+    "ultima_uscita": "2026-12-29T22:08:42+00:00",
     "esito": "ok",
-    "slot": "2026-12-28T23:00:00+01:00",
+    "slot": "2026-12-29T23:00:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
@@ -3375,9 +3377,9 @@
     "repo": "fi-wrap",
     "workflow": "fi-giornaliero.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-28T22:10:30+00:00",
+    "ultima_uscita": "2026-12-29T22:08:25+00:00",
     "esito": "ok",
-    "slot": "2026-12-28T23:00:00+01:00",
+    "slot": "2026-12-29T23:00:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
@@ -3393,12 +3395,13 @@
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-29T21:19:29+00:00",
     "esito": "mancata",
-    "slot": "2026-12-28T23:15:00+01:00",
+    "slot": "2026-12-29T23:15:00+01:00",
     "condizionale": false,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/desk/actions/workflows/update-wrap.yml"
+    "url": "https://github.com/guado77/desk/actions/workflows/update-wrap.yml",
+    "forzato": "2026-12-30T06:04:24.443398+00:00"
    },
    "Blas-Weekly-Wrap/blas-weekly.yml": {
     "nomi": [
@@ -3540,13 +3543,14 @@
     "workflow": "dts.yml",
     "stato_workflow": "active",
     "ultima_uscita": "2026-12-29T21:25:07+00:00",
-    "esito": null,
-    "slot": null,
+    "esito": "nessuna_novita",
+    "slot": "2026-12-29T23:20:00+01:00",
     "condizionale": true,
     "manuale": null,
     "run_in_corso": 0,
     "ultimo_fallimento": null,
-    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/dts.yml"
+    "url": "https://github.com/guado77/imf-spglobal-wrap_/actions/workflows/dts.yml",
+    "forzato": "2026-12-30T06:04:24.443398+00:00"
    },
    "imf-spglobal-wrap_/cbo.yml": {
     "nomi": [
@@ -3555,8 +3559,8 @@
     "repo": "imf-spglobal-wrap_",
     "workflow": "cbo.yml",
     "stato_workflow": "active",
-    "ultima_uscita": "2026-12-29T19:25:13+00:00",
-    "esito": "attesa",
+    "ultima_uscita": "2026-12-29T22:23:14+00:00",
+    "esito": "ritardo",
     "slot": "2026-12-29T21:20:00+01:00",
     "condizionale": true,
     "manuale": null,
@@ -3654,7 +3658,14 @@
    ],
    "dal": "2026-12-29T19:41:43+00:00"
   },
-  "forzati": []
+  "forzati": [
+   "desk/update-wrap.yml",
+   "imf-spglobal-wrap_/dts.yml",
+   "imf-spglobal-wrap_/ecb.yml",
+   "imf-spglobal-wrap_/istat.yml",
+   "imf-spglobal-wrap_/pc.yml",
+   "macro-wrap-bot/macro_wrap.yaml"
+  ]
  },
  "edizione": {
   "nome": "mattina",
