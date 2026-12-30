@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T09:46:17Z",
+ "generated_at": "2026-12-30T10:46:05Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -843,12 +843,35 @@
    "kind": "wrap",
    "desc": "Inflazione area euro: uscita PDF e tabelle Excel.",
    "credit": null,
-   "files": [],
+   "files": [
+    {
+     "name": "inflazione-2026-12.pdf",
+     "name_orig": "inflazione-2026-12.pdf",
+     "path": "assets/hicp-wrap/inflazione-2026-12.pdf",
+     "type": "pdf",
+     "date": "2026-12-30T10:41:32Z",
+     "size": 6194760,
+     "sha": "350fd6bc97ed41921523b37b2629c81be7400af9",
+     "source": "artifact:uscita/uscita/inflazione-2026-12.pdf",
+     "artifact": 18233956298
+    },
+    {
+     "name": "inflazione-2026-12.xlsx",
+     "name_orig": "inflazione-2026-12.xlsx",
+     "path": "assets/hicp-wrap/inflazione-2026-12.xlsx",
+     "type": "xlsx",
+     "date": "2026-12-30T10:41:32Z",
+     "size": 548479,
+     "sha": "74c34f978cd08b025efc6c1ebe67c6c88d017cfe",
+     "source": "artifact:uscita/uscita/inflazione-2026-12.xlsx",
+     "artifact": 18233956298
+    }
+   ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": null
+   "updated": "2026-12-30T10:41:32Z"
   },
   {
    "id": "blas-weekly",
@@ -1889,6 +1912,20 @@
      "credit": "Federal Reserve"
     },
     {
+     "title": "In Review President Williams on the Economic Outlook; Visiting the Bronx; AI and the Labor Market; and More",
+     "path": "assets/fed/In_Review_President_Williams_on_the_Economic_Outlook_Visiting_the_Bronx_AI_and_the_Labor_Market_and_More.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-30T10:44:08Z",
+     "size": 801903,
+     "sha": "f055b0c1425ad0dd58cc7083acbbdb01e482668f",
+     "source": "dati/pdf/ingresso/In Review President Williams on the Economic Outlook; Visiting the Bronx; AI and the Labor Market; and More.pdf",
+     "name_orig": "In Review President Williams on the Economic Outlook; Visiting the Bronx; AI and the Labor Market; and More.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
      "title": "Should We Be Confident about Consumer Confidence’s Ability to Predict Spending?",
      "path": "assets/fed/2026-11-25-stlouisfed-ote-consumer-confidence-ability-to-predict-spending.pdf",
      "url": "https://www.stlouisfed.org/on-the-economy/2026/nov/consumer-confidence-ability-predict-spending",
@@ -2054,20 +2091,6 @@
      "sha": "8aec6d75a784e88afaef563fb5010aa356621798",
      "source": "dati/pdf/elaborati/2026-10-06-fed-bowman-modernizing-regulatory-supervisory-landscape.pdf",
      "name_orig": "2026-10-06-fed-bowman-modernizing-regulatory-supervisory-landscape.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "Global Supply Chain Pressure Index (GSCPI) - FEDERAL RESERVE BANK of NEW YORK",
-     "path": "assets/fed/2026-10-06-nyfed-global-supply-chain-pressure-index-september-2026.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-07",
-     "date": "2026-10-07T10:00:00Z",
-     "size": 1227676,
-     "sha": "7f404a87131d634b4e89e69c8ecbf2924b7289aa",
-     "source": "dati/pdf/elaborati/2026-10-06-nyfed-global-supply-chain-pressure-index-september-2026.pdf",
-     "name_orig": "2026-10-06-nyfed-global-supply-chain-pressure-index-september-2026.pdf",
      "credit": "Federal Reserve"
     }
    ],
