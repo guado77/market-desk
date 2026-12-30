@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T22:11:56Z",
+ "generated_at": "2026-12-30T22:17:02Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -1769,11 +1769,22 @@
      "name_orig": "serale-2026-12-29.pdf",
      "path": "assets/zerohedge/serale-2026-12-29.pdf",
      "type": "pdf",
-     "date": "2026-12-30T12:19:07Z",
+     "date": "2026-12-30T22:12:55Z",
      "size": 329197,
      "sha": "45ffcd519e75923d3da0aa7005797643cbe41745",
      "source": "artifact:zh-wrap/serale/serale-2026-12-29.pdf",
-     "artifact": 18240630718
+     "artifact": 18282825487
+    },
+    {
+     "name": "serale-2026-12-30.pdf",
+     "name_orig": "serale-2026-12-30.pdf",
+     "path": "assets/zerohedge/serale-2026-12-30.pdf",
+     "type": "pdf",
+     "date": "2026-12-30T22:12:55Z",
+     "size": 332709,
+     "sha": "b0c9249d7adfbfc311a8b715ca31405201ca6818",
+     "source": "artifact:zh-wrap/serale/serale-2026-12-30.pdf",
+     "artifact": 18282825487
     },
     {
      "name": "serale-2026-12-28.pdf",
@@ -1785,24 +1796,13 @@
      "sha": "5d8a02d1725eefd4b2ad0a0fd6fee065e94a4155",
      "source": "artifact:zh-wrap/serale/serale-2026-12-28.pdf",
      "artifact": 18189510006
-    },
-    {
-     "name": "serale-2026-12-27.pdf",
-     "name_orig": "serale-2026-12-27.pdf",
-     "path": "assets/zerohedge/serale-2026-12-27.pdf",
-     "type": "pdf",
-     "date": "2026-12-28T22:13:25Z",
-     "size": 325496,
-     "sha": "06f0672bd298a0ab7f78ed87452ae955afe4a107",
-     "source": "artifact:zh-wrap/serale/serale-2026-12-27.pdf",
-     "artifact": 18093340157
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
    "hero": null,
-   "updated": "2026-12-30T12:19:07Z"
+   "updated": "2026-12-30T22:12:55Z"
   },
   {
    "id": "fed",
@@ -1909,6 +1909,48 @@
      "sha": "1ddb3c601960144b1fe8692b7fdbab779c5c128b",
      "source": "dati/pdf/ingresso/2026-12-29-stlouisfed-ote-beyond-fed-expectations-what-drives-treasury-yields.pdf",
      "name_orig": "2026-12-29-stlouisfed-ote-beyond-fed-expectations-what-drives-treasury-yields.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "atlantafed survey business uncertainty december",
+     "path": "assets/fed/2026-12-30-atlantafed-survey-business-uncertainty-december.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-30T11:00:00Z",
+     "size": 1048456,
+     "sha": "1c2b4370bd99d60fb8900b24c750c8757e55080d",
+     "source": "dati/pdf/ingresso/2026-12-30-atlantafed-survey-business-uncertainty-december.pdf",
+     "name_orig": "2026-12-30-atlantafed-survey-business-uncertainty-december.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "chicagofed labor market indicators december advance",
+     "path": "assets/fed/2026-12-30-chicagofed-labor-market-indicators-december-advance.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-30T11:00:00Z",
+     "size": 1230450,
+     "sha": "155be80a7c6fe19588943ca2d96ead3d55d2413a",
+     "source": "dati/pdf/ingresso/2026-12-30-chicagofed-labor-market-indicators-december-advance.pdf",
+     "name_orig": "2026-12-30-chicagofed-labor-market-indicators-december-advance.pdf",
+     "credit": "Federal Reserve"
+    },
+    {
+     "title": "fed fomc minutes december 8 9 2026",
+     "path": "assets/fed/2026-12-30-fed-fomc-minutes-december-8-9-2026.pdf",
+     "url": null,
+     "fonte": null,
+     "authors": null,
+     "pubdate": null,
+     "date": "2026-12-30T11:00:00Z",
+     "size": 377127,
+     "sha": "de2ac409853ead1576eb84dc21f70b87e8c256ef",
+     "source": "dati/pdf/ingresso/2026-12-30-fed-fomc-minutes-december-8-9-2026.pdf",
+     "name_orig": "2026-12-30-fed-fomc-minutes-december-8-9-2026.pdf",
      "credit": "Federal Reserve"
     },
     {
@@ -2049,48 +2091,6 @@
      "sha": "8981e4b20aaadec4bfb25a42dfc90fa46e23afdc",
      "source": "dati/pdf/elaborati/2026-10-06-atlantafed-macroblog-labor-market-anxiety-declining-quits.pdf",
      "name_orig": "2026-10-06-atlantafed-macroblog-labor-market-anxiety-declining-quits.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "Productivity the key to raising living standards - Dallasfed.org",
-     "path": "assets/fed/2026-10-06-dallasfed-productivity-key-raising-living-standards.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-07",
-     "date": "2026-10-07T10:00:00Z",
-     "size": 486760,
-     "sha": "96d6d00106e0a99f1def7afd20dc9456377820df",
-     "source": "dati/pdf/elaborati/2026-10-06-dallasfed-productivity-key-raising-living-standards.pdf",
-     "name_orig": "2026-10-06-dallasfed-productivity-key-raising-living-standards.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "Tariffs increased in 2025; why did U.S. imports grow? - Dallasfed.org",
-     "path": "assets/fed/2026-10-06-dallasfed-tariffs-increased-2025-why-us-imports-grew.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "",
-     "pubdate": "2026-10-07",
-     "date": "2026-10-07T10:00:00Z",
-     "size": 407025,
-     "sha": "014e2b08725b1a9ffb35bf79e4f9fd8f8705b511",
-     "source": "dati/pdf/elaborati/2026-10-06-dallasfed-tariffs-increased-2025-why-us-imports-grew.pdf",
-     "name_orig": "2026-10-06-dallasfed-tariffs-increased-2025-why-us-imports-grew.pdf",
-     "credit": "Federal Reserve"
-    },
-    {
-     "title": "Speech by Vice Chair for Supervision Bowman on modernizing regulation and supervision",
-     "path": "assets/fed/2026-10-06-fed-bowman-modernizing-regulatory-supervisory-landscape.pdf",
-     "url": null,
-     "fonte": null,
-     "authors": "Federal Reserve Board",
-     "pubdate": "2026-10-07",
-     "date": "2026-10-07T10:00:00Z",
-     "size": 166516,
-     "sha": "8aec6d75a784e88afaef563fb5010aa356621798",
-     "source": "dati/pdf/elaborati/2026-10-06-fed-bowman-modernizing-regulatory-supervisory-landscape.pdf",
-     "name_orig": "2026-10-06-fed-bowman-modernizing-regulatory-supervisory-landscape.pdf",
      "credit": "Federal Reserve"
     }
    ],
@@ -2863,7 +2863,6 @@
    17704923004,
    17706799811,
    17707762965,
-   17711428445,
    17711632498,
    17738932767,
    17740511736,
@@ -2948,6 +2947,7 @@
    17997120114,
    17997542809,
    17999740294,
+   18003752956,
    18024689883,
    18036622480,
    18043502484,
