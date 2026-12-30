@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T07:46:42Z",
+ "generated_at": "2026-12-30T08:17:25Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -277,6 +277,50 @@
    "credit": null,
    "files": [
     {
+     "name": "smile_CL.png",
+     "name_orig": "smile_CL.png",
+     "path": "assets/tvol-wrap/smile_CL.png",
+     "type": "png",
+     "date": "2026-12-30T08:07:23Z",
+     "size": 136595,
+     "sha": "0f28ef7199b48a75721684c348a9a490ea9f8cf3",
+     "source": "data/smile_CL.png",
+     "artifact": null
+    },
+    {
+     "name": "smile_ES.png",
+     "name_orig": "smile_ES.png",
+     "path": "assets/tvol-wrap/smile_ES.png",
+     "type": "png",
+     "date": "2026-12-30T08:07:23Z",
+     "size": 144024,
+     "sha": "d73e62317e2bfe6566f4d00da60a4dd3ee6de2c5",
+     "source": "data/smile_ES.png",
+     "artifact": null
+    },
+    {
+     "name": "smile_ZB.png",
+     "name_orig": "smile_ZB.png",
+     "path": "assets/tvol-wrap/smile_ZB.png",
+     "type": "png",
+     "date": "2026-12-30T08:07:23Z",
+     "size": 141539,
+     "sha": "e675773d8b2bbc2399d52298c458de1d3dc75a72",
+     "source": "data/smile_ZB.png",
+     "artifact": null
+    },
+    {
+     "name": "smile_ZN.png",
+     "name_orig": "smile_ZN.png",
+     "path": "assets/tvol-wrap/smile_ZN.png",
+     "type": "png",
+     "date": "2026-12-30T08:07:23Z",
+     "size": 143051,
+     "sha": "8dc52a508827785c5a070b4847f12b681b159632",
+     "source": "data/smile_ZN.png",
+     "artifact": null
+    },
+    {
      "name": "eurex_card.png",
      "name_orig": "eurex_card.png",
      "path": "assets/tvol-wrap/eurex_card.png",
@@ -332,50 +376,6 @@
      "artifact": null
     },
     {
-     "name": "smile_CL.png",
-     "name_orig": "smile_CL.png",
-     "path": "assets/tvol-wrap/smile_CL.png",
-     "type": "png",
-     "date": "2026-12-30T07:13:49Z",
-     "size": 166185,
-     "sha": "1b38b08746525cf683097774a2dcb8a8b21888d9",
-     "source": "data/smile_CL.png",
-     "artifact": null
-    },
-    {
-     "name": "smile_ES.png",
-     "name_orig": "smile_ES.png",
-     "path": "assets/tvol-wrap/smile_ES.png",
-     "type": "png",
-     "date": "2026-12-30T07:13:49Z",
-     "size": 172525,
-     "sha": "98c948c8816edb3b706205d6b4f47bc38bba4d69",
-     "source": "data/smile_ES.png",
-     "artifact": null
-    },
-    {
-     "name": "smile_ZB.png",
-     "name_orig": "smile_ZB.png",
-     "path": "assets/tvol-wrap/smile_ZB.png",
-     "type": "png",
-     "date": "2026-12-30T07:13:49Z",
-     "size": 170815,
-     "sha": "c808f9233ad7b3c9d5d3a5361d0ee462ba79049b",
-     "source": "data/smile_ZB.png",
-     "artifact": null
-    },
-    {
-     "name": "smile_ZN.png",
-     "name_orig": "smile_ZN.png",
-     "path": "assets/tvol-wrap/smile_ZN.png",
-     "type": "png",
-     "date": "2026-12-30T07:13:49Z",
-     "size": 171928,
-     "sha": "8920f9947ac616c5ea1f588e57543269e96523a3",
-     "source": "data/smile_ZN.png",
-     "artifact": null
-    },
-    {
      "name": "tvol_card.png",
      "name_orig": "tvol_card.png",
      "path": "assets/tvol-wrap/tvol_card.png",
@@ -392,7 +392,7 @@
    "headlines": [],
    "error": null,
    "hero": "assets/tvol-wrap/last_card.png",
-   "updated": "2026-12-30T07:13:49Z"
+   "updated": "2026-12-30T08:07:23Z"
   },
   {
    "id": "fi-wrap",
