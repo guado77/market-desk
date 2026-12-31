@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T04:15:53Z",
+ "generated_at": "2026-12-31T05:16:04Z",
  "owner": "guado77",
  "timezone": "Europe/Rome",
  "sections": [
@@ -11,6 +11,17 @@
    "desc": "Wrap cross-asset del mattino e della sera.",
    "credit": null,
    "files": [
+    {
+     "name": "wrap_morning_20261231_0603.png",
+     "name_orig": "wrap_morning_20261231_0603.png",
+     "path": "assets/market-wrap/wrap_morning_20261231_0603.png",
+     "type": "png",
+     "date": "2026-12-31T05:04:55Z",
+     "size": 237197,
+     "sha": "2b65038c7d0ea6ade462d2f996c8ae1554d25fc7",
+     "source": "artifact:market-wrap-morning/wrap_morning_20261231_0603.png",
+     "artifact": 18304398955
+    },
     {
      "name": "wrap_evening_20261230_2235.png",
      "name_orig": "wrap_evening_20261230_2235.png",
@@ -56,15 +67,15 @@
      "artifact": 18115669500
     },
     {
-     "name": "wrap_evening_20261228_2234.png",
-     "name_orig": "wrap_evening_20261228_2234.png",
-     "path": "assets/market-wrap/wrap_evening_20261228_2234.png",
-     "type": "png",
-     "date": "2026-12-28T21:35:59Z",
-     "size": 236451,
-     "sha": "1877f2f2df91cc3d37b55110fec83fa4aa661f6a",
-     "source": "artifact:market-wrap-evening/wrap_evening_20261228_2234.png",
-     "artifact": 18090940040
+     "name": "market-wrap-2026-12-31-0603.pdf",
+     "name_orig": "market-wrap-2026-12-31-0603.pdf",
+     "path": "assets/market-wrap/market-wrap-2026-12-31-0603.pdf",
+     "type": "pdf",
+     "date": "2026-12-31T05:04:55Z",
+     "size": 1022604,
+     "sha": "d878da338a5206b3b440f57f0d98f580b7e2428d",
+     "source": "artifact:market-wrap-morning/market-wrap-2026-12-31-0603.pdf",
+     "artifact": 18304398955
     },
     {
      "name": "market-wrap-2026-12-30-2235.pdf",
@@ -109,24 +120,13 @@
      "sha": "b953ee47de2e4a175fe85ae507d385d4cbfbd4e4",
      "source": "artifact:market-wrap-morning/market-wrap-2026-12-29-0605.pdf",
      "artifact": 18115669500
-    },
-    {
-     "name": "market-wrap-2026-12-28-2234.pdf",
-     "name_orig": "market-wrap-2026-12-28-2234.pdf",
-     "path": "assets/market-wrap/market-wrap-2026-12-28-2234.pdf",
-     "type": "pdf",
-     "date": "2026-12-28T21:35:59Z",
-     "size": 1020737,
-     "sha": "9981275ddd8835df6ed8d4843b002cda5caa4ac9",
-     "source": "artifact:market-wrap-evening/market-wrap-2026-12-28-2234.pdf",
-     "artifact": 18090940040
     }
    ],
    "papers": [],
    "headlines": [],
    "error": null,
-   "hero": "assets/market-wrap/wrap_evening_20261230_2235.png",
-   "updated": "2026-12-30T21:36:13Z"
+   "hero": "assets/market-wrap/wrap_morning_20261231_0603.png",
+   "updated": "2026-12-31T05:04:55Z"
   },
   {
    "id": "headline-wrap",
@@ -2851,7 +2851,6 @@
    17706799811,
    17707762965,
    17711632498,
-   17738932767,
    17740511736,
    17742945589,
    17743265722,
